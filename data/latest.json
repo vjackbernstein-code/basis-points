@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-19T00:28:48.109846+00:00",
+ "generated_at": "2026-12-19T05:47:33.379509+00:00",
  "market": [
+  {
+   "label": "S&P 500",
+   "symbol": "SP500",
+   "kind": "index",
+   "value": 7196.6,
+   "prev": 6974.08,
+   "value_txt": "7,196.60",
+   "delta": 3.190671744516846,
+   "delta_txt": "+3.19%",
+   "spark": [
+    7416.59,
+    7340.53,
+    7323.63,
+    7175.83,
+    6910.39,
+    7237.17,
+    7201.09,
+    7182.78,
+    7297.49,
+    7344.73,
+    7404.2,
+    7401.26,
+    7405.98,
+    7297.07,
+    7222.54,
+    7257.08,
+    7258.07,
+    7046.57,
+    7066.17,
+    6984.58,
+    6893.46,
+    6974.08,
+    7196.6
+   ],
+   "asof": "Dec 17"
+  },
   {
    "label": "VIX",
    "symbol": "VIXCLS",
@@ -74,6 +110,78 @@
    "asof": "Dec 17"
   },
   {
+   "label": "Dollar (broad)",
+   "symbol": "DTWEXBGS",
+   "kind": "level",
+   "value": 125.1602,
+   "prev": 125.2032,
+   "value_txt": "125.16",
+   "delta": -0.03434417011705145,
+   "delta_txt": "-0.03%",
+   "spark": [
+    121.6623,
+    122.1143,
+    122.5433,
+    122.6503,
+    122.8617,
+    122.6097,
+    123.1376,
+    123.5253,
+    123.5978,
+    124.0404,
+    123.9998,
+    124.1034,
+    123.9881,
+    124.3334,
+    124.3031,
+    124.4114,
+    124.6154,
+    124.5892,
+    124.5827,
+    124.7366,
+    124.5577,
+    125.2032,
+    125.1602
+   ],
+   "asof": "Dec 11"
+  },
+  {
+   "label": "WTI crude",
+   "symbol": "DCOILWTICO",
+   "kind": "dollar",
+   "value": 77.73,
+   "prev": 79.19,
+   "value_txt": "$77.73",
+   "delta": -1.8436671296880842,
+   "delta_txt": "-1.84%",
+   "spark": [
+    92.3,
+    91.96,
+    89.24,
+    89.53,
+    86.81,
+    86.78,
+    87.59,
+    81.42,
+    82.24,
+    84.02,
+    83.44,
+    82.77,
+    86.72,
+    87.39,
+    84.71,
+    85.15,
+    83.58,
+    84.21,
+    83.93,
+    83.75,
+    79.0,
+    79.19,
+    77.73
+   ],
+   "asof": "Dec 15"
+  },
+  {
    "label": "EUR/USD",
    "symbol": "EURUSD",
    "kind": "fx",
@@ -113,13 +221,12 @@
    "label": "Bitcoin",
    "symbol": "bitcoin",
    "kind": "crypto",
-   "value": 45805.78444086612,
-   "prev": 44773.932433549475,
-   "value_txt": "$45,806",
-   "delta": 2.3045820441348335,
-   "delta_txt": "+2.30%",
+   "value": 46976.67824376263,
+   "prev": 45715.36258002627,
+   "value_txt": "$46,977",
+   "delta": 2.7590630207261055,
+   "delta_txt": "+2.76%",
    "spark": [
-    60510.39794228515,
     59871.669109636554,
     59331.44831840097,
     59962.53877745269,
@@ -141,20 +248,20 @@
     44252.251239745514,
     43997.72832298428,
     44773.932433549475,
-    45805.78444086612
+    45715.36258002627,
+    46976.67824376263
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ethereum",
    "kind": "crypto",
-   "value": 1523.2111016393649,
-   "prev": 1435.5028068522247,
-   "value_txt": "$1,523",
-   "delta": 6.109935443419105,
-   "delta_txt": "+6.11%",
+   "value": 1557.0853692300673,
+   "prev": 1514.8102564603178,
+   "value_txt": "$1,557",
+   "delta": 2.7907860135918585,
+   "delta_txt": "+2.79%",
    "spark": [
-    1687.9229473582186,
     1661.1090395882172,
     1646.134253796741,
     1654.8389922644114,
@@ -176,11 +283,12 @@
     1379.3265767131109,
     1359.2632710362652,
     1435.5028068522247,
-    1523.2111016393649
+    1514.8102564603178,
+    1557.0853692300673
    ]
   }
  ],
- "tape_line": "the 10-year Treasury at 4.99% (+9 bp); bitcoin $45,806 (+2.30%).",
+ "tape_line": "S&P 500 +3.19%; the 10-year Treasury at 4.99% (+9 bp); WTI crude $77.73 (-1.84%); bitcoin $46,977 (+2.76%).",
  "top": [
   {
    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -188,6 +296,13 @@
    "source": "CNBC",
    "published": "2026-12-18T19:54:20+00:00",
    "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices."
+  },
+  {
+   "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
+   "link": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+   "source": "Financial Times",
+   "published": "2026-12-19T05:00:41+00:00",
+   "summary": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached"
   },
   {
    "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
@@ -204,43 +319,36 @@
    "summary": "U.S. stocks ended the week on a positive note, rallying on better consumer sentiment and renewed optimism around artificial intelligence."
   },
   {
+   "title": "Stock Market News Dec. 17, 2026: Nasdaq exits correction territory, Dow and S&P 500 climb as stocks stage best 3-day rally since April 2025",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
+   "source": "MarketWatch",
+   "published": "2026-12-18T22:53:00+00:00",
+   "summary": "Stock Market News Dec. 17, 2026: Nasdaq exits correction territory, Dow and S&P 500 climb as stocks stage best 3-day rally since April 2025 MarketWatch The stock market just staged a monster rally. Don't believe the hype Yahoo…"
+  },
+  {
+   "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
+   "source": "The Washington Post",
+   "published": "2026-12-19T05:32:18+00:00",
+   "summary": "Trump says he would like to fire Federal Reserve governor Lisa Cook The Washington Post Trump says he wants Fed's Cook out, as Hassett prepares report Reuters Last-minute revelation in Lisa Cook hearing: There’s no DOJ case…"
+  },
+  {
    "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
    "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
    "source": "CNBC",
    "published": "2026-12-18T19:31:31+00:00",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading."
-  },
-  {
-   "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
-   "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "published": "2026-12-18T22:39:00+00:00",
-   "summary": "Plus, the Santa Claus Rally came early"
-  },
-  {
-   "title": "Gold Gives Back Gains as Interest Rates Weigh",
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "published": "2026-12-18T19:12:00+00:00",
-   "summary": "Gold futures gave back a chunk of the previous day’s gains as rising interest rates keep a lid on attempted rallies."
-  },
-  {
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "source": "CNBC",
-   "published": "2026-12-18T17:11:02+00:00",
-   "summary": "The central bank's famous \"dot plot\" faces an uncertain future."
   }
  ],
  "smallcap": {
   "note": null,
-  "asof": "2026-12-19T00:28:43+00:00",
+  "asof": "2026-12-19T05:47:28+00:00",
   "coverage": {
    "universe": 9811,
    "profiled": 10403,
    "in_band": 1697,
    "measured": 1697,
-   "scored": 897,
+   "scored": 896,
    "below_floor": 62
   },
   "screen": [
@@ -254,10 +362,10 @@
     "accel": 50.0,
     "r13": 52.7057,
     "momo": 1.43,
-    "from_high": -34.61608942642478,
+    "from_high": -34.76269012277808,
     "ev_rev": 2.9907,
-    "px": 35.68,
-    "dp": 1.9137,
+    "px": 35.6,
+    "dp": 1.6852,
     "score": 85.0,
     "sub": {
      "g": 82,
@@ -299,8 +407,8 @@
     "momo": 0.95,
     "from_high": null,
     "ev_rev": 1.2178,
-    "px": 67.11,
-    "dp": 0.978,
+    "px": 67.125,
+    "dp": 1.0006,
     "score": 84.9,
     "sub": {
      "g": 88,
@@ -340,10 +448,10 @@
     "accel": 2.530000000000001,
     "r13": 16.712,
     "momo": 1.22,
-    "from_high": -10.483525887890465,
+    "from_high": -10.422397457057286,
     "ev_rev": 11.8114,
-    "px": 73.22,
-    "dp": 4.2723,
+    "px": 73.27,
+    "dp": 4.3435,
     "score": 84.0,
     "sub": {
      "g": 78,
@@ -383,11 +491,11 @@
     "accel": 50.0,
     "r13": 42.5087,
     "momo": 0.46,
-    "from_high": -72.53086419753086,
+    "from_high": -72.71604938271605,
     "ev_rev": 34.2754,
-    "px": 4.45,
-    "dp": 4.4601,
-    "score": 83.0,
+    "px": 4.42,
+    "dp": 3.7559,
+    "score": 82.9,
     "sub": {
      "g": 99,
      "m": 79,
@@ -426,10 +534,10 @@
     "accel": 1.2399999999999949,
     "r13": 55.4687,
     "momo": 1.07,
-    "from_high": -7.704878456424435,
+    "from_high": -7.519173986517846,
     "ev_rev": 7.543,
-    "px": 14.91,
-    "dp": 4.4849,
+    "px": 14.94,
+    "dp": 4.6952,
     "score": 82.6,
     "sub": {
      "g": 79,
@@ -471,9 +579,9 @@
     "momo": 0.98,
     "from_high": null,
     "ev_rev": 0.5209,
-    "px": 19.34,
-    "dp": -2.2739,
-    "score": 80.5,
+    "px": 19.38,
+    "dp": -2.0718,
+    "score": 80.4,
     "sub": {
      "g": 74,
      "m": 94,
@@ -514,9 +622,9 @@
     "momo": 0.52,
     "from_high": null,
     "ev_rev": 16.822,
-    "px": 53.64,
-    "dp": 1.9384,
-    "score": 79.9,
+    "px": 53.6,
+    "dp": 1.8624,
+    "score": 79.8,
     "sub": {
      "g": 83,
      "m": 82,
@@ -555,10 +663,10 @@
     "accel": -17.48174999999999,
     "r13": 8.8091,
     "momo": 0.66,
-    "from_high": -12.289156626506026,
+    "from_high": -11.635111876075733,
     "ev_rev": null,
-    "px": 25.48,
-    "dp": -1.0485,
+    "px": 25.67,
+    "dp": -0.3107,
     "score": 79.6,
     "sub": {
      "g": 69,
@@ -600,8 +708,8 @@
     "momo": 0.84,
     "from_high": null,
     "ev_rev": 9.88,
-    "px": 31.69,
-    "dp": 1.0523,
+    "px": 31.7,
+    "dp": 1.0842,
     "score": 78.9,
     "sub": {
      "g": 77,
@@ -641,10 +749,10 @@
     "accel": 27.080000000000002,
     "r13": 31.4286,
     "momo": 0.66,
-    "from_high": -15.714788909575805,
+    "from_high": -15.903487143360351,
     "ev_rev": 0.4353,
-    "px": 13.4,
-    "dp": 3.3951,
+    "px": 13.37,
+    "dp": 3.1636,
     "score": 77.5,
     "sub": {
      "g": 60,
@@ -684,10 +792,10 @@
     "accel": -0.8399999999999963,
     "r13": 36.5622,
     "momo": 0.52,
-    "from_high": -21.566666666666666,
+    "from_high": -21.46666666666667,
     "ev_rev": 16.0873,
-    "px": 23.53,
-    "dp": 0.6631,
+    "px": 23.56,
+    "dp": 0.7914,
     "score": 77.4,
     "sub": {
      "g": 82,
@@ -729,8 +837,8 @@
     "momo": 0.59,
     "from_high": null,
     "ev_rev": 13.991,
-    "px": 74.04,
-    "dp": 5.2452,
+    "px": 74.02,
+    "dp": 5.2168,
     "score": 76.8,
     "sub": {
      "g": 86,
@@ -772,8 +880,8 @@
     "momo": 1.35,
     "from_high": null,
     "ev_rev": 0.8788,
-    "px": 62.51,
-    "dp": -0.5093,
+    "px": 62.54,
+    "dp": -0.4616,
     "score": 76.7,
     "sub": {
      "g": 62,
@@ -860,13 +968,13 @@
     "momo": 1.14,
     "from_high": null,
     "ev_rev": 3.366,
-    "px": 40.42,
-    "dp": 0.0743,
+    "px": 40.39,
+    "dp": 0,
     "score": 76.4,
     "sub": {
      "g": 79,
      "m": 97,
-     "q": 31
+     "q": 30
     },
     "flags": [],
     "growth_doubt": false,
@@ -901,10 +1009,10 @@
     "accel": -7.127990000000004,
     "r13": 9.664,
     "momo": 0.89,
-    "from_high": -13.123024147440631,
+    "from_high": -12.97504540256944,
     "ev_rev": null,
-    "px": 64.58,
-    "dp": -1.2689,
+    "px": 64.69,
+    "dp": -1.1007,
     "score": 76.3,
     "sub": {
      "g": 67,
@@ -944,10 +1052,10 @@
     "accel": 49.489999999999995,
     "r13": 26.129,
     "momo": 0.74,
-    "from_high": -23.648648648648653,
+    "from_high": -23.42342342342343,
     "ev_rev": 7.4491,
-    "px": 6.78,
-    "dp": 5.9375,
+    "px": 6.8,
+    "dp": 6.25,
     "score": 76.3,
     "sub": {
      "g": 68,
@@ -987,10 +1095,10 @@
     "accel": 31.139999999999997,
     "r13": 34.2223,
     "momo": 0.86,
-    "from_high": -18.209060461836767,
+    "from_high": -18.06804160056408,
     "ev_rev": 3.3572,
-    "px": 46.4,
-    "dp": 4.6223,
+    "px": 46.48,
+    "dp": 4.8027,
     "score": 76.3,
     "sub": {
      "g": 72,
@@ -1021,49 +1129,6 @@
     }
    },
    {
-    "ticker": "IDT",
-    "name": "IDT Corp",
-    "ind": "Telecommunication",
-    "group": "Telecom",
-    "mcap": 1711.703509,
-    "rev_g": 5.4,
-    "accel": 1.67,
-    "r13": 24.5369,
-    "momo": 1.36,
-    "from_high": -5.759224219489123,
-    "ev_rev": 1.5078,
-    "px": 79.69,
-    "dp": 1.0397,
-    "score": 76.2,
-    "sub": {
-     "g": 61,
-     "m": 98,
-     "q": 62
-    },
-    "flags": [],
-    "growth_doubt": false,
-    "unit_doubt": null,
-    "why": {
-     "vol": 27.60692,
-     "r26": 57.1565,
-     "accel_raw": 1.67,
-     "growth_cap": 150.0,
-     "accel_cap": 50.0,
-     "rg3": 1.56,
-     "rev_gq": 7.07,
-     "dte": 0,
-     "gm_t": 38.27,
-     "om_t": 9.34,
-     "om_a": 9.34,
-     "cashps": 10.9485,
-     "rps": 52.0642,
-     "adv": 0.17906,
-     "hi52": 84.56,
-     "shares": 24.87,
-     "exch": "NEW YORK STOCK EXCHANGE, INC."
-    }
-   },
-   {
     "ticker": "CLMB",
     "name": "Climb Global Solutions Inc",
     "ind": "Electrical Equipment",
@@ -1075,8 +1140,8 @@
     "momo": 0.92,
     "from_high": null,
     "ev_rev": 0.7815,
-    "px": 46.99,
-    "dp": 1.3589,
+    "px": 46.89,
+    "dp": 1.1432,
     "score": 76.1,
     "sub": {
      "g": 71,
@@ -1107,6 +1172,49 @@
     }
    },
    {
+    "ticker": "IDT",
+    "name": "IDT Corp",
+    "ind": "Telecommunication",
+    "group": "Telecom",
+    "mcap": 1711.703509,
+    "rev_g": 5.4,
+    "accel": 1.67,
+    "r13": 24.5369,
+    "momo": 1.36,
+    "from_high": -5.7710501419110605,
+    "ev_rev": 1.5078,
+    "px": 79.68,
+    "dp": 1.027,
+    "score": 76.1,
+    "sub": {
+     "g": 61,
+     "m": 98,
+     "q": 62
+    },
+    "flags": [],
+    "growth_doubt": false,
+    "unit_doubt": null,
+    "why": {
+     "vol": 27.60692,
+     "r26": 57.1565,
+     "accel_raw": 1.67,
+     "growth_cap": 150.0,
+     "accel_cap": 50.0,
+     "rg3": 1.56,
+     "rev_gq": 7.07,
+     "dte": 0,
+     "gm_t": 38.27,
+     "om_t": 9.34,
+     "om_a": 9.34,
+     "cashps": 10.9485,
+     "rps": 52.0642,
+     "adv": 0.17906,
+     "hi52": 84.56,
+     "shares": 24.87,
+     "exch": "NEW YORK STOCK EXCHANGE, INC."
+    }
+   },
+   {
     "ticker": "TXO",
     "name": "TXO Partners LP",
     "ind": "Energy",
@@ -1116,11 +1224,11 @@
     "accel": 45.68,
     "r13": 4.9094,
     "momo": 0.4,
-    "from_high": -22.8453505016336,
+    "from_high": -23.102104742892728,
     "ev_rev": 2.2977,
-    "px": 12.02,
-    "dp": 2.2979,
-    "score": 76.1,
+    "px": 11.98,
+    "dp": 1.9574,
+    "score": 76.0,
     "sub": {
      "g": 84,
      "m": 75,
@@ -1159,15 +1267,15 @@
     "accel": 4.74,
     "r13": 10.9589,
     "momo": 0.64,
-    "from_high": -29.032258064516125,
+    "from_high": -29.30107526881721,
     "ev_rev": 3.1919,
-    "px": 2.64,
-    "dp": 3.125,
+    "px": 2.63,
+    "dp": 2.7344,
     "score": 75.9,
     "sub": {
      "g": 73,
      "m": 86,
-     "q": 61
+     "q": 62
     },
     "flags": [],
     "growth_doubt": false,
@@ -1245,13 +1353,13 @@
     "accel": -31.319229999999997,
     "r13": 5.1042,
     "momo": 0.54,
-    "from_high": -19.13260410669737,
+    "from_high": -19.24774515448091,
     "ev_rev": null,
-    "px": 21.07,
-    "dp": -0.3311,
-    "score": 75.6,
+    "px": 21.04,
+    "dp": -0.473,
+    "score": 75.7,
     "sub": {
-     "g": 70,
+     "g": 71,
      "m": 83,
      "q": 71
     },
@@ -1290,8 +1398,8 @@
     "momo": 2.15,
     "from_high": null,
     "ev_rev": 5.502,
-    "px": 19.28,
-    "dp": 0.3383,
+    "px": 19.2,
+    "dp": -0.0781,
     "score": 75.5,
     "sub": {
      "g": 71,
@@ -1324,11 +1432,11 @@
   ],
   "freshness": {
    "last_full_h": 0.0,
-   "quote_median_h": 3.5,
+   "quote_median_h": 5.4,
    "quote_count": 1863,
    "bench_h": 0.0,
-   "universe_h": 140.4,
-   "earnings_h": 7.6,
+   "universe_h": 145.7,
+   "earnings_h": 0.0,
    "bench_gate_h": 72
   },
   "reach": {
@@ -1421,16 +1529,16 @@
     "dp": 40.2344
    },
    {
-    "ticker": "ALTI",
-    "name": "AlTi Global, Inc",
-    "px": 2.07,
-    "dp": 33.5484
-   },
-   {
     "ticker": "SORN",
     "name": "Soren Acquisition Corp",
     "px": 12.99,
     "dp": 28.3597
+   },
+   {
+    "ticker": "ARQQ",
+    "name": "Arqit Quantum Inc",
+    "px": 21.18,
+    "dp": 25.5483
    },
    {
     "ticker": "MRLN",
@@ -1439,10 +1547,10 @@
     "dp": 24.0813
    },
    {
-    "ticker": "SATL",
-    "name": "Satellogic Inc",
-    "px": 2.84,
-    "dp": 23.4783
+    "ticker": "ALTI",
+    "name": "AlTi Global, Inc",
+    "px": 1.92,
+    "dp": 23.871
    }
   ],
   "movers_down": [
@@ -1478,12 +1586,6 @@
    }
   ],
   "earnings": [
-   {
-    "date": "2026-12-18",
-    "ticker": "WGO",
-    "name": "Winnebago Industries Inc",
-    "hour": "bmo"
-   },
    {
     "date": "2026-12-21",
     "ticker": "DPG",
@@ -1667,10 +1769,10 @@
    }
   },
   "regime": {
-   "r13": -8.0203,
-   "r26": -12.0849,
-   "label": "correction",
-   "t": "2026-12-18T16:53:04+00:00"
+   "r13": -6.8317,
+   "r26": -11.5539,
+   "label": "flat/choppy",
+   "t": "2026-12-19T05:47:28+00:00"
   },
   "filings_material": [
    {
@@ -1889,16 +1991,7 @@
    }
   ],
   "budget_mode": "full",
-  "news": [
-   {
-    "title": "Progress Software Investigation Notice: Levi & Korsinsky Notifies Investors of Pending Investigation Into Progress Software (PRGS)",
-    "link": "https://www.prnewswire.com/news-releases/progress-software-investigation-notice-levi--korsinsky-notifies-investors-of-pending-investigation-into-progress-software-prgs-302971997.html",
-    "source": "PR Newswire",
-    "published": "2026-12-18T22:11:00+00:00",
-    "summary": "Analysts expected $300.4 million in fiscal Q4 revenue from Progress Software. The Company's preliminary figure of about $288 million sent PRGS shares down roughly 11%, and an investigation is now examining potential claims on…",
-    "ticker": "PRGS"
-   }
-  ]
+  "news": []
  },
  "portfolio": {
   "detail": {
@@ -1907,60 +2000,60 @@
      "contributors": [
       {
        "ticker": "ETON",
-       "pl": 1451.8,
-       "pct": 1.452
+       "pl": 1450.6,
+       "pct": 1.451
       },
       {
        "ticker": "IBEX",
-       "pl": 1336.16,
-       "pct": 1.336
+       "pl": 1338.23,
+       "pct": 1.338
       },
       {
        "ticker": "CLMB",
-       "pl": 1327.42,
-       "pct": 1.327
+       "pl": 1317.79,
+       "pct": 1.318
       },
       {
        "ticker": "SEPN",
-       "pl": 1292.27,
-       "pct": 1.292
+       "pl": 1289.16,
+       "pct": 1.289
       },
       {
        "ticker": "NXDR",
-       "pl": 1209.16,
-       "pct": 1.209
+       "pl": 1190.27,
+       "pct": 1.19
       },
       {
        "ticker": "AMPL",
-       "pl": 1169.57,
-       "pct": 1.17
+       "pl": 1151.58,
+       "pct": 1.152
       },
       {
        "ticker": "CBLL",
-       "pl": 890.38,
-       "pct": 0.89
+       "pl": 891.91,
+       "pct": 0.892
       },
       {
        "ticker": "GCT",
-       "pl": 830.32,
-       "pct": 0.83
+       "pl": 831.19,
+       "pct": 0.831
       },
       {
        "ticker": "GNE",
-       "pl": 740.14,
-       "pct": 0.74
+       "pl": 749.91,
+       "pct": 0.75
       },
       {
        "ticker": "PAYS",
-       "pl": 472.89,
-       "pct": 0.473
+       "pl": 481.53,
+       "pct": 0.482
       }
      ],
      "detractors": [
       {
        "ticker": "SBET",
-       "pl": -2537.52,
-       "pct": -2.538
+       "pl": -2562.33,
+       "pct": -2.562
       },
       {
        "ticker": "ARHS",
@@ -1969,30 +2062,30 @@
       },
       {
        "ticker": "KMTS",
-       "pl": -800.23,
-       "pct": -0.8
+       "pl": -796.0,
+       "pct": -0.796
       },
       {
        "ticker": "FBIZ",
-       "pl": -663.53,
-       "pct": -0.664
+       "pl": -657.81,
+       "pct": -0.658
       },
       {
        "ticker": "NAT",
-       "pl": -657.47,
-       "pct": -0.657
+       "pl": -647.66,
+       "pct": -0.648
       }
      ],
-     "unrealised_pct": 2.5,
+     "unrealised_pct": 2.46,
      "realised_pct": -0.34,
      "cost_pct": -1.08,
-     "total_pct": 1.08,
-     "actual_pct": 1.08,
-     "residual_pct": 0.0,
+     "total_pct": 1.04,
+     "actual_pct": 1.04,
+     "residual_pct": -0.0,
      "reconciles": true,
      "top_n": 3,
-     "top_pct": 4.12,
-     "ex_top_pct": -3.04,
+     "top_pct": 4.11,
+     "ex_top_pct": -3.07,
      "winners": 11,
      "losers": 14
     },
@@ -2001,11 +2094,11 @@
       "ticker": "NXDR",
       "shares": 1889.31,
       "entry_px": 2.0,
-      "px": 2.64,
+      "px": 2.63,
       "entry_date": "2026-11-19",
-      "value": 4987.79,
-      "weight": 4.93,
-      "ret": 32.0,
+      "value": 4968.89,
+      "weight": 4.92,
+      "ret": 31.5,
       "peak_px": 2.65,
       "stop_pct": null,
       "stop_px": null,
@@ -2015,11 +2108,11 @@
       "ticker": "CBLL",
       "shares": 152.99,
       "entry_px": 25.87,
-      "px": 31.69,
+      "px": 31.7,
       "entry_date": "2026-10-19",
-      "value": 4848.12,
+      "value": 4849.65,
       "weight": 4.8,
-      "ret": 22.5,
+      "ret": 22.54,
       "peak_px": 32.25,
       "stop_pct": null,
       "stop_px": null,
@@ -2029,11 +2122,11 @@
       "ticker": "GNE",
       "shares": 244.27,
       "entry_px": 16.31,
-      "px": 19.34,
+      "px": 19.38,
       "entry_date": "2026-10-01",
-      "value": 4724.21,
-      "weight": 4.67,
-      "ret": 18.58,
+      "value": 4733.98,
+      "weight": 4.69,
+      "ret": 18.82,
       "peak_px": 19.99,
       "stop_pct": null,
       "stop_px": null,
@@ -2043,11 +2136,11 @@
       "ticker": "LIND",
       "shares": 113.47,
       "entry_px": 36.46,
-      "px": 40.42,
+      "px": 40.39,
       "entry_date": "2026-10-12",
-      "value": 4586.3,
+      "value": 4582.9,
       "weight": 4.54,
-      "ret": 10.86,
+      "ret": 10.78,
       "peak_px": 40.75,
       "stop_pct": null,
       "stop_px": null,
@@ -2057,11 +2150,11 @@
       "ticker": "CLMB",
       "shares": 96.26,
       "entry_px": 33.2,
-      "px": 46.99,
+      "px": 46.89,
       "entry_date": "2026-10-12",
-      "value": 4523.23,
-      "weight": 4.48,
-      "ret": 41.54,
+      "value": 4513.61,
+      "weight": 4.47,
+      "ret": 41.23,
       "peak_px": 48.49,
       "stop_pct": null,
       "stop_px": null,
@@ -2071,26 +2164,12 @@
       "ticker": "ETON",
       "shares": 60.12,
       "entry_px": 49.89,
-      "px": 74.04,
+      "px": 74.02,
       "entry_date": "2026-10-01",
-      "value": 4451.0,
+      "value": 4449.79,
       "weight": 4.4,
-      "ret": 48.41,
+      "ret": 48.37,
       "peak_px": 74.47,
-      "stop_pct": null,
-      "stop_px": null,
-      "room_pct": null
-     },
-     {
-      "ticker": "AMPL",
-      "shares": 224.92,
-      "entry_px": 14.08,
-      "px": 19.28,
-      "entry_date": "2026-10-01",
-      "value": 4336.42,
-      "weight": 4.29,
-      "ret": 36.93,
-      "peak_px": 20.55,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -2099,12 +2178,26 @@
       "ticker": "IBEX",
       "shares": 69.23,
       "entry_px": 43.21,
-      "px": 62.51,
+      "px": 62.54,
       "entry_date": "2026-10-01",
-      "value": 4327.63,
-      "weight": 4.28,
-      "ret": 44.67,
+      "value": 4329.7,
+      "weight": 4.29,
+      "ret": 44.74,
       "peak_px": 63.41,
+      "stop_pct": null,
+      "stop_px": null,
+      "room_pct": null
+     },
+     {
+      "ticker": "AMPL",
+      "shares": 224.92,
+      "entry_px": 14.08,
+      "px": 19.2,
+      "entry_date": "2026-10-01",
+      "value": 4318.43,
+      "weight": 4.27,
+      "ret": 36.36,
+      "peak_px": 20.55,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -2113,11 +2206,11 @@
       "ticker": "PAYS",
       "shares": 287.96,
       "entry_px": 13.27,
-      "px": 14.91,
+      "px": 14.94,
       "entry_date": "2026-10-01",
-      "value": 4293.42,
-      "weight": 4.25,
-      "ret": 12.38,
+      "value": 4302.06,
+      "weight": 4.26,
+      "ret": 12.6,
       "peak_px": 16.16,
       "stop_pct": null,
       "stop_px": null,
@@ -2127,11 +2220,11 @@
       "ticker": "SEPN",
       "shares": 77.61,
       "entry_px": 36.99,
-      "px": 53.64,
+      "px": 53.6,
       "entry_date": "2026-10-19",
-      "value": 4163.19,
+      "value": 4160.09,
       "weight": 4.12,
-      "ret": 45.01,
+      "ret": 44.9,
       "peak_px": 54.25,
       "stop_pct": null,
       "stop_px": null,
@@ -2141,11 +2234,11 @@
       "ticker": "REPX",
       "shares": 113.54,
       "entry_px": 38.59,
-      "px": 35.68,
+      "px": 35.6,
       "entry_date": "2026-10-01",
-      "value": 4051.24,
-      "weight": 4.01,
-      "ret": -7.54,
+      "value": 4042.15,
+      "weight": 4.0,
+      "ret": -7.75,
       "peak_px": 54.57,
       "stop_pct": null,
       "stop_px": null,
@@ -2155,11 +2248,11 @@
       "ticker": "IDT",
       "shares": 50.67,
       "entry_px": 80.77,
-      "px": 79.69,
+      "px": 79.68,
       "entry_date": "2026-10-05",
-      "value": 4037.79,
-      "weight": 3.99,
-      "ret": -1.34,
+      "value": 4037.28,
+      "weight": 4.0,
+      "ret": -1.35,
       "peak_px": 84.56,
       "stop_pct": null,
       "stop_px": null,
@@ -2169,11 +2262,11 @@
       "ticker": "GCT",
       "shares": 58.56,
       "entry_px": 52.93,
-      "px": 67.11,
+      "px": 67.12,
       "entry_date": "2026-10-01",
-      "value": 3929.65,
+      "value": 3930.53,
       "weight": 3.89,
-      "ret": 26.79,
+      "ret": 26.82,
       "peak_px": 73.31,
       "stop_pct": null,
       "stop_px": null,
@@ -2186,7 +2279,7 @@
       "px": 30.04,
       "entry_date": "2026-11-02",
       "value": 3916.13,
-      "weight": 3.87,
+      "weight": 3.88,
       "ret": -2.63,
       "peak_px": 34.43,
       "stop_pct": null,
@@ -2208,14 +2301,28 @@
       "room_pct": null
      },
      {
+      "ticker": "RDVT",
+      "shares": 49.91,
+      "entry_px": 79.83,
+      "px": 73.27,
+      "entry_date": "2026-10-01",
+      "value": 3656.67,
+      "weight": 3.62,
+      "ret": -8.22,
+      "peak_px": 83.16,
+      "stop_pct": null,
+      "stop_px": null,
+      "room_pct": null
+     },
+     {
       "ticker": "SBET",
       "shares": 827.13,
       "entry_px": 7.52,
-      "px": 4.45,
+      "px": 4.42,
       "entry_date": "2026-10-01",
-      "value": 3680.74,
-      "weight": 3.64,
-      "ret": -40.81,
+      "value": 3655.93,
+      "weight": 3.62,
+      "ret": -41.21,
       "peak_px": 10.24,
       "stop_pct": null,
       "stop_px": null,
@@ -2225,26 +2332,12 @@
       "ticker": "TK",
       "shares": 273.44,
       "entry_px": 14.57,
-      "px": 13.4,
+      "px": 13.37,
       "entry_date": "2026-10-01",
-      "value": 3664.14,
-      "weight": 3.63,
-      "ret": -8.03,
-      "peak_px": 15.9,
-      "stop_pct": null,
-      "stop_px": null,
-      "room_pct": null
-     },
-     {
-      "ticker": "RDVT",
-      "shares": 49.91,
-      "entry_px": 79.83,
-      "px": 73.22,
-      "entry_date": "2026-10-01",
-      "value": 3654.18,
+      "value": 3655.93,
       "weight": 3.62,
-      "ret": -8.28,
-      "peak_px": 83.16,
+      "ret": -8.24,
+      "peak_px": 15.9,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -2253,26 +2346,12 @@
       "ticker": "OSBC",
       "shares": 164.84,
       "entry_px": 24.17,
-      "px": 21.07,
+      "px": 21.04,
       "entry_date": "2026-10-01",
-      "value": 3473.08,
-      "weight": 3.44,
-      "ret": -12.83,
+      "value": 3468.13,
+      "weight": 3.43,
+      "ret": -12.95,
       "peak_px": 25.95,
-      "stop_pct": null,
-      "stop_px": null,
-      "room_pct": null
-     },
-     {
-      "ticker": "TXO",
-      "shares": 280.09,
-      "entry_px": 14.13,
-      "px": 12.02,
-      "entry_date": "2026-10-19",
-      "value": 3366.74,
-      "weight": 3.33,
-      "ret": -14.93,
-      "peak_px": 14.78,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -2281,12 +2360,26 @@
       "ticker": "FBIZ",
       "shares": 52.0,
       "entry_px": 77.34,
-      "px": 64.58,
+      "px": 64.69,
       "entry_date": "2026-11-02",
-      "value": 3358.19,
-      "weight": 3.32,
-      "ret": -16.5,
+      "value": 3363.91,
+      "weight": 3.33,
+      "ret": -16.36,
       "peak_px": 79.54,
+      "stop_pct": null,
+      "stop_px": null,
+      "room_pct": null
+     },
+     {
+      "ticker": "TXO",
+      "shares": 280.09,
+      "entry_px": 14.13,
+      "px": 11.98,
+      "entry_date": "2026-10-19",
+      "value": 3355.54,
+      "weight": 3.32,
+      "ret": -15.22,
+      "peak_px": 14.78,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -2295,26 +2388,12 @@
       "ticker": "NAT",
       "shares": 490.65,
       "entry_px": 8.12,
-      "px": 6.78,
+      "px": 6.8,
       "entry_date": "2026-10-01",
-      "value": 3326.6,
-      "weight": 3.29,
-      "ret": -16.5,
+      "value": 3336.41,
+      "weight": 3.3,
+      "ret": -16.26,
       "peak_px": 8.88,
-      "stop_pct": null,
-      "stop_px": null,
-      "room_pct": null
-     },
-     {
-      "ticker": "KMTS",
-      "shares": 140.89,
-      "entry_px": 29.21,
-      "px": 23.53,
-      "entry_date": "2026-10-26",
-      "value": 3315.04,
-      "weight": 3.28,
-      "ret": -19.45,
-      "peak_px": 31.99,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -2323,12 +2402,26 @@
       "ticker": "NECB",
       "shares": 129.48,
       "entry_px": 27.36,
-      "px": 25.48,
+      "px": 25.67,
       "entry_date": "2026-10-19",
-      "value": 3299.27,
-      "weight": 3.26,
-      "ret": -6.87,
+      "value": 3323.87,
+      "weight": 3.29,
+      "ret": -6.18,
       "peak_px": 30.51,
+      "stop_pct": null,
+      "stop_px": null,
+      "room_pct": null
+     },
+     {
+      "ticker": "KMTS",
+      "shares": 140.89,
+      "entry_px": 29.21,
+      "px": 23.56,
+      "entry_date": "2026-10-26",
+      "value": 3319.26,
+      "weight": 3.29,
+      "ret": -19.34,
+      "peak_px": 31.99,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -2337,11 +2430,11 @@
       "ticker": "TEN",
       "shares": 70.83,
       "entry_px": 50.67,
-      "px": 46.4,
+      "px": 46.48,
       "entry_date": "2026-10-05",
-      "value": 3286.52,
-      "weight": 3.25,
-      "ret": -8.43,
+      "value": 3292.19,
+      "weight": 3.26,
+      "ret": -8.27,
       "peak_px": 56.73,
       "stop_pct": null,
       "stop_px": null,
@@ -2630,60 +2723,60 @@
      "contributors": [
       {
        "ticker": "SEPN",
-       "pl": 1582.38,
-       "pct": 1.582
+       "pl": 1578.58,
+       "pct": 1.579
       },
       {
        "ticker": "ETON",
-       "pl": 1504.49,
-       "pct": 1.504
+       "pl": 1503.25,
+       "pct": 1.503
       },
       {
        "ticker": "IBEX",
-       "pl": 1346.63,
-       "pct": 1.347
+       "pl": 1348.72,
+       "pct": 1.349
       },
       {
        "ticker": "GCT",
-       "pl": 1175.54,
-       "pct": 1.176
+       "pl": 1176.78,
+       "pct": 1.177
       },
       {
        "ticker": "CLMB",
-       "pl": 977.02,
-       "pct": 0.977
+       "pl": 969.93,
+       "pct": 0.97
       },
       {
        "ticker": "GNE",
-       "pl": 846.4,
-       "pct": 0.846
+       "pl": 858.36,
+       "pct": 0.858
       },
       {
        "ticker": "CBLL",
-       "pl": 828.03,
-       "pct": 0.828
+       "pl": 829.45,
+       "pct": 0.829
       },
       {
        "ticker": "NXDR",
-       "pl": 798.01,
-       "pct": 0.798
+       "pl": 785.54,
+       "pct": 0.786
       },
       {
        "ticker": "AMPL",
-       "pl": 704.5,
-       "pct": 0.705
+       "pl": 693.66,
+       "pct": 0.694
       },
       {
        "ticker": "LIND",
-       "pl": 449.89,
-       "pct": 0.45
+       "pl": 447.41,
+       "pct": 0.447
       }
      ],
      "detractors": [
       {
        "ticker": "SBET",
-       "pl": -3389.87,
-       "pct": -3.39
+       "pl": -3423.07,
+       "pct": -3.423
       },
       {
        "ticker": "ARHS",
@@ -2691,31 +2784,31 @@
        "pct": -0.766
       },
       {
-       "ticker": "NAT",
-       "pl": -728.07,
-       "pct": -0.728
+       "ticker": "REPX",
+       "pl": -721.26,
+       "pct": -0.721
       },
       {
-       "ticker": "REPX",
-       "pl": -709.63,
-       "pct": -0.71
+       "ticker": "NAT",
+       "pl": -717.21,
+       "pct": -0.717
       },
       {
        "ticker": "KMTS",
-       "pl": -706.58,
-       "pct": -0.707
+       "pl": -701.03,
+       "pct": -0.701
       }
      ],
-     "unrealised_pct": 0.94,
+     "unrealised_pct": 0.92,
      "realised_pct": 1.57,
      "cost_pct": -1.07,
-     "total_pct": 1.44,
-     "actual_pct": 1.44,
-     "residual_pct": 0.0,
+     "total_pct": 1.43,
+     "actual_pct": 1.43,
+     "residual_pct": -0.0,
      "reconciles": true,
      "top_n": 3,
      "top_pct": 4.43,
-     "ex_top_pct": -2.99,
+     "ex_top_pct": -3.0,
      "winners": 11,
      "losers": 14
     },
@@ -2724,11 +2817,11 @@
       "ticker": "GNE",
       "shares": 298.85,
       "entry_px": 16.51,
-      "px": 19.34,
+      "px": 19.38,
       "entry_date": "2026-10-01",
-      "value": 5779.82,
-      "weight": 5.7,
-      "ret": 17.16,
+      "value": 5791.78,
+      "weight": 5.71,
+      "ret": 17.4,
       "peak_px": 19.99,
       "stop_pct": null,
       "stop_px": null,
@@ -2738,11 +2831,11 @@
       "ticker": "PAYS",
       "shares": 378.74,
       "entry_px": 14.41,
-      "px": 14.91,
+      "px": 14.94,
       "entry_date": "2026-10-01",
-      "value": 5647.09,
-      "weight": 5.57,
-      "ret": 3.47,
+      "value": 5658.45,
+      "weight": 5.58,
+      "ret": 3.68,
       "peak_px": 16.16,
       "stop_pct": null,
       "stop_px": null,
@@ -2752,11 +2845,11 @@
       "ticker": "GCT",
       "shares": 82.9,
       "entry_px": 52.93,
-      "px": 67.11,
+      "px": 67.12,
       "entry_date": "2026-10-01",
-      "value": 5563.51,
-      "weight": 5.48,
-      "ret": 26.79,
+      "value": 5564.75,
+      "weight": 5.49,
+      "ret": 26.82,
       "peak_px": 73.31,
       "stop_pct": null,
       "stop_px": null,
@@ -2766,11 +2859,11 @@
       "ticker": "REPX",
       "shares": 145.31,
       "entry_px": 40.56,
-      "px": 35.68,
+      "px": 35.6,
       "entry_date": "2026-10-01",
-      "value": 5184.82,
-      "weight": 5.11,
-      "ret": -12.04,
+      "value": 5173.19,
+      "weight": 5.1,
+      "ret": -12.24,
       "peak_px": 54.57,
       "stop_pct": null,
       "stop_px": null,
@@ -2780,11 +2873,11 @@
       "ticker": "SEPN",
       "shares": 95.04,
       "entry_px": 36.99,
-      "px": 53.64,
+      "px": 53.6,
       "entry_date": "2026-10-19",
-      "value": 5097.84,
-      "weight": 5.03,
-      "ret": 45.01,
+      "value": 5094.04,
+      "weight": 5.02,
+      "ret": 44.9,
       "peak_px": 54.25,
       "stop_pct": null,
       "stop_px": null,
@@ -2794,11 +2887,11 @@
       "ticker": "SBET",
       "shares": 1106.59,
       "entry_px": 7.51,
-      "px": 4.45,
+      "px": 4.42,
       "entry_date": "2026-10-01",
-      "value": 4924.35,
-      "weight": 4.85,
-      "ret": -40.77,
+      "value": 4891.15,
+      "weight": 4.82,
+      "ret": -41.17,
       "peak_px": 10.24,
       "stop_pct": null,
       "stop_px": null,
@@ -2808,11 +2901,11 @@
       "ticker": "RDVT",
       "shares": 64.62,
       "entry_px": 79.83,
-      "px": 73.22,
+      "px": 73.27,
       "entry_date": "2026-10-01",
-      "value": 4731.75,
-      "weight": 4.66,
-      "ret": -8.28,
+      "value": 4734.98,
+      "weight": 4.67,
+      "ret": -8.22,
       "peak_px": 83.16,
       "stop_pct": null,
       "stop_px": null,
@@ -2822,11 +2915,11 @@
       "ticker": "ETON",
       "shares": 62.3,
       "entry_px": 49.89,
-      "px": 74.04,
+      "px": 74.02,
       "entry_date": "2026-10-01",
-      "value": 4612.54,
+      "value": 4611.29,
       "weight": 4.55,
-      "ret": 48.41,
+      "ret": 48.37,
       "peak_px": 74.47,
       "stop_pct": null,
       "stop_px": null,
@@ -2836,11 +2929,11 @@
       "ticker": "CBLL",
       "shares": 142.27,
       "entry_px": 25.87,
-      "px": 31.69,
+      "px": 31.7,
       "entry_date": "2026-10-19",
-      "value": 4508.65,
-      "weight": 4.44,
-      "ret": 22.5,
+      "value": 4510.07,
+      "weight": 4.45,
+      "ret": 22.54,
       "peak_px": 32.25,
       "stop_pct": null,
       "stop_px": null,
@@ -2850,11 +2943,11 @@
       "ticker": "IBEX",
       "shares": 69.77,
       "entry_px": 43.21,
-      "px": 62.51,
+      "px": 62.54,
       "entry_date": "2026-10-01",
-      "value": 4361.54,
+      "value": 4363.64,
       "weight": 4.3,
-      "ret": 44.67,
+      "ret": 44.74,
       "peak_px": 63.41,
       "stop_pct": null,
       "stop_px": null,
@@ -2864,11 +2957,11 @@
       "ticker": "KMTS",
       "shares": 185.18,
       "entry_px": 27.35,
-      "px": 23.53,
+      "px": 23.56,
       "entry_date": "2026-10-26",
-      "value": 4357.31,
+      "value": 4362.86,
       "weight": 4.3,
-      "ret": -13.95,
+      "ret": -13.84,
       "peak_px": 31.99,
       "stop_pct": null,
       "stop_px": null,
@@ -2878,11 +2971,11 @@
       "ticker": "TK",
       "shares": 313.75,
       "entry_px": 15.03,
-      "px": 13.4,
+      "px": 13.37,
       "entry_date": "2026-10-01",
-      "value": 4204.18,
+      "value": 4194.77,
       "weight": 4.14,
-      "ret": -10.83,
+      "ret": -11.03,
       "peak_px": 15.9,
       "stop_pct": null,
       "stop_px": null,
@@ -2892,11 +2985,11 @@
       "ticker": "NECB",
       "shares": 162.05,
       "entry_px": 28.15,
-      "px": 25.48,
+      "px": 25.67,
       "entry_date": "2026-10-19",
-      "value": 4129.03,
-      "weight": 4.07,
-      "ret": -9.47,
+      "value": 4159.82,
+      "weight": 4.1,
+      "ret": -8.8,
       "peak_px": 30.51,
       "stop_pct": null,
       "stop_px": null,
@@ -2920,11 +3013,11 @@
       "ticker": "NAT",
       "shares": 543.34,
       "entry_px": 8.12,
-      "px": 6.78,
+      "px": 6.8,
       "entry_date": "2026-10-01",
-      "value": 3683.83,
-      "weight": 3.63,
-      "ret": -16.5,
+      "value": 3694.69,
+      "weight": 3.64,
+      "ret": -16.26,
       "peak_px": 8.88,
       "stop_pct": null,
       "stop_px": null,
@@ -2934,11 +3027,11 @@
       "ticker": "LIND",
       "shares": 82.68,
       "entry_px": 34.98,
-      "px": 40.42,
+      "px": 40.39,
       "entry_date": "2026-10-12",
-      "value": 3342.04,
+      "value": 3339.56,
       "weight": 3.29,
-      "ret": 15.56,
+      "ret": 15.47,
       "peak_px": 40.75,
       "stop_pct": null,
       "stop_px": null,
@@ -2948,11 +3041,11 @@
       "ticker": "CLMB",
       "shares": 70.85,
       "entry_px": 33.2,
-      "px": 46.99,
+      "px": 46.89,
       "entry_date": "2026-10-12",
-      "value": 3329.23,
+      "value": 3322.14,
       "weight": 3.28,
-      "ret": 41.54,
+      "ret": 41.23,
       "peak_px": 48.49,
       "stop_pct": null,
       "stop_px": null,
@@ -2962,11 +3055,11 @@
       "ticker": "TEN",
       "shares": 71.41,
       "entry_px": 50.53,
-      "px": 46.4,
+      "px": 46.48,
       "entry_date": "2026-10-05",
-      "value": 3313.59,
+      "value": 3319.31,
       "weight": 3.27,
-      "ret": -8.17,
+      "ret": -8.01,
       "peak_px": 56.73,
       "stop_pct": null,
       "stop_px": null,
@@ -2976,11 +3069,11 @@
       "ticker": "NXDR",
       "shares": 1246.89,
       "entry_px": 2.0,
-      "px": 2.64,
+      "px": 2.63,
       "entry_date": "2026-11-19",
-      "value": 3291.79,
-      "weight": 3.24,
-      "ret": 32.0,
+      "value": 3279.32,
+      "weight": 3.23,
+      "ret": 31.5,
       "peak_px": 2.65,
       "stop_pct": null,
       "stop_px": null,
@@ -2990,11 +3083,11 @@
       "ticker": "FBIZ",
       "shares": 48.48,
       "entry_px": 75.87,
-      "px": 64.58,
+      "px": 64.69,
       "entry_date": "2026-11-02",
-      "value": 3130.72,
+      "value": 3136.05,
       "weight": 3.09,
-      "ret": -14.88,
+      "ret": -14.73,
       "peak_px": 79.54,
       "stop_pct": null,
       "stop_px": null,
@@ -3004,11 +3097,11 @@
       "ticker": "TXO",
       "shares": 237.72,
       "entry_px": 14.13,
-      "px": 12.02,
+      "px": 11.98,
       "entry_date": "2026-10-19",
-      "value": 2857.4,
-      "weight": 2.82,
-      "ret": -14.93,
+      "value": 2847.9,
+      "weight": 2.81,
+      "ret": -15.22,
       "peak_px": 14.78,
       "stop_pct": null,
       "stop_px": null,
@@ -3018,11 +3111,11 @@
       "ticker": "IDT",
       "shares": 33.42,
       "entry_px": 80.77,
-      "px": 79.69,
+      "px": 79.68,
       "entry_date": "2026-10-05",
-      "value": 2663.23,
+      "value": 2662.89,
       "weight": 2.63,
-      "ret": -1.34,
+      "ret": -1.35,
       "peak_px": 84.56,
       "stop_pct": null,
       "stop_px": null,
@@ -3032,11 +3125,11 @@
       "ticker": "AMPL",
       "shares": 135.48,
       "entry_px": 14.08,
-      "px": 19.28,
+      "px": 19.2,
       "entry_date": "2026-10-01",
-      "value": 2612.08,
-      "weight": 2.57,
-      "ret": 36.93,
+      "value": 2601.24,
+      "weight": 2.56,
+      "ret": 36.36,
       "peak_px": 20.55,
       "stop_pct": null,
       "stop_px": null,
@@ -3046,11 +3139,11 @@
       "ticker": "OSBC",
       "shares": 100.22,
       "entry_px": 24.17,
-      "px": 21.07,
+      "px": 21.04,
       "entry_date": "2026-10-01",
-      "value": 2111.56,
+      "value": 2108.55,
       "weight": 2.08,
-      "ret": -12.83,
+      "ret": -12.95,
       "peak_px": 25.95,
       "stop_pct": null,
       "stop_px": null,
@@ -3353,93 +3446,93 @@
      "contributors": [
       {
        "ticker": "ETON",
-       "pl": 1479.61,
-       "pct": 1.48
+       "pl": 1478.13,
+       "pct": 1.478
       },
       {
        "ticker": "AMPL",
-       "pl": 1269.56,
-       "pct": 1.27
+       "pl": 1246.92,
+       "pct": 1.247
       },
       {
        "ticker": "LIND",
-       "pl": 1005.11,
-       "pct": 1.005
+       "pl": 1001.62,
+       "pct": 1.002
       },
       {
        "ticker": "GCT",
-       "pl": 929.0,
-       "pct": 0.929
+       "pl": 930.18,
+       "pct": 0.93
       },
       {
        "ticker": "NXDR",
-       "pl": 538.41,
-       "pct": 0.538
+       "pl": 514.93,
+       "pct": 0.515
       },
       {
        "ticker": "CBLL",
-       "pl": 366.72,
-       "pct": 0.367
+       "pl": 368.36,
+       "pct": 0.368
       },
       {
        "ticker": "IBEX",
-       "pl": 309.09,
-       "pct": 0.309
+       "pl": 311.49,
+       "pct": 0.311
       },
       {
        "ticker": "PAYS",
-       "pl": 293.87,
-       "pct": 0.294
+       "pl": 303.89,
+       "pct": 0.304
       },
       {
        "ticker": "RDVT",
-       "pl": 281.43,
-       "pct": 0.281
+       "pl": 284.93,
+       "pct": 0.285
       },
       {
        "ticker": "IDT",
-       "pl": 49.51,
-       "pct": 0.05
+       "pl": 48.92,
+       "pct": 0.049
       }
      ],
      "detractors": [
+      {
+       "ticker": "SBET",
+       "pl": -140.68,
+       "pct": -0.141
+      },
       {
        "ticker": "AGIO",
        "pl": -135.88,
        "pct": -0.136
       },
       {
-       "ticker": "SBET",
-       "pl": -98.01,
-       "pct": -0.098
-      },
-      {
        "ticker": "SEPN",
-       "pl": 4.42,
-       "pct": 0.004
+       "pl": 0.0,
+       "pct": 0.0
       },
       {
        "ticker": "TEN",
-       "pl": 10.46,
-       "pct": 0.01
+       "pl": 18.83,
+       "pct": 0.019
       },
       {
        "ticker": "GNE",
-       "pl": 15.34,
-       "pct": 0.015
+       "pl": 27.61,
+       "pct": 0.028
       }
      ],
-     "unrealised_pct": 6.32,
+     "unrealised_pct": 6.26,
      "realised_pct": -12.31,
      "cost_pct": -2.93,
-     "total_pct": -8.93,
-     "actual_pct": -8.93,
+     "total_pct": -8.98,
+     "actual_pct": -8.98,
      "residual_pct": 0.0,
      "reconciles": true,
      "top_n": 3,
-     "top_pct": 3.75,
-     "ex_top_pct": -12.68,
-     "winners": 13,
+     "top_pct": 3.73,
+     "ex_top_pct": -12.71,
+     "winners": 12,
      "losers": 2
     },
     "holdings": [
@@ -3447,67 +3540,67 @@
       "ticker": "SBET",
       "shares": 1422.39,
       "entry_px": 4.52,
-      "px": 4.45,
+      "px": 4.42,
       "entry_date": "2026-11-26",
-      "value": 6329.63,
-      "weight": 6.95,
-      "ret": -1.52,
+      "value": 6286.96,
+      "weight": 6.91,
+      "ret": -2.19,
       "peak_px": 5.07,
       "stop_pct": 31.2,
       "stop_px": 3.49,
-      "room_pct": 27.5
+      "room_pct": 26.7
      },
      {
       "ticker": "NXDR",
       "shares": 2348.07,
       "entry_px": 2.41,
-      "px": 2.64,
+      "px": 2.63,
       "entry_date": "2026-11-30",
-      "value": 6198.91,
-      "weight": 6.81,
-      "ret": 9.51,
+      "value": 6175.43,
+      "weight": 6.79,
+      "ret": 9.1,
       "peak_px": 2.65,
       "stop_pct": 19.2,
       "stop_px": 2.14,
-      "room_pct": 23.5
+      "room_pct": 23.0
      },
      {
       "ticker": "GNE",
       "shares": 306.75,
       "entry_px": 19.29,
-      "px": 19.34,
+      "px": 19.38,
       "entry_date": "2026-12-17",
-      "value": 5932.48,
-      "weight": 6.51,
-      "ret": 0.26,
+      "value": 5944.75,
+      "weight": 6.53,
+      "ret": 0.47,
       "peak_px": 19.99,
       "stop_pct": 10.0,
       "stop_px": 17.99,
-      "room_pct": 7.5
+      "room_pct": 7.7
      },
      {
       "ticker": "SEPN",
       "shares": 110.39,
       "entry_px": 53.6,
-      "px": 53.64,
+      "px": 53.6,
       "entry_date": "2026-12-17",
-      "value": 5921.55,
+      "value": 5917.14,
       "weight": 6.5,
-      "ret": 0.07,
+      "ret": 0.0,
       "peak_px": 54.25,
       "stop_pct": 28.1,
       "stop_px": 39.01,
-      "room_pct": 37.5
+      "room_pct": 37.4
      },
      {
       "ticker": "ETON",
       "shares": 74.25,
       "entry_px": 54.11,
-      "px": 74.04,
+      "px": 74.02,
       "entry_date": "2026-10-01",
-      "value": 5497.22,
+      "value": 5495.73,
       "weight": 6.04,
-      "ret": 36.83,
+      "ret": 36.79,
       "peak_px": 74.47,
       "stop_pct": 40.0,
       "stop_px": 44.68,
@@ -3517,25 +3610,25 @@
       "ticker": "AMPL",
       "shares": 282.98,
       "entry_px": 14.79,
-      "px": 19.28,
+      "px": 19.2,
       "entry_date": "2026-10-01",
-      "value": 5455.82,
-      "weight": 5.99,
-      "ret": 30.33,
+      "value": 5433.18,
+      "weight": 5.97,
+      "ret": 29.79,
       "peak_px": 20.55,
       "stop_pct": 22.6,
       "stop_px": 15.91,
-      "room_pct": 21.2
+      "room_pct": 20.7
      },
      {
       "ticker": "GCT",
       "shares": 78.48,
       "entry_px": 55.27,
-      "px": 67.11,
+      "px": 67.12,
       "entry_date": "2026-10-01",
-      "value": 5266.81,
-      "weight": 5.78,
-      "ret": 21.42,
+      "value": 5267.99,
+      "weight": 5.79,
+      "ret": 21.44,
       "peak_px": 73.31,
       "stop_pct": 20.8,
       "stop_px": 58.09,
@@ -3545,11 +3638,11 @@
       "ticker": "CBLL",
       "shares": 164.45,
       "entry_px": 29.46,
-      "px": 31.69,
+      "px": 31.7,
       "entry_date": "2026-11-26",
-      "value": 5211.3,
-      "weight": 5.72,
-      "ret": 7.57,
+      "value": 5212.95,
+      "weight": 5.73,
+      "ret": 7.6,
       "peak_px": 32.25,
       "stop_pct": 20.5,
       "stop_px": 25.64,
@@ -3559,25 +3652,25 @@
       "ticker": "RDVT",
       "shares": 70.01,
       "entry_px": 69.2,
-      "px": 73.22,
+      "px": 73.27,
       "entry_date": "2026-11-26",
-      "value": 5126.02,
-      "weight": 5.63,
-      "ret": 5.81,
+      "value": 5129.52,
+      "weight": 5.64,
+      "ret": 5.88,
       "peak_px": 76.49,
       "stop_pct": 18.6,
       "stop_px": 62.26,
-      "room_pct": 17.6
+      "room_pct": 17.7
      },
      {
       "ticker": "IBEX",
       "shares": 80.07,
       "entry_px": 58.65,
-      "px": 62.51,
+      "px": 62.54,
       "entry_date": "2026-11-30",
-      "value": 5005.43,
+      "value": 5007.83,
       "weight": 5.5,
-      "ret": 6.58,
+      "ret": 6.63,
       "peak_px": 63.41,
       "stop_pct": 12.2,
       "stop_px": 55.67,
@@ -3587,53 +3680,53 @@
       "ticker": "PAYS",
       "shares": 333.94,
       "entry_px": 14.03,
-      "px": 14.91,
+      "px": 14.94,
       "entry_date": "2026-12-10",
-      "value": 4979.04,
-      "weight": 5.47,
-      "ret": 6.27,
-      "peak_px": 14.91,
+      "value": 4989.06,
+      "weight": 5.48,
+      "ret": 6.49,
+      "peak_px": 14.96,
       "stop_pct": 30.4,
-      "stop_px": 10.37,
-      "room_pct": 43.7
+      "stop_px": 10.41,
+      "room_pct": 43.5
      },
      {
       "ticker": "TEN",
       "shares": 104.63,
       "entry_px": 46.3,
-      "px": 46.4,
+      "px": 46.48,
       "entry_date": "2026-11-26",
-      "value": 4855.05,
-      "weight": 5.33,
-      "ret": 0.22,
+      "value": 4863.42,
+      "weight": 5.34,
+      "ret": 0.39,
       "peak_px": 49,
       "stop_pct": 16.8,
       "stop_px": 40.79,
-      "room_pct": 13.7
+      "room_pct": 13.9
      },
      {
       "ticker": "LIND",
       "shares": 116.33,
       "entry_px": 31.78,
-      "px": 40.42,
+      "px": 40.39,
       "entry_date": "2026-11-26",
-      "value": 4702.16,
+      "value": 4698.67,
       "weight": 5.16,
-      "ret": 27.19,
+      "ret": 27.09,
       "peak_px": 40.75,
       "stop_pct": 20.7,
       "stop_px": 32.3,
-      "room_pct": 25.2
+      "room_pct": 25.1
      },
      {
       "ticker": "IDT",
       "shares": 58.94,
       "entry_px": 78.85,
-      "px": 79.69,
+      "px": 79.68,
       "entry_date": "2026-12-10",
-      "value": 4696.73,
+      "value": 4696.15,
       "weight": 5.16,
-      "ret": 1.07,
+      "ret": 1.05,
       "peak_px": 80.26,
       "stop_pct": 11.5,
       "stop_px": 71.04,
@@ -3936,60 +4029,60 @@
      "contributors": [
       {
        "ticker": "SEPN",
-       "pl": 906.46,
-       "pct": 0.906
+       "pl": 904.29,
+       "pct": 0.904
       },
       {
        "ticker": "IBEX",
-       "pl": 801.28,
-       "pct": 0.801
+       "pl": 802.61,
+       "pct": 0.803
       },
       {
        "ticker": "NXDR",
-       "pl": 775.12,
-       "pct": 0.775
+       "pl": 763.01,
+       "pct": 0.763
       },
       {
        "ticker": "ETON",
-       "pl": 717.6,
-       "pct": 0.718
+       "pl": 716.89,
+       "pct": 0.717
       },
       {
        "ticker": "AMPL",
-       "pl": 674.0,
-       "pct": 0.674
+       "pl": 663.35,
+       "pct": 0.663
       },
       {
        "ticker": "CLMB",
-       "pl": 576.36,
-       "pct": 0.576
+       "pl": 570.94,
+       "pct": 0.571
       },
       {
        "ticker": "CBLL",
-       "pl": 514.79,
-       "pct": 0.515
+       "pl": 515.73,
+       "pct": 0.516
       },
       {
        "ticker": "GCT",
-       "pl": 466.89,
+       "pl": 467.47,
        "pct": 0.467
       },
       {
        "ticker": "LIND",
-       "pl": 320.56,
-       "pct": 0.321
+       "pl": 318.27,
+       "pct": 0.318
       },
       {
        "ticker": "GNE",
-       "pl": 268.73,
-       "pct": 0.269
+       "pl": 273.86,
+       "pct": 0.274
       }
      ],
      "detractors": [
       {
        "ticker": "SBET",
-       "pl": -1709.63,
-       "pct": -1.71
+       "pl": -1727.46,
+       "pct": -1.727
       },
       {
        "ticker": "ARHS",
@@ -3998,30 +4091,30 @@
       },
       {
        "ticker": "KMTS",
-       "pl": -650.12,
-       "pct": -0.65
+       "pl": -646.24,
+       "pct": -0.646
       },
       {
        "ticker": "NAT",
-       "pl": -612.88,
-       "pct": -0.613
+       "pl": -603.79,
+       "pct": -0.604
       },
       {
        "ticker": "FBIZ",
-       "pl": -395.47,
-       "pct": -0.395
+       "pl": -391.31,
+       "pct": -0.391
       }
      ],
-     "unrealised_pct": 0.26,
+     "unrealised_pct": 0.24,
      "realised_pct": -2.21,
      "cost_pct": -1.2,
-     "total_pct": -3.16,
-     "actual_pct": -3.16,
+     "total_pct": -3.18,
+     "actual_pct": -3.18,
      "residual_pct": -0.0,
      "reconciles": true,
      "top_n": 3,
-     "top_pct": 2.48,
-     "ex_top_pct": -5.64,
+     "top_pct": 2.47,
+     "ex_top_pct": -5.65,
      "winners": 11,
      "losers": 14
     },
@@ -4030,26 +4123,12 @@
       "ticker": "NXDR",
       "shares": 1211.13,
       "entry_px": 2.0,
-      "px": 2.64,
+      "px": 2.63,
       "entry_date": "2026-11-19",
-      "value": 3197.39,
-      "weight": 3.3,
-      "ret": 32.0,
+      "value": 3185.28,
+      "weight": 3.29,
+      "ret": 31.5,
       "peak_px": 2.65,
-      "stop_pct": null,
-      "stop_px": null,
-      "room_pct": null
-     },
-     {
-      "ticker": "LIND",
-      "shares": 76.27,
-      "entry_px": 36.22,
-      "px": 40.42,
-      "entry_date": "2026-10-12",
-      "value": 3082.74,
-      "weight": 3.18,
-      "ret": 11.61,
-      "peak_px": 40.75,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -4058,12 +4137,26 @@
       "ticker": "NAT",
       "shares": 454.57,
       "entry_px": 8.13,
-      "px": 6.78,
+      "px": 6.8,
       "entry_date": "2026-10-01",
-      "value": 3081.99,
-      "weight": 3.18,
-      "ret": -16.59,
+      "value": 3091.08,
+      "weight": 3.19,
+      "ret": -16.34,
       "peak_px": 8.88,
+      "stop_pct": null,
+      "stop_px": null,
+      "room_pct": null
+     },
+     {
+      "ticker": "LIND",
+      "shares": 76.27,
+      "entry_px": 36.22,
+      "px": 40.39,
+      "entry_date": "2026-10-12",
+      "value": 3080.46,
+      "weight": 3.18,
+      "ret": 11.52,
+      "peak_px": 40.75,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -4072,11 +4165,11 @@
       "ticker": "KMTS",
       "shares": 129.61,
       "entry_px": 28.55,
-      "px": 23.53,
+      "px": 23.56,
       "entry_date": "2026-10-26",
-      "value": 3049.67,
+      "value": 3053.56,
       "weight": 3.15,
-      "ret": -17.57,
+      "ret": -17.47,
       "peak_px": 31.99,
       "stop_pct": null,
       "stop_px": null,
@@ -4086,11 +4179,11 @@
       "ticker": "CBLL",
       "shares": 94.0,
       "entry_px": 26.21,
-      "px": 31.69,
+      "px": 31.7,
       "entry_date": "2026-10-19",
-      "value": 2978.72,
+      "value": 2979.66,
       "weight": 3.08,
-      "ret": 20.89,
+      "ret": 20.93,
       "peak_px": 32.25,
       "stop_pct": null,
       "stop_px": null,
@@ -4100,11 +4193,11 @@
       "ticker": "SEPN",
       "shares": 54.44,
       "entry_px": 36.99,
-      "px": 53.64,
+      "px": 53.6,
       "entry_date": "2026-10-19",
-      "value": 2920.28,
-      "weight": 3.02,
-      "ret": 45.01,
+      "value": 2918.11,
+      "weight": 3.01,
+      "ret": 44.9,
       "peak_px": 54.25,
       "stop_pct": null,
       "stop_px": null,
@@ -4114,26 +4207,12 @@
       "ticker": "IBEX",
       "shares": 44.38,
       "entry_px": 44.45,
-      "px": 62.51,
+      "px": 62.54,
       "entry_date": "2026-10-01",
-      "value": 2774.2,
-      "weight": 2.86,
-      "ret": 40.61,
+      "value": 2775.53,
+      "weight": 2.87,
+      "ret": 40.68,
       "peak_px": 63.41,
-      "stop_pct": null,
-      "stop_px": null,
-      "room_pct": null
-     },
-     {
-      "ticker": "SBET",
-      "shares": 594.29,
-      "entry_px": 7.33,
-      "px": 4.45,
-      "entry_date": "2026-10-01",
-      "value": 2644.61,
-      "weight": 2.73,
-      "ret": -39.26,
-      "peak_px": 10.24,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -4142,11 +4221,11 @@
       "ticker": "ETON",
       "shares": 35.72,
       "entry_px": 53.95,
-      "px": 74.04,
+      "px": 74.02,
       "entry_date": "2026-10-01",
-      "value": 2644.41,
+      "value": 2643.7,
       "weight": 2.73,
-      "ret": 37.24,
+      "ret": 37.21,
       "peak_px": 74.47,
       "stop_pct": null,
       "stop_px": null,
@@ -4156,12 +4235,26 @@
       "ticker": "RDVT",
       "shares": 35.87,
       "entry_px": 76.53,
-      "px": 73.22,
+      "px": 73.27,
       "entry_date": "2026-10-01",
-      "value": 2626.51,
+      "value": 2628.3,
       "weight": 2.71,
-      "ret": -4.32,
+      "ret": -4.26,
       "peak_px": 83.16,
+      "stop_pct": null,
+      "stop_px": null,
+      "room_pct": null
+     },
+     {
+      "ticker": "SBET",
+      "shares": 594.29,
+      "entry_px": 7.33,
+      "px": 4.42,
+      "entry_date": "2026-10-01",
+      "value": 2626.78,
+      "weight": 2.71,
+      "ret": -39.67,
+      "peak_px": 10.24,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -4170,11 +4263,11 @@
       "ticker": "PAYS",
       "shares": 175.59,
       "entry_px": 14.51,
-      "px": 14.91,
+      "px": 14.94,
       "entry_date": "2026-10-01",
-      "value": 2618.0,
-      "weight": 2.7,
-      "ret": 2.75,
+      "value": 2623.27,
+      "weight": 2.71,
+      "ret": 2.95,
       "peak_px": 16.16,
       "stop_pct": null,
       "stop_px": null,
@@ -4184,11 +4277,11 @@
       "ticker": "GCT",
       "shares": 38.72,
       "entry_px": 55.05,
-      "px": 67.11,
+      "px": 67.12,
       "entry_date": "2026-10-01",
-      "value": 2598.44,
+      "value": 2599.02,
       "weight": 2.68,
-      "ret": 21.9,
+      "ret": 21.93,
       "peak_px": 73.31,
       "stop_pct": null,
       "stop_px": null,
@@ -4198,11 +4291,11 @@
       "ticker": "TEN",
       "shares": 55.66,
       "entry_px": 49.78,
-      "px": 46.4,
+      "px": 46.48,
       "entry_date": "2026-10-05",
-      "value": 2582.46,
+      "value": 2586.91,
       "weight": 2.67,
-      "ret": -6.79,
+      "ret": -6.63,
       "peak_px": 56.73,
       "stop_pct": null,
       "stop_px": null,
@@ -4212,11 +4305,11 @@
       "ticker": "AMPL",
       "shares": 133.13,
       "entry_px": 14.22,
-      "px": 19.28,
+      "px": 19.2,
       "entry_date": "2026-10-01",
-      "value": 2566.79,
-      "weight": 2.65,
-      "ret": 35.61,
+      "value": 2556.13,
+      "weight": 2.64,
+      "ret": 35.05,
       "peak_px": 20.55,
       "stop_pct": null,
       "stop_px": null,
@@ -4226,11 +4319,11 @@
       "ticker": "CLMB",
       "shares": 54.19,
       "entry_px": 36.35,
-      "px": 46.99,
+      "px": 46.89,
       "entry_date": "2026-10-12",
-      "value": 2546.51,
-      "weight": 2.63,
-      "ret": 29.25,
+      "value": 2541.09,
+      "weight": 2.62,
+      "ret": 28.98,
       "peak_px": 48.49,
       "stop_pct": null,
       "stop_px": null,
@@ -4240,11 +4333,11 @@
       "ticker": "REPX",
       "shares": 71.19,
       "entry_px": 39.93,
-      "px": 35.68,
+      "px": 35.6,
       "entry_date": "2026-10-01",
-      "value": 2539.89,
+      "value": 2534.19,
       "weight": 2.62,
-      "ret": -10.64,
+      "ret": -10.84,
       "peak_px": 54.57,
       "stop_pct": null,
       "stop_px": null,
@@ -4254,11 +4347,11 @@
       "ticker": "IDT",
       "shares": 31.79,
       "entry_px": 80.72,
-      "px": 79.69,
+      "px": 79.68,
       "entry_date": "2026-10-05",
-      "value": 2533.62,
+      "value": 2533.3,
       "weight": 2.62,
-      "ret": -1.28,
+      "ret": -1.29,
       "peak_px": 84.56,
       "stop_pct": null,
       "stop_px": null,
@@ -4268,11 +4361,11 @@
       "ticker": "TXO",
       "shares": 210.58,
       "entry_px": 13.65,
-      "px": 12.02,
+      "px": 11.98,
       "entry_date": "2026-10-19",
-      "value": 2531.23,
+      "value": 2522.8,
       "weight": 2.61,
-      "ret": -11.92,
+      "ret": -12.21,
       "peak_px": 14.78,
       "stop_pct": null,
       "stop_px": null,
@@ -4296,26 +4389,12 @@
       "ticker": "TK",
       "shares": 186.04,
       "entry_px": 14.56,
-      "px": 13.4,
+      "px": 13.37,
       "entry_date": "2026-10-01",
-      "value": 2492.96,
+      "value": 2487.38,
       "weight": 2.57,
-      "ret": -7.94,
+      "ret": -8.15,
       "peak_px": 15.9,
-      "stop_pct": null,
-      "stop_px": null,
-      "room_pct": null
-     },
-     {
-      "ticker": "GNE",
-      "shares": 128.16,
-      "entry_px": 17.24,
-      "px": 19.34,
-      "entry_date": "2026-10-01",
-      "value": 2478.67,
-      "weight": 2.56,
-      "ret": 12.16,
-      "peak_px": 19.99,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -4324,12 +4403,26 @@
       "ticker": "NECB",
       "shares": 96.8,
       "entry_px": 27.59,
-      "px": 25.48,
+      "px": 25.67,
       "entry_date": "2026-10-19",
-      "value": 2466.45,
-      "weight": 2.55,
-      "ret": -7.66,
+      "value": 2484.85,
+      "weight": 2.57,
+      "ret": -6.97,
       "peak_px": 30.51,
+      "stop_pct": null,
+      "stop_px": null,
+      "room_pct": null
+     },
+     {
+      "ticker": "GNE",
+      "shares": 128.16,
+      "entry_px": 17.24,
+      "px": 19.38,
+      "entry_date": "2026-10-01",
+      "value": 2483.8,
+      "weight": 2.57,
+      "ret": 12.39,
+      "peak_px": 19.99,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -4352,11 +4445,11 @@
       "ticker": "OSBC",
       "shares": 116.67,
       "entry_px": 23.86,
-      "px": 21.07,
+      "px": 21.04,
       "entry_date": "2026-10-01",
-      "value": 2458.26,
+      "value": 2454.76,
       "weight": 2.54,
-      "ret": -11.69,
+      "ret": -11.82,
       "peak_px": 25.95,
       "stop_pct": null,
       "stop_px": null,
@@ -4366,11 +4459,11 @@
       "ticker": "FBIZ",
       "shares": 37.77,
       "entry_px": 75.05,
-      "px": 64.58,
+      "px": 64.69,
       "entry_date": "2026-11-02",
-      "value": 2439.4,
+      "value": 2443.55,
       "weight": 2.52,
-      "ret": -13.95,
+      "ret": -13.8,
       "peak_px": 79.54,
       "stop_pct": null,
       "stop_px": null,
@@ -4659,60 +4752,60 @@
      "contributors": [
       {
        "ticker": "ETON",
-       "pl": 905.18,
-       "pct": 0.905
+       "pl": 904.08,
+       "pct": 0.904
       },
       {
        "ticker": "GCT",
-       "pl": 713.7,
-       "pct": 0.714
+       "pl": 714.75,
+       "pct": 0.715
       },
       {
        "ticker": "NXDR",
-       "pl": 621.75,
-       "pct": 0.622
+       "pl": 611.21,
+       "pct": 0.611
       },
       {
        "ticker": "LIND",
-       "pl": 562.1,
-       "pct": 0.562
+       "pl": 559.4,
+       "pct": 0.559
       },
       {
        "ticker": "AMPL",
-       "pl": 412.88,
-       "pct": 0.413
+       "pl": 404.15,
+       "pct": 0.404
       },
       {
        "ticker": "PAYS",
-       "pl": 327.2,
-       "pct": 0.327
+       "pl": 338.35,
+       "pct": 0.338
       },
       {
        "ticker": "CBLL",
-       "pl": 286.52,
-       "pct": 0.287
+       "pl": 287.8,
+       "pct": 0.288
       },
       {
        "ticker": "RDVT",
-       "pl": 243.08,
-       "pct": 0.243
+       "pl": 246.11,
+       "pct": 0.246
       },
       {
        "ticker": "IBEX",
-       "pl": 227.78,
-       "pct": 0.228
+       "pl": 229.86,
+       "pct": 0.23
       },
       {
        "ticker": "IDT",
-       "pl": 32.49,
+       "pl": 32.1,
        "pct": 0.032
       }
      ],
      "detractors": [
       {
        "ticker": "SBET",
-       "pl": -186.85,
-       "pct": -0.187
+       "pl": -223.02,
+       "pct": -0.223
       },
       {
        "ticker": "AGIO",
@@ -4721,31 +4814,31 @@
       },
       {
        "ticker": "SEPN",
-       "pl": 3.22,
-       "pct": 0.003
+       "pl": 0.0,
+       "pct": 0.0
       },
       {
        "ticker": "TEN",
-       "pl": 5.34,
-       "pct": 0.005
+       "pl": 9.61,
+       "pct": 0.01
       },
       {
        "ticker": "GNE",
-       "pl": 11.84,
-       "pct": 0.012
+       "pl": 21.31,
+       "pct": 0.021
       }
      ],
-     "unrealised_pct": 4.08,
+     "unrealised_pct": 4.05,
      "realised_pct": -10.8,
      "cost_pct": -2.59,
-     "total_pct": -9.31,
-     "actual_pct": -9.31,
+     "total_pct": -9.34,
+     "actual_pct": -9.34,
      "residual_pct": -0.0,
      "reconciles": true,
      "top_n": 3,
-     "top_pct": 2.24,
-     "ex_top_pct": -11.55,
-     "winners": 13,
+     "top_pct": 2.23,
+     "ex_top_pct": -11.57,
+     "winners": 12,
      "losers": 2
     },
     "holdings": [
@@ -4753,39 +4846,39 @@
       "ticker": "PAYS",
       "shares": 371.82,
       "entry_px": 14.03,
-      "px": 14.91,
+      "px": 14.94,
       "entry_date": "2026-12-10",
-      "value": 5543.78,
-      "weight": 6.11,
-      "ret": 6.27,
-      "peak_px": 14.91,
+      "value": 5554.93,
+      "weight": 6.13,
+      "ret": 6.49,
+      "peak_px": 14.96,
       "stop_pct": 30.4,
-      "stop_px": 10.37,
-      "room_pct": 43.7
+      "stop_px": 10.41,
+      "room_pct": 43.5
      },
      {
       "ticker": "SBET",
       "shares": 1205.69,
       "entry_px": 4.6,
-      "px": 4.45,
+      "px": 4.42,
       "entry_date": "2026-11-26",
-      "value": 5365.33,
-      "weight": 5.92,
-      "ret": -3.37,
+      "value": 5329.15,
+      "weight": 5.88,
+      "ret": -4.02,
       "peak_px": 5.07,
       "stop_pct": 31.2,
       "stop_px": 3.49,
-      "room_pct": 27.5
+      "room_pct": 26.7
      },
      {
       "ticker": "GCT",
       "shares": 70.31,
       "entry_px": 56.96,
-      "px": 67.11,
+      "px": 67.12,
       "entry_date": "2026-10-01",
-      "value": 4718.37,
-      "weight": 5.2,
-      "ret": 17.82,
+      "value": 4719.43,
+      "weight": 5.21,
+      "ret": 17.85,
       "peak_px": 73.31,
       "stop_pct": 20.8,
       "stop_px": 58.09,
@@ -4795,39 +4888,39 @@
       "ticker": "GNE",
       "shares": 236.78,
       "entry_px": 19.29,
-      "px": 19.34,
+      "px": 19.38,
       "entry_date": "2026-12-17",
-      "value": 4579.3,
-      "weight": 5.05,
-      "ret": 0.26,
+      "value": 4588.77,
+      "weight": 5.06,
+      "ret": 0.47,
       "peak_px": 19.99,
       "stop_pct": 10.0,
       "stop_px": 17.99,
-      "room_pct": 7.5
+      "room_pct": 7.7
      },
      {
       "ticker": "RDVT",
       "shares": 60.47,
       "entry_px": 69.2,
-      "px": 73.22,
+      "px": 73.27,
       "entry_date": "2026-11-26",
-      "value": 4427.5,
-      "weight": 4.88,
-      "ret": 5.81,
+      "value": 4430.52,
+      "weight": 4.89,
+      "ret": 5.88,
       "peak_px": 76.49,
       "stop_pct": 18.6,
       "stop_px": 62.26,
-      "room_pct": 17.6
+      "room_pct": 17.7
      },
      {
       "ticker": "IBEX",
       "shares": 69.42,
       "entry_px": 59.23,
-      "px": 62.51,
+      "px": 62.54,
       "entry_date": "2026-11-30",
-      "value": 4339.31,
-      "weight": 4.78,
-      "ret": 5.54,
+      "value": 4341.39,
+      "weight": 4.79,
+      "ret": 5.59,
       "peak_px": 63.41,
       "stop_pct": 12.2,
       "stop_px": 55.67,
@@ -4837,25 +4930,25 @@
       "ticker": "SEPN",
       "shares": 80.59,
       "entry_px": 53.6,
-      "px": 53.64,
+      "px": 53.6,
       "entry_date": "2026-12-17",
-      "value": 4322.94,
-      "weight": 4.77,
-      "ret": 0.07,
+      "value": 4319.71,
+      "weight": 4.76,
+      "ret": 0.0,
       "peak_px": 54.25,
       "stop_pct": 28.1,
       "stop_px": 39.01,
-      "room_pct": 37.5
+      "room_pct": 37.4
      },
      {
       "ticker": "ETON",
       "shares": 55.25,
       "entry_px": 57.66,
-      "px": 74.04,
+      "px": 74.02,
       "entry_date": "2026-10-01",
-      "value": 4090.51,
+      "value": 4089.4,
       "weight": 4.51,
-      "ret": 28.42,
+      "ret": 28.38,
       "peak_px": 74.47,
       "stop_pct": 40.0,
       "stop_px": 44.68,
@@ -4865,11 +4958,11 @@
       "ticker": "CBLL",
       "shares": 127.89,
       "entry_px": 29.45,
-      "px": 31.69,
+      "px": 31.7,
       "entry_date": "2026-11-26",
-      "value": 4052.78,
+      "value": 4054.06,
       "weight": 4.47,
-      "ret": 7.61,
+      "ret": 7.64,
       "peak_px": 32.25,
       "stop_pct": 20.5,
       "stop_px": 25.64,
@@ -4879,25 +4972,25 @@
       "ticker": "LIND",
       "shares": 90.1,
       "entry_px": 34.18,
-      "px": 40.42,
+      "px": 40.39,
       "entry_date": "2026-11-26",
-      "value": 3641.69,
-      "weight": 4.02,
-      "ret": 18.25,
+      "value": 3638.99,
+      "weight": 4.01,
+      "ret": 18.16,
       "peak_px": 40.75,
       "stop_pct": 20.7,
       "stop_px": 32.3,
-      "room_pct": 25.2
+      "room_pct": 25.1
      },
      {
       "ticker": "IDT",
       "shares": 38.68,
       "entry_px": 78.85,
-      "px": 79.69,
+      "px": 79.68,
       "entry_date": "2026-12-10",
-      "value": 3082.36,
+      "value": 3081.97,
       "weight": 3.4,
-      "ret": 1.07,
+      "ret": 1.05,
       "peak_px": 80.26,
       "stop_pct": 11.5,
       "stop_px": 71.04,
@@ -4921,43 +5014,43 @@
       "ticker": "NXDR",
       "shares": 1053.82,
       "entry_px": 2.05,
-      "px": 2.64,
+      "px": 2.63,
       "entry_date": "2026-11-26",
-      "value": 2782.08,
-      "weight": 3.07,
-      "ret": 28.78,
+      "value": 2771.54,
+      "weight": 3.06,
+      "ret": 28.29,
       "peak_px": 2.65,
       "stop_pct": 19.2,
       "stop_px": 2.14,
-      "room_pct": 23.5
+      "room_pct": 23.0
      },
      {
       "ticker": "TEN",
       "shares": 53.38,
       "entry_px": 46.3,
-      "px": 46.4,
+      "px": 46.48,
       "entry_date": "2026-11-26",
-      "value": 2477.06,
-      "weight": 2.73,
-      "ret": 0.22,
+      "value": 2481.33,
+      "weight": 2.74,
+      "ret": 0.39,
       "peak_px": 49,
       "stop_pct": 16.8,
       "stop_px": 40.79,
-      "room_pct": 13.7
+      "room_pct": 13.9
      },
      {
       "ticker": "AMPL",
       "shares": 109.13,
       "entry_px": 15.5,
-      "px": 19.28,
+      "px": 19.2,
       "entry_date": "2026-10-01",
-      "value": 2104.12,
-      "weight": 2.32,
-      "ret": 24.41,
+      "value": 2095.39,
+      "weight": 2.31,
+      "ret": 23.9,
       "peak_px": 20.55,
       "stop_pct": 22.6,
       "stop_px": 15.91,
-      "room_pct": 21.2
+      "room_pct": 20.7
      }
     ],
     "trades": [
@@ -5242,65 +5335,65 @@
      "contributors": [
       {
        "ticker": "SEPN",
-       "pl": 1475.96,
-       "pct": 1.476
+       "pl": 1471.88,
+       "pct": 1.472
       },
       {
        "ticker": "ETON",
-       "pl": 1410.27,
-       "pct": 1.41
+       "pl": 1409.1,
+       "pct": 1.409
       },
       {
        "ticker": "IBEX",
-       "pl": 1272.32,
-       "pct": 1.272
+       "pl": 1274.29,
+       "pct": 1.274
       },
       {
        "ticker": "AMPL",
-       "pl": 1157.35,
-       "pct": 1.157
+       "pl": 1139.55,
+       "pct": 1.14
       },
       {
        "ticker": "GCT",
-       "pl": 1067.33,
-       "pct": 1.067
+       "pl": 1068.46,
+       "pct": 1.068
       },
       {
        "ticker": "CBLL",
-       "pl": 994.62,
-       "pct": 0.995
+       "pl": 995.92,
+       "pct": 0.996
       },
       {
        "ticker": "GNE",
-       "pl": 740.14,
-       "pct": 0.74
+       "pl": 749.91,
+       "pct": 0.75
       },
       {
        "ticker": "CLMB",
-       "pl": 532.57,
-       "pct": 0.533
+       "pl": 522.74,
+       "pct": 0.523
       },
       {
        "ticker": "NXDR",
-       "pl": 472.69,
-       "pct": 0.473
+       "pl": 455.8,
+       "pct": 0.456
       },
       {
        "ticker": "LIND",
-       "pl": 396.94,
-       "pct": 0.397
+       "pl": 393.61,
+       "pct": 0.394
       }
      ],
      "detractors": [
       {
        "ticker": "SBET",
-       "pl": -2175.01,
-       "pct": -2.175
+       "pl": -2199.59,
+       "pct": -2.2
       },
       {
        "ticker": "KMTS",
-       "pl": -909.51,
-       "pct": -0.91
+       "pl": -905.46,
+       "pct": -0.905
       },
       {
        "ticker": "AGIO",
@@ -5314,20 +5407,20 @@
       },
       {
        "ticker": "NAT",
-       "pl": -657.47,
-       "pct": -0.657
+       "pl": -647.66,
+       "pct": -0.648
       }
      ],
-     "unrealised_pct": 0.77,
+     "unrealised_pct": 0.74,
      "realised_pct": -0.24,
      "cost_pct": -0.77,
-     "total_pct": -0.25,
-     "actual_pct": -0.25,
-     "residual_pct": 0.0,
+     "total_pct": -0.28,
+     "actual_pct": -0.28,
+     "residual_pct": -0.0,
      "reconciles": true,
      "top_n": 3,
      "top_pct": 4.16,
-     "ex_top_pct": -4.41,
+     "ex_top_pct": -4.43,
      "winners": 11,
      "losers": 14
     },
@@ -5336,11 +5429,11 @@
       "ticker": "SEPN",
       "shares": 101.79,
       "entry_px": 39.14,
-      "px": 53.64,
+      "px": 53.6,
       "entry_date": "2026-10-01",
-      "value": 5460.02,
+      "value": 5455.95,
       "weight": 5.47,
-      "ret": 37.05,
+      "ret": 36.94,
       "peak_px": 54.25,
       "stop_pct": null,
       "stop_px": null,
@@ -5350,11 +5443,11 @@
       "ticker": "GCT",
       "shares": 75.27,
       "entry_px": 52.93,
-      "px": 67.11,
+      "px": 67.12,
       "entry_date": "2026-10-01",
-      "value": 5051.4,
-      "weight": 5.06,
-      "ret": 26.79,
+      "value": 5052.53,
+      "weight": 5.07,
+      "ret": 26.82,
       "peak_px": 73.31,
       "stop_pct": null,
       "stop_px": null,
@@ -5364,11 +5457,11 @@
       "ticker": "GNE",
       "shares": 244.27,
       "entry_px": 16.31,
-      "px": 19.34,
+      "px": 19.38,
       "entry_date": "2026-10-01",
-      "value": 4724.21,
-      "weight": 4.74,
-      "ret": 18.58,
+      "value": 4733.98,
+      "weight": 4.75,
+      "ret": 18.82,
       "peak_px": 19.99,
       "stop_pct": null,
       "stop_px": null,
@@ -5378,11 +5471,11 @@
       "ticker": "CLMB",
       "shares": 98.26,
       "entry_px": 41.57,
-      "px": 46.99,
+      "px": 46.89,
       "entry_date": "2026-10-29",
-      "value": 4617.25,
-      "weight": 4.63,
-      "ret": 13.04,
+      "value": 4607.42,
+      "weight": 4.62,
+      "ret": 12.8,
       "peak_px": 48.49,
       "stop_pct": null,
       "stop_px": null,
@@ -5392,11 +5485,11 @@
       "ticker": "LIND",
       "shares": 110.88,
       "entry_px": 36.84,
-      "px": 40.42,
+      "px": 40.39,
       "entry_date": "2026-10-29",
-      "value": 4481.62,
+      "value": 4478.29,
       "weight": 4.49,
-      "ret": 9.72,
+      "ret": 9.64,
       "peak_px": 40.75,
       "stop_pct": null,
       "stop_px": null,
@@ -5406,11 +5499,11 @@
       "ticker": "NXDR",
       "shares": 1688.16,
       "entry_px": 2.36,
-      "px": 2.64,
+      "px": 2.63,
       "entry_date": "2026-10-01",
-      "value": 4456.75,
-      "weight": 4.47,
-      "ret": 11.86,
+      "value": 4439.87,
+      "weight": 4.45,
+      "ret": 11.44,
       "peak_px": 2.73,
       "stop_pct": null,
       "stop_px": null,
@@ -5420,11 +5513,11 @@
       "ticker": "ETON",
       "shares": 58.4,
       "entry_px": 49.89,
-      "px": 74.04,
+      "px": 74.02,
       "entry_date": "2026-10-01",
-      "value": 4323.66,
+      "value": 4322.49,
       "weight": 4.33,
-      "ret": 48.41,
+      "ret": 48.37,
       "peak_px": 74.47,
       "stop_pct": null,
       "stop_px": null,
@@ -5434,11 +5527,11 @@
       "ticker": "AMPL",
       "shares": 222.57,
       "entry_px": 14.08,
-      "px": 19.28,
+      "px": 19.2,
       "entry_date": "2026-10-01",
-      "value": 4291.1,
-      "weight": 4.3,
-      "ret": 36.93,
+      "value": 4273.3,
+      "weight": 4.29,
+      "ret": 36.36,
       "peak_px": 20.55,
       "stop_pct": null,
       "stop_px": null,
@@ -5448,11 +5541,11 @@
       "ticker": "PAYS",
       "shares": 276.48,
       "entry_px": 14.41,
-      "px": 14.91,
+      "px": 14.94,
       "entry_date": "2026-10-01",
-      "value": 4122.3,
-      "weight": 4.13,
-      "ret": 3.47,
+      "value": 4130.6,
+      "weight": 4.14,
+      "ret": 3.68,
       "peak_px": 16.16,
       "stop_pct": null,
       "stop_px": null,
@@ -5462,11 +5555,11 @@
       "ticker": "IBEX",
       "shares": 65.92,
       "entry_px": 43.21,
-      "px": 62.51,
+      "px": 62.54,
       "entry_date": "2026-10-01",
-      "value": 4120.85,
+      "value": 4122.83,
       "weight": 4.13,
-      "ret": 44.67,
+      "ret": 44.74,
       "peak_px": 63.41,
       "stop_pct": null,
       "stop_px": null,
@@ -5476,11 +5569,11 @@
       "ticker": "CBLL",
       "shares": 129.34,
       "entry_px": 24.0,
-      "px": 31.69,
+      "px": 31.7,
       "entry_date": "2026-10-01",
-      "value": 4098.78,
+      "value": 4100.08,
       "weight": 4.11,
-      "ret": 32.04,
+      "ret": 32.08,
       "peak_px": 32.25,
       "stop_pct": null,
       "stop_px": null,
@@ -5490,26 +5583,12 @@
       "ticker": "IDT",
       "shares": 49.99,
       "entry_px": 81.71,
-      "px": 79.69,
+      "px": 79.68,
       "entry_date": "2026-10-29",
-      "value": 3983.7,
+      "value": 3983.2,
       "weight": 3.99,
-      "ret": -2.47,
+      "ret": -2.48,
       "peak_px": 84.39,
-      "stop_pct": null,
-      "stop_px": null,
-      "room_pct": null
-     },
-     {
-      "ticker": "TK",
-      "shares": 273.44,
-      "entry_px": 14.57,
-      "px": 13.4,
-      "entry_date": "2026-10-01",
-      "value": 3664.14,
-      "weight": 3.67,
-      "ret": -8.03,
-      "peak_px": 15.9,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -5518,26 +5597,26 @@
       "ticker": "RDVT",
       "shares": 49.91,
       "entry_px": 79.83,
-      "px": 73.22,
+      "px": 73.27,
       "entry_date": "2026-10-01",
-      "value": 3654.18,
-      "weight": 3.66,
-      "ret": -8.28,
+      "value": 3656.67,
+      "weight": 3.67,
+      "ret": -8.22,
       "peak_px": 83.16,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
      },
      {
-      "ticker": "SBET",
-      "shares": 819.43,
-      "entry_px": 7.1,
-      "px": 4.45,
+      "ticker": "TK",
+      "shares": 273.44,
+      "entry_px": 14.57,
+      "px": 13.37,
       "entry_date": "2026-10-01",
-      "value": 3646.47,
-      "weight": 3.66,
-      "ret": -37.36,
-      "peak_px": 10.24,
+      "value": 3655.93,
+      "weight": 3.67,
+      "ret": -8.24,
+      "peak_px": 15.9,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -5546,12 +5625,26 @@
       "ticker": "NECB",
       "shares": 141.29,
       "entry_px": 28.91,
-      "px": 25.48,
+      "px": 25.67,
       "entry_date": "2026-10-29",
-      "value": 3600.06,
-      "weight": 3.61,
-      "ret": -11.86,
+      "value": 3626.9,
+      "weight": 3.64,
+      "ret": -11.21,
       "peak_px": 30.51,
+      "stop_pct": null,
+      "stop_px": null,
+      "room_pct": null
+     },
+     {
+      "ticker": "SBET",
+      "shares": 819.43,
+      "entry_px": 7.1,
+      "px": 4.42,
+      "entry_date": "2026-10-01",
+      "value": 3621.89,
+      "weight": 3.63,
+      "ret": -37.78,
+      "peak_px": 10.24,
       "stop_pct": null,
       "stop_px": null,
       "room_pct": null
@@ -5560,11 +5653,11 @@
       "ticker": "TEN",
       "shares": 75.47,
       "entry_px": 54.12,
-      "px": 46.4,
+      "px": 46.48,
       "entry_date": "2026-10-29",
-      "value": 3502.02,
-      "weight": 3.51,
-      "ret": -14.26,
+      "value": 3508.05,
+      "weight": 3.52,
+      "ret": -14.12,
       "peak_px": 54.89,
       "stop_pct": null,
       "stop_px": null,
@@ -5574,11 +5667,11 @@
       "ticker": "OSBC",
       "shares": 164.84,
       "entry_px": 24.17,
-      "px": 21.07,
+      "px": 21.04,
       "entry_date": "2026-10-01",
-      "value": 3473.08,
+      "value": 3468.13,
       "weight": 3.48,
-      "ret": -12.83,
+      "ret": -12.95,
       "peak_px": 25.95,
       "stop_pct": null,
       "stop_px": null,
@@ -5588,11 +5681,11 @@
       "ticker": "TXO",
       "shares": 287.24,
       "entry_px": 13.87,
-      "px": 12.02,
+      "px": 11.98,
       "entry_date": "2026-10-01",
-      "value": 3452.66,
-      "weight": 3.46,
-      "ret": -13.34,
+      "value": 3441.17,
+      "weight": 3.45,
+      "ret": -13.63,
       "peak_px": 14.78,
       "stop_pct": null,
       "stop_px": null,
@@ -5602,11 +5695,11 @@
       "ticker": "FBIZ",
       "shares": 52.96,
       "entry_px": 71.95,
-      "px": 64.58,
+      "px": 64.69,
       "entry_date": "2026-11-26",
-      "value": 3420.05,
-      "weight": 3.43,
-      "ret": -10.24,
+      "value": 3425.88,
+      "weight": 3.44,
+      "ret": -10.09,
       "peak_px": 72.81,
       "stop_pct": null,
       "stop_px": null,
@@ -5616,11 +5709,11 @@
       "ticker": "NAT",
       "shares": 490.65,
       "entry_px": 8.12,
-      "px": 6.78,
+      "px": 6.8,
       "entry_date": "2026-10-01",
-      "value": 3326.6,
-      "weight": 3.33,
-      "ret": -16.5,
+      "value": 3336.41,
+      "weight": 3.35,
+      "ret": -16.26,
       "peak_px": 8.88,
       "stop_pct": null,
       "stop_px": null,
@@ -5644,11 +5737,11 @@
       "ticker": "KMTS",
       "shares": 134.94,
       "entry_px": 30.27,
-      "px": 23.53,
+      "px": 23.56,
       "entry_date": "2026-10-29",
-      "value": 3175.17,
-      "weight": 3.18,
-      "ret": -22.27,
+      "value": 3179.22,
+      "weight": 3.19,
+      "ret": -22.17,
       "peak_px": 31.99,
       "stop_pct": null,
       "stop_px": null,
@@ -5672,11 +5765,11 @@
       "ticker": "REPX",
       "shares": 78.84,
       "entry_px": 40.34,
-      "px": 35.68,
+      "px": 35.6,
       "entry_date": "2026-10-01",
-      "value": 2813.0,
-      "weight": 2.82,
-      "ret": -11.55,
+      "value": 2806.69,
+      "weight": 2.81,
+      "ret": -11.75,
       "peak_px": 54.57,
       "stop_pct": null,
       "stop_px": null,
@@ -5968,14 +6061,14 @@
     "key": "A",
     "label": "Baseline",
     "note": "the control — equal weight, no stop, always fully invested",
-    "ret_common": 0.03,
-    "excess_common": 2.73,
+    "ret_common": -0.0,
+    "excess_common": 2.69,
     "common_from": "2026-10-01",
     "common_days": 80,
-    "value": 101075.27,
-    "ret": 1.08,
+    "value": 101037.71,
+    "ret": 1.04,
     "bench_ret": -2.82,
-    "excess": 4.01,
+    "excess": 3.97,
     "friction_yr": 4.9,
     "max_drawdown": -11.13,
     "positions": 25,
@@ -6064,7 +6157,7 @@
      97.025,
      99.638,
      101.075,
-     101.075
+     101.038
     ],
     "curve_dates": [
      "2026-10-01",
@@ -6153,14 +6246,14 @@
     "key": "B",
     "label": "Conviction",
     "note": "weighted by rank, 1.5x down to 0.6x equal weight",
-    "ret_common": 0.2,
-    "excess_common": 2.9,
+    "ret_common": 0.19,
+    "excess_common": 2.89,
     "common_from": "2026-10-01",
     "common_days": 80,
-    "value": 101443.4,
-    "ret": 1.44,
+    "value": 101427.96,
+    "ret": 1.43,
     "bench_ret": -2.82,
-    "excess": 4.39,
+    "excess": 4.37,
     "friction_yr": 4.9,
     "max_drawdown": -11.01,
     "positions": 25,
@@ -6249,7 +6342,7 @@
      97.164,
      99.886,
      101.443,
-     101.443
+     101.428
     ],
     "curve_dates": [
      "2026-10-01",
@@ -6338,14 +6431,14 @@
     "key": "C",
     "label": "Risk-managed",
     "note": "equal weight, trailing stop at 3x the name's own weekly volatility",
-    "ret_common": -9.86,
-    "excess_common": -7.43,
+    "ret_common": -9.92,
+    "excess_common": -7.49,
     "common_from": "2026-10-01",
     "common_days": 80,
-    "value": 91074.63,
-    "ret": -8.93,
+    "value": 91015.24,
+    "ret": -8.98,
     "bench_ret": -2.82,
-    "excess": -6.28,
+    "excess": -6.34,
     "friction_yr": 13.4,
     "max_drawdown": -15.9,
     "positions": 15,
@@ -6434,7 +6527,7 @@
      87.7,
      89.409,
      91.075,
-     91.075
+     91.015
     ],
     "curve_dates": [
      "2026-10-01",
@@ -6523,14 +6616,14 @@
     "key": "D",
     "label": "Regime-aware",
     "note": "equal weight, exposure cut when the small-cap tape falls",
-    "ret_common": -3.81,
-    "excess_common": -1.22,
+    "ret_common": -3.83,
+    "excess_common": -1.24,
     "common_from": "2026-10-01",
     "common_days": 80,
-    "value": 96839.11,
-    "ret": -3.16,
+    "value": 96819.42,
+    "ret": -3.18,
     "bench_ret": -2.82,
-    "excess": -0.35,
+    "excess": -0.37,
     "friction_yr": 5.5,
     "max_drawdown": -10.63,
     "positions": 25,
@@ -6619,7 +6712,7 @@
      93.83,
      95.838,
      96.839,
-     96.839
+     96.819
     ],
     "curve_dates": [
      "2026-10-01",
@@ -6708,14 +6801,14 @@
     "key": "E",
     "label": "Combined",
     "note": "conviction + stop + regime together",
-    "ret_common": -10.04,
-    "excess_common": -7.61,
+    "ret_common": -10.07,
+    "excess_common": -7.64,
     "common_from": "2026-10-01",
     "common_days": 80,
-    "value": 90686.58,
-    "ret": -9.31,
+    "value": 90656.05,
+    "ret": -9.34,
     "bench_ret": -2.82,
-    "excess": -6.68,
+    "excess": -6.71,
     "friction_yr": 11.8,
     "max_drawdown": -14.8,
     "positions": 15,
@@ -6804,7 +6897,7 @@
      87.975,
      89.461,
      90.687,
-     90.687
+     90.656
     ],
     "curve_dates": [
      "2026-10-01",
@@ -6893,14 +6986,14 @@
     "key": "F",
     "label": "Slow",
     "note": "the control again, but trading every 4 weeks instead of weekly — isolates what the trading itself costs",
-    "ret_common": -1.27,
-    "excess_common": 1.39,
+    "ret_common": -1.31,
+    "excess_common": 1.36,
     "common_from": "2026-10-01",
     "common_days": 80,
-    "value": 99752.09,
-    "ret": -0.25,
+    "value": 99720.52,
+    "ret": -0.28,
     "bench_ret": -2.82,
-    "excess": 2.65,
+    "excess": 2.62,
     "friction_yr": 3.5,
     "max_drawdown": -11.67,
     "positions": 25,
@@ -6989,7 +7082,7 @@
      95.819,
      98.358,
      99.752,
-     99.752
+     99.721
     ],
     "curve_dates": [
      "2026-10-01",
@@ -7296,35 +7389,35 @@
   "weights": {
    "GCT": {
     "A": 3.89,
-    "B": 5.48,
-    "C": 5.78,
+    "B": 5.49,
+    "C": 5.79,
     "D": 2.68,
-    "E": 5.2,
-    "F": 5.06
+    "E": 5.21,
+    "F": 5.07
    },
    "PAYS": {
-    "A": 4.25,
-    "B": 5.57,
-    "C": 5.47,
-    "D": 2.7,
-    "E": 6.11,
-    "F": 4.13
+    "A": 4.26,
+    "B": 5.58,
+    "C": 5.48,
+    "D": 2.71,
+    "E": 6.13,
+    "F": 4.14
    },
    "SBET": {
-    "A": 3.64,
-    "B": 4.85,
-    "C": 6.95,
-    "D": 2.73,
-    "E": 5.92,
-    "F": 3.66
+    "A": 3.62,
+    "B": 4.82,
+    "C": 6.91,
+    "D": 2.71,
+    "E": 5.88,
+    "F": 3.63
    },
    "RDVT": {
     "A": 3.62,
-    "B": 4.66,
-    "C": 5.63,
+    "B": 4.67,
+    "C": 5.64,
     "D": 2.71,
-    "E": 4.88,
-    "F": 3.66
+    "E": 4.89,
+    "F": 3.67
    },
    "ETON": {
     "A": 4.4,
@@ -7335,55 +7428,55 @@
     "F": 4.33
    },
    "OSBC": {
-    "A": 3.44,
+    "A": 3.43,
     "B": 2.08,
     "D": 2.54,
     "F": 3.48
    },
    "NAT": {
-    "A": 3.29,
-    "B": 3.63,
-    "D": 3.18,
-    "F": 3.33
+    "A": 3.3,
+    "B": 3.64,
+    "D": 3.19,
+    "F": 3.35
    },
    "REPX": {
-    "A": 4.01,
-    "B": 5.11,
+    "A": 4.0,
+    "B": 5.1,
     "D": 2.62,
-    "F": 2.82
+    "F": 2.81
    },
    "IBEX": {
-    "A": 4.28,
+    "A": 4.29,
     "B": 4.3,
     "C": 5.5,
-    "D": 2.86,
-    "E": 4.78,
+    "D": 2.87,
+    "E": 4.79,
     "F": 4.13
    },
    "GNE": {
-    "A": 4.67,
-    "B": 5.7,
-    "C": 6.51,
-    "D": 2.56,
-    "E": 5.05,
-    "F": 4.74
+    "A": 4.69,
+    "B": 5.71,
+    "C": 6.53,
+    "D": 2.57,
+    "E": 5.06,
+    "F": 4.75
    },
    "TK": {
-    "A": 3.63,
+    "A": 3.62,
     "B": 4.14,
     "D": 2.57,
     "F": 3.67
    },
    "AMPL": {
-    "A": 4.29,
-    "B": 2.57,
-    "C": 5.99,
-    "D": 2.65,
-    "E": 2.32,
-    "F": 4.3
+    "A": 4.27,
+    "B": 2.56,
+    "C": 5.97,
+    "D": 2.64,
+    "E": 2.31,
+    "F": 4.29
    },
    "IDT": {
-    "A": 3.99,
+    "A": 4.0,
     "B": 2.63,
     "C": 5.16,
     "D": 2.62,
@@ -7391,63 +7484,63 @@
     "F": 3.99
    },
    "TEN": {
-    "A": 3.25,
+    "A": 3.26,
     "B": 3.27,
-    "C": 5.33,
+    "C": 5.34,
     "D": 2.67,
-    "E": 2.73,
-    "F": 3.51
+    "E": 2.74,
+    "F": 3.52
    },
    "CLMB": {
-    "A": 4.48,
+    "A": 4.47,
     "B": 3.28,
-    "D": 2.63,
-    "F": 4.63
+    "D": 2.62,
+    "F": 4.62
    },
    "LIND": {
     "A": 4.54,
     "B": 3.29,
     "C": 5.16,
     "D": 3.18,
-    "E": 4.02,
+    "E": 4.01,
     "F": 4.49
    },
    "SEPN": {
     "A": 4.12,
-    "B": 5.03,
+    "B": 5.02,
     "C": 6.5,
-    "D": 3.02,
-    "E": 4.77,
+    "D": 3.01,
+    "E": 4.76,
     "F": 5.47
    },
    "CBLL": {
     "A": 4.8,
-    "B": 4.44,
-    "C": 5.72,
+    "B": 4.45,
+    "C": 5.73,
     "D": 3.08,
     "E": 4.47,
     "F": 4.11
    },
    "TXO": {
-    "A": 3.33,
-    "B": 2.82,
+    "A": 3.32,
+    "B": 2.81,
     "D": 2.61,
-    "F": 3.46
+    "F": 3.45
    },
    "NECB": {
-    "A": 3.26,
-    "B": 4.07,
-    "D": 2.55,
-    "F": 3.61
+    "A": 3.29,
+    "B": 4.1,
+    "D": 2.57,
+    "F": 3.64
    },
    "KMTS": {
-    "A": 3.28,
+    "A": 3.29,
     "B": 4.3,
     "D": 3.15,
-    "F": 3.18
+    "F": 3.19
    },
    "AGIO": {
-    "A": 3.87,
+    "A": 3.88,
     "B": 3.86,
     "C": 5.07,
     "D": 2.58,
@@ -7455,10 +7548,10 @@
     "F": 3.27
    },
    "FBIZ": {
-    "A": 3.32,
+    "A": 3.33,
     "B": 3.09,
     "D": 2.52,
-    "F": 3.43
+    "F": 3.44
    },
    "ARHS": {
     "A": 3.76,
@@ -7467,86 +7560,86 @@
     "F": 3.11
    },
    "NXDR": {
-    "A": 4.93,
-    "B": 3.24,
-    "C": 6.81,
-    "D": 3.3,
-    "E": 3.07,
-    "F": 4.47
+    "A": 4.92,
+    "B": 3.23,
+    "C": 6.79,
+    "D": 3.29,
+    "E": 3.06,
+    "F": 4.45
    }
   },
   "holdings": [
    {
     "ticker": "NXDR",
-    "value": 4987.79,
+    "value": 4968.89,
     "entry_date": "2026-11-19",
-    "ret": 32.00000000000001
+    "ret": 31.499999999999993
    },
    {
     "ticker": "CBLL",
-    "value": 4848.12,
+    "value": 4849.65,
     "entry_date": "2026-10-19",
-    "ret": 22.497100889060697
+    "ret": 22.535755701584836
    },
    {
     "ticker": "GNE",
-    "value": 4724.21,
+    "value": 4733.98,
     "entry_date": "2026-10-01",
-    "ret": 18.57755977927653
+    "ret": 18.822808093194364
    },
    {
     "ticker": "LIND",
-    "value": 4586.3,
+    "value": 4582.9,
     "entry_date": "2026-10-12",
-    "ret": 10.86121777290181
+    "ret": 10.778935820076786
    },
    {
     "ticker": "CLMB",
-    "value": 4523.23,
+    "value": 4513.61,
     "entry_date": "2026-10-12",
-    "ret": 41.53614457831325
+    "ret": 41.23493975903614
    },
    {
     "ticker": "ETON",
-    "value": 4451.0,
+    "value": 4449.79,
     "entry_date": "2026-10-01",
-    "ret": 48.40649428743235
-   },
-   {
-    "ticker": "AMPL",
-    "value": 4336.42,
-    "entry_date": "2026-10-01",
-    "ret": 36.93181818181819
+    "ret": 48.36640609340548
    },
    {
     "ticker": "IBEX",
-    "value": 4327.63,
+    "value": 4329.7,
     "entry_date": "2026-10-01",
-    "ret": 44.66558666975236
+    "ret": 44.73501504281416
+   },
+   {
+    "ticker": "AMPL",
+    "value": 4318.43,
+    "entry_date": "2026-10-01",
+    "ret": 36.36363636363635
    },
    {
     "ticker": "PAYS",
-    "value": 4293.42,
+    "value": 4302.06,
     "entry_date": "2026-10-01",
-    "ret": 12.37755967990093
+    "ret": 12.60367147000132
    },
    {
     "ticker": "SEPN",
-    "value": 4163.19,
+    "value": 4160.09,
     "entry_date": "2026-10-19",
-    "ret": 45.01216545012166
+    "ret": 44.90402811570695
    },
    {
     "ticker": "REPX",
-    "value": 4051.24,
+    "value": 4042.15,
     "entry_date": "2026-10-01",
-    "ret": -7.541830280206763
+    "ret": -7.7491355934798385
    },
    {
     "ticker": "IDT",
-    "value": 4037.79,
+    "value": 4037.28,
     "entry_date": "2026-10-05",
-    "ret": -1.3371301225702625
+    "ret": -1.349510957038491
    }
   ],
   "trades": [
@@ -7713,17 +7806,17 @@
  ],
  "stats": {
   "feeds_total": 20,
-  "feeds_failed": 8,
-  "items": 346,
-  "smallcap_calls": 552,
+  "feeds_failed": 5,
+  "items": 342,
+  "smallcap_calls": 554,
   "feed_errors": [
-   [
-    "CoinDesk",
-    "HTTP Error 429: Too Many Requests"
-   ],
    [
     "Business Wire",
     "HTTP Error 403: Forbidden"
+   ],
+   [
+    "CoinDesk",
+    "HTTP Error 429: Too Many Requests"
    ]
   ],
   "market_errors": [
@@ -7732,23 +7825,11 @@
     "rate-limited; using fallback sources"
    ],
    [
-    "FRED S&P 500",
-    "HTTP Error 403: Forbidden"
-   ],
-   [
     "FRED Nasdaq",
     "HTTP Error 403: Forbidden"
    ],
    [
     "FRED Dow",
-    "HTTP Error 403: Forbidden"
-   ],
-   [
-    "FRED Dollar index",
-    "HTTP Error 403: Forbidden"
-   ],
-   [
-    "FRED WTI crude",
     "HTTP Error 403: Forbidden"
    ]
   ]
