@@ -1,39 +1,111 @@
 {
- "generated_at": "2026-12-19T11:50:09.504655+00:00",
+ "generated_at": "2026-12-19T16:53:06.807284+00:00",
  "market": [
   {
-   "label": "S&P 500",
-   "symbol": "SP500",
+   "label": "Nasdaq",
+   "symbol": "NASDAQCOM",
    "kind": "index",
-   "value": 7196.6,
-   "prev": 6974.08,
-   "value_txt": "7,196.60",
-   "delta": 3.190671744516846,
-   "delta_txt": "+3.19%",
+   "value": 24888.18,
+   "prev": 24420.18,
+   "value_txt": "24,888.18",
+   "delta": 1.9164477903111279,
+   "delta_txt": "+1.92%",
    "spark": [
-    7416.59,
-    7340.53,
-    7323.63,
-    7175.83,
-    6910.39,
-    7237.17,
-    7201.09,
-    7182.78,
-    7297.49,
-    7344.73,
-    7404.2,
-    7401.26,
-    7405.98,
-    7297.07,
-    7222.54,
-    7257.08,
-    7258.07,
-    7046.57,
-    7066.17,
-    6984.58,
-    6893.46,
-    6974.08,
-    7196.6
+    24328.38,
+    24429.88,
+    23879.2,
+    22617.73,
+    24089.56,
+    23733.54,
+    23585.8,
+    24129.5,
+    24479.21,
+    24800.05,
+    24689.01,
+    24773.02,
+    24186.78,
+    23826.04,
+    24026.1,
+    24063.38,
+    23334.34,
+    23587.96,
+    23308.75,
+    23106.43,
+    23448.5,
+    24420.18,
+    24888.18
+   ],
+   "asof": "Dec 18"
+  },
+  {
+   "label": "Dow",
+   "symbol": "DJIA",
+   "kind": "index",
+   "value": 49574.63,
+   "prev": 48973.79,
+   "value_txt": "49,574.63",
+   "delta": 1.2268603267176106,
+   "delta_txt": "+1.23%",
+   "spark": [
+    50759.42,
+    50198.17,
+    49097.06,
+    48147.33,
+    49595.31,
+    50018.7,
+    50182.95,
+    50774.94,
+    50823.73,
+    50935.33,
+    51257.32,
+    51156.87,
+    50760.79,
+    50420.61,
+    50738.8,
+    50735.17,
+    49148.59,
+    48993.88,
+    48499.55,
+    47713.51,
+    47916.42,
+    48973.79,
+    49574.63
+   ],
+   "asof": "Dec 18"
+  },
+  {
+   "label": "VIX",
+   "symbol": "VIXCLS",
+   "kind": "level",
+   "value": 20.38,
+   "prev": 23.77,
+   "value_txt": "20.38",
+   "delta": -14.261674379469921,
+   "delta_txt": "-14.26%",
+   "spark": [
+    25.46,
+    24.56,
+    28.44,
+    35.89,
+    26.62,
+    26.36,
+    28.29,
+    26.8,
+    23.76,
+    21.85,
+    19.08,
+    18.21,
+    18.46,
+    21.67,
+    23.26,
+    21.83,
+    20.73,
+    26.23,
+    23.25,
+    24.61,
+    25.4,
+    23.77,
+    20.38
    ],
    "asof": "Dec 17"
   },
@@ -185,11 +257,11 @@
    "label": "Bitcoin",
    "symbol": "bitcoin",
    "kind": "crypto",
-   "value": 47233.79740922776,
+   "value": 47177.559264634976,
    "prev": 45715.36258002627,
-   "value_txt": "$47,234",
-   "delta": 3.3214979462175767,
-   "delta_txt": "+3.32%",
+   "value_txt": "$47,178",
+   "delta": 3.1984799027877884,
+   "delta_txt": "+3.20%",
    "spark": [
     59871.669109636554,
     59331.44831840097,
@@ -213,18 +285,18 @@
     43997.72832298428,
     44773.932433549475,
     45715.36258002627,
-    47233.79740922776
+    47177.559264634976
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ethereum",
    "kind": "crypto",
-   "value": 1567.9542922389353,
+   "value": 1563.2240642733602,
    "prev": 1514.8102564603178,
-   "value_txt": "$1,568",
-   "delta": 3.5082965376006947,
-   "delta_txt": "+3.51%",
+   "value_txt": "$1,563",
+   "delta": 3.196031160111882,
+   "delta_txt": "+3.20%",
    "spark": [
     1661.1090395882172,
     1646.134253796741,
@@ -248,65 +320,65 @@
     1359.2632710362652,
     1435.5028068522247,
     1514.8102564603178,
-    1567.9542922389353
+    1563.2240642733602
    ]
   }
  ],
- "tape_line": "S&P 500 +3.19%; the 10-year Treasury at 4.99% (+9 bp); WTI crude $77.73 (-1.84%); bitcoin $47,234 (+3.32%).",
+ "tape_line": "Nasdaq +1.92%, Dow +1.23%; the 10-year Treasury at 4.99% (+9 bp); WTI crude $77.73 (-1.84%); bitcoin $47,178 (+3.20%).",
  "top": [
   {
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "source": "CNBC",
-   "published": "2026-12-18T19:54:20+00:00",
-   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices."
+   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+   "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-19T14:00:00+00:00",
+   "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth"
   },
   {
-   "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
-   "link": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
-   "source": "Financial Times",
-   "published": "2026-12-19T05:00:41+00:00",
-   "summary": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached"
-  },
-  {
-   "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
-   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "published": "2026-12-18T21:34:00+00:00",
-   "summary": "Treasury yields were little changed as investors anticipated calmer trade around the holiday season, while eurozone and U.K. government bond yields edged lower."
-  },
-  {
-   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "source": "CNBC",
-   "published": "2026-12-19T09:46:52+00:00",
-   "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform."
-  },
-  {
-   "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "published": "2026-12-18T21:49:00+00:00",
-   "summary": "U.S. stocks ended the week on a positive note, rallying on better consumer sentiment and renewed optimism around artificial intelligence."
+   "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+   "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-19T13:20:00+00:00",
+   "summary": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil."
   },
   {
    "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
    "source": "The Washington Post",
-   "published": "2026-12-19T07:06:28+00:00",
+   "published": "2026-12-19T15:40:41+00:00",
    "summary": "Trump says he would like to fire Federal Reserve governor Lisa Cook The Washington Post Trump suggests he wants to try again to fire Fed’s Cook, citing interest rates Politico Trump says he wants Fed's Cook out, as Hassett…"
   },
   {
-   "title": "Stock Market News Dec. 17, 2026: Nasdaq exits correction territory, Dow and S&P 500 climb as stocks stage best 3-day rally since April 2025",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
+   "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+   "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "published": "2026-12-18T22:53:00+00:00",
-   "summary": "Stock Market News Dec. 17, 2026: Nasdaq exits correction territory, Dow and S&P 500 climb as stocks stage best 3-day rally since April 2025 MarketWatch The stock market just staged a monster rally. Don't believe the hype Yahoo…"
+   "published": "2026-12-19T15:13:00+00:00",
+   "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything."
+  },
+  {
+   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "source": "CNBC",
+   "published": "2026-12-19T14:59:19+00:00",
+   "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform."
+  },
+  {
+   "title": "Got an adult child on your forever payroll? Time for layoffs",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd01TSWxsdks1ZUVmVUM1U2NtamRodW5rNk8yTDJjYnFhc21Pd01TZDN1NXZiamMyc2hZMFNSOTl2MmZHWUM2RnRkdU1Sa1p2c0Mybzd1TXpSRndZVUYxSHlWZ1IwMnlJc3Vzb2NnZTRPNmVBQ1FrRW1MNHRPTXgxMzFtUGFuUndfZ2NDRl9qcjgwTERHaHkxRmd5MFRkLURUcUJ2bmNnSm1rMXlORGRleWMzZ1N4SVM0TDAyVw?oc=5",
+   "source": "USA Today",
+   "published": "2026-12-19T12:32:00+00:00",
+   "summary": "Got an adult child on your forever payroll? Time for layoffs USA Today More than 7 in 10 parents financially support their adult children, survey finds Scripps News Leaving Your Kids A $3.6 Million IRA? Up To $1.3 Million Goes To…"
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-19T14:30:00+00:00",
+   "summary": "“I’m referring to banks and other institutions being cyber attacked.”"
   }
  ],
  "smallcap": {
   "note": null,
-  "asof": "2026-12-19T11:50:04+00:00",
+  "asof": "2026-12-19T16:53:02+00:00",
   "coverage": {
    "universe": 9811,
    "profiled": 10403,
@@ -1396,11 +1468,11 @@
   ],
   "freshness": {
    "last_full_h": 0.0,
-   "quote_median_h": 6.2,
+   "quote_median_h": 5.2,
    "quote_count": 1863,
    "bench_h": 0.0,
-   "universe_h": 151.8,
-   "earnings_h": 6.0,
+   "universe_h": 156.8,
+   "earnings_h": 11.1,
    "bench_gate_h": 72
   },
   "reach": {
@@ -7770,8 +7842,8 @@
  ],
  "stats": {
   "feeds_total": 20,
-  "feeds_failed": 6,
-  "items": 340,
+  "feeds_failed": 4,
+  "items": 325,
   "smallcap_calls": 552,
   "feed_errors": [
    [
@@ -7789,15 +7861,7 @@
     "rate-limited; using fallback sources"
    ],
    [
-    "FRED Nasdaq",
-    "HTTP Error 403: Forbidden"
-   ],
-   [
-    "FRED Dow",
-    "HTTP Error 403: Forbidden"
-   ],
-   [
-    "FRED VIX",
+    "FRED S&P 500",
     "HTTP Error 403: Forbidden"
    ]
   ]
