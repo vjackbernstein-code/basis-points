@@ -1,114 +1,6 @@
 {
- "generated_at": "2026-12-18T21:08:41.606357+00:00",
+ "generated_at": "2026-12-19T00:28:48.109846+00:00",
  "market": [
-  {
-   "label": "S&P 500",
-   "symbol": "SP500",
-   "kind": "index",
-   "value": 7196.6,
-   "prev": 6974.08,
-   "value_txt": "7,196.60",
-   "delta": 3.190671744516846,
-   "delta_txt": "+3.19%",
-   "spark": [
-    7416.59,
-    7340.53,
-    7323.63,
-    7175.83,
-    6910.39,
-    7237.17,
-    7201.09,
-    7182.78,
-    7297.49,
-    7344.73,
-    7404.2,
-    7401.26,
-    7405.98,
-    7297.07,
-    7222.54,
-    7257.08,
-    7258.07,
-    7046.57,
-    7066.17,
-    6984.58,
-    6893.46,
-    6974.08,
-    7196.6
-   ],
-   "asof": "Dec 17"
-  },
-  {
-   "label": "Nasdaq",
-   "symbol": "NASDAQCOM",
-   "kind": "index",
-   "value": 24420.18,
-   "prev": 23448.5,
-   "value_txt": "24,420.18",
-   "delta": 4.143889801053374,
-   "delta_txt": "+4.14%",
-   "spark": [
-    24509.76,
-    24328.38,
-    24429.88,
-    23879.2,
-    22617.73,
-    24089.56,
-    23733.54,
-    23585.8,
-    24129.5,
-    24479.21,
-    24800.05,
-    24689.01,
-    24773.02,
-    24186.78,
-    23826.04,
-    24026.1,
-    24063.38,
-    23334.34,
-    23587.96,
-    23308.75,
-    23106.43,
-    23448.5,
-    24420.18
-   ],
-   "asof": "Dec 17"
-  },
-  {
-   "label": "Dow",
-   "symbol": "DJIA",
-   "kind": "index",
-   "value": 48973.79,
-   "prev": 47916.42,
-   "value_txt": "48,973.79",
-   "delta": 2.2066965770815155,
-   "delta_txt": "+2.21%",
-   "spark": [
-    51608.17,
-    50759.42,
-    50198.17,
-    49097.06,
-    48147.33,
-    49595.31,
-    50018.7,
-    50182.95,
-    50774.94,
-    50823.73,
-    50935.33,
-    51257.32,
-    51156.87,
-    50760.79,
-    50420.61,
-    50738.8,
-    50735.17,
-    49148.59,
-    48993.88,
-    48499.55,
-    47713.51,
-    47916.42,
-    48973.79
-   ],
-   "asof": "Dec 17"
-  },
   {
    "label": "VIX",
    "symbol": "VIXCLS",
@@ -149,13 +41,12 @@
    "label": "10-yr Treasury",
    "symbol": "DGS10",
    "kind": "yield",
-   "value": 49.0,
-   "prev": 48.4,
-   "value_txt": "4.90%",
-   "delta": 1.2396694214876063,
-   "delta_txt": "+6 bp",
+   "value": 49.900000000000006,
+   "prev": 49.0,
+   "value_txt": "4.99%",
+   "delta": 1.8367346938775626,
+   "delta_txt": "+9 bp",
    "spark": [
-    51.5,
     51.2,
     51.0,
     50.7,
@@ -177,81 +68,10 @@
     48.8,
     48.6,
     48.4,
-    49.0
+    49.0,
+    49.900000000000006
    ],
-   "asof": "Dec 16"
-  },
-  {
-   "label": "Dollar (broad)",
-   "symbol": "DTWEXBGS",
-   "kind": "level",
-   "value": 125.1602,
-   "prev": 125.2032,
-   "value_txt": "125.16",
-   "delta": -0.03434417011705145,
-   "delta_txt": "-0.03%",
-   "spark": [
-    121.6623,
-    122.1143,
-    122.5433,
-    122.6503,
-    122.8617,
-    122.6097,
-    123.1376,
-    123.5253,
-    123.5978,
-    124.0404,
-    123.9998,
-    124.1034,
-    123.9881,
-    124.3334,
-    124.3031,
-    124.4114,
-    124.6154,
-    124.5892,
-    124.5827,
-    124.7366,
-    124.5577,
-    125.2032,
-    125.1602
-   ],
-   "asof": "Dec 11"
-  },
-  {
-   "label": "WTI crude",
-   "symbol": "DCOILWTICO",
-   "kind": "dollar",
-   "value": 77.73,
-   "prev": 79.19,
-   "value_txt": "$77.73",
-   "delta": -1.8436671296880842,
-   "delta_txt": "-1.84%",
-   "spark": [
-    92.3,
-    91.96,
-    89.24,
-    89.53,
-    86.81,
-    86.78,
-    87.59,
-    81.42,
-    82.24,
-    84.02,
-    83.44,
-    82.77,
-    86.72,
-    87.39,
-    84.71,
-    85.15,
-    83.58,
-    84.21,
-    83.93,
-    83.75,
-    79.0,
-    79.19,
-    77.73
-   ],
-   "asof": "Dec 15"
+   "asof": "Dec 17"
   },
   {
    "label": "EUR/USD",
@@ -286,17 +106,18 @@
     1.0704,
     1.0711,
     1.0704
-   ]
+   ],
+   "asof": "Dec 18"
   },
   {
    "label": "Bitcoin",
    "symbol": "bitcoin",
    "kind": "crypto",
-   "value": 45548.624580971584,
+   "value": 45805.78444086612,
    "prev": 44773.932433549475,
-   "value_txt": "$45,549",
-   "delta": 1.730230304367069,
-   "delta_txt": "+1.73%",
+   "value_txt": "$45,806",
+   "delta": 2.3045820441348335,
+   "delta_txt": "+2.30%",
    "spark": [
     60510.39794228515,
     59871.669109636554,
@@ -320,18 +141,18 @@
     44252.251239745514,
     43997.72832298428,
     44773.932433549475,
-    45548.624580971584
+    45805.78444086612
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ethereum",
    "kind": "crypto",
-   "value": 1494.2309344918326,
+   "value": 1523.2111016393649,
    "prev": 1435.5028068522247,
-   "value_txt": "$1,494",
-   "delta": 4.091118969553752,
-   "delta_txt": "+4.09%",
+   "value_txt": "$1,523",
+   "delta": 6.109935443419105,
+   "delta_txt": "+6.11%",
    "spark": [
     1687.9229473582186,
     1661.1090395882172,
@@ -355,11 +176,11 @@
     1379.3265767131109,
     1359.2632710362652,
     1435.5028068522247,
-    1494.2309344918326
+    1523.2111016393649
    ]
   }
  ],
- "tape_line": "S&P 500 +3.19%, Nasdaq +4.14%, Dow +2.21%; the 10-year Treasury at 4.90% (+6 bp); WTI crude $77.73 (-1.84%); bitcoin $45,549 (+1.73%).",
+ "tape_line": "the 10-year Treasury at 4.99% (+9 bp); bitcoin $45,806 (+2.30%).",
  "top": [
   {
    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -369,6 +190,20 @@
    "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices."
   },
   {
+   "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "published": "2026-12-18T21:34:00+00:00",
+   "summary": "Treasury yields were little changed as investors anticipated calmer trade around the holiday season, while eurozone and U.K. government bond yields edged lower."
+  },
+  {
+   "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "published": "2026-12-18T21:49:00+00:00",
+   "summary": "U.S. stocks ended the week on a positive note, rallying on better consumer sentiment and renewed optimism around artificial intelligence."
+  },
+  {
    "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
    "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
    "source": "CNBC",
@@ -376,11 +211,11 @@
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading."
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-18T20:36:55+00:00",
-   "summary": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings Yahoo Finance Micron Slides After Sales Outlook Fails to Impress Investors Bloomberg.com Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech…"
+   "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
+   "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "published": "2026-12-18T22:39:00+00:00",
+   "summary": "Plus, the Santa Claus Rally came early"
   },
   {
    "title": "Gold Gives Back Gains as Interest Rates Weigh",
@@ -395,31 +230,17 @@
    "source": "CNBC",
    "published": "2026-12-18T17:11:02+00:00",
    "summary": "The central bank's famous \"dot plot\" faces an uncertain future."
-  },
-  {
-   "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
-   "link": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
-   "source": "NYT Business",
-   "published": "2026-12-18T17:42:05+00:00",
-   "summary": "At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains."
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500 and Nasdaq head for best 3-day winning streak since April 2025; Micron slides",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
-   "source": "MarketWatch",
-   "published": "2026-12-18T19:58:00+00:00",
-   "summary": "Stock Market Today: Dow, S&P 500 and Nasdaq head for best 3-day winning streak since April 2025; Micron slides MarketWatch See more headlines & perspectives on Google News"
   }
  ],
  "smallcap": {
   "note": null,
-  "asof": "2026-12-18T21:08:40+00:00",
+  "asof": "2026-12-19T00:28:43+00:00",
   "coverage": {
    "universe": 9811,
    "profiled": 10403,
    "in_band": 1697,
    "measured": 1697,
-   "scored": 896,
+   "scored": 897,
    "below_floor": 62
   },
   "screen": [
@@ -781,9 +602,9 @@
     "ev_rev": 9.88,
     "px": 31.69,
     "dp": 1.0523,
-    "score": 78.8,
+    "score": 78.9,
     "sub": {
-     "g": 76,
+     "g": 77,
      "m": 92,
      "q": 58
     },
@@ -1045,7 +866,7 @@
     "sub": {
      "g": 79,
      "m": 97,
-     "q": 30
+     "q": 31
     },
     "flags": [],
     "growth_doubt": false,
@@ -1219,9 +1040,7 @@
      "m": 98,
      "q": 62
     },
-    "flags": [
-     "8-K"
-    ],
+    "flags": [],
     "growth_doubt": false,
     "unit_doubt": null,
     "why": {
@@ -1430,7 +1249,7 @@
     "ev_rev": null,
     "px": 21.07,
     "dp": -0.3311,
-    "score": 75.7,
+    "score": 75.6,
     "sub": {
      "g": 70,
      "m": 83,
@@ -1505,11 +1324,11 @@
   ],
   "freshness": {
    "last_full_h": 0.0,
-   "quote_median_h": 4.4,
+   "quote_median_h": 3.5,
    "quote_count": 1863,
    "bench_h": 0.0,
-   "universe_h": 137.1,
-   "earnings_h": 4.3,
+   "universe_h": 140.4,
+   "earnings_h": 7.6,
    "bench_gate_h": 72
   },
   "reach": {
@@ -1517,7 +1336,7 @@
     "have": 11,
     "target": 12,
     "possible": 11,
-    "next_due": "2026-12-18",
+    "next_due": "2026-12-19",
     "reachable": false,
     "slack": -1
    },
@@ -1525,13 +1344,13 @@
     "have": 2,
     "target": 3,
     "possible": 2,
-    "next_due": "2026-12-18",
+    "next_due": "2026-12-19",
     "reachable": false,
     "slack": -1
    }
   },
   "changes": {
-   "prev_day": "2026-12-17",
+   "prev_day": "2026-12-18",
    "entered": [],
    "left": [],
    "held": 25
@@ -1596,16 +1415,10 @@
   ],
   "movers_up": [
    {
-    "ticker": "MEI",
-    "name": "Methode Electronics Inc",
-    "px": 7.81,
-    "dp": 37.7425
-   },
-   {
-    "ticker": "TMCR",
-    "name": "Metals Royalty Company Inc",
-    "px": 2.67,
-    "dp": 35.533
+    "ticker": "FXHO",
+    "name": "UTime Ltd",
+    "px": 7.18,
+    "dp": 40.2344
    },
    {
     "ticker": "ALTI",
@@ -1614,16 +1427,22 @@
     "dp": 33.5484
    },
    {
-    "ticker": "BRUN",
-    "name": "Boost Run Inc",
-    "px": 3.85,
-    "dp": 30.0676
+    "ticker": "SORN",
+    "name": "Soren Acquisition Corp",
+    "px": 12.99,
+    "dp": 28.3597
    },
    {
-    "ticker": "IA",
-    "name": "Innovative Solutions and Support Inc",
-    "px": 25.98,
-    "dp": 29.3825
+    "ticker": "MRLN",
+    "name": "Merlin Inc",
+    "px": 0.8239,
+    "dp": 24.0813
+   },
+   {
+    "ticker": "SATL",
+    "name": "Satellogic Inc",
+    "px": 2.84,
+    "dp": 23.4783
    }
   ],
   "movers_down": [
@@ -1632,6 +1451,18 @@
     "name": "OBOOK Holdings Inc",
     "px": 0.5385,
     "dp": -25.7241
+   },
+   {
+    "ticker": "CD",
+    "name": "Chaince Digital Holdings Inc",
+    "px": 3.58,
+    "dp": -24.6316
+   },
+   {
+    "ticker": "INDP",
+    "name": "Indaptus Therapeutics Inc",
+    "px": 4.14,
+    "dp": -24.5902
    },
    {
     "ticker": "OPTT",
@@ -1644,18 +1475,6 @@
     "name": "MMTEC Inc",
     "px": 3.75,
     "dp": -22.0374
-   },
-   {
-    "ticker": "PRGS",
-    "name": "Progress Software Corp",
-    "px": 29.16,
-    "dp": -21.7391
-   },
-   {
-    "ticker": "UPB",
-    "name": "Upstream Bio Inc",
-    "px": 1.86,
-    "dp": -15.8371
    }
   ],
   "earnings": [
@@ -1792,8 +1611,8 @@
     "peer_readings": 51
    },
    "4w": {
-    "excess": 0.17,
-    "days": 38,
+    "excess": 0.16,
+    "days": 39,
     "indep": 2,
     "dropped": 0,
     "carried": 0,
@@ -1836,14 +1655,15 @@
      2.54,
      3.4,
      3.03,
-     -0.89
+     -0.89,
+     -0.38
     ],
     "indep_values": [
      3.61,
      -0.05
     ],
-    "vs_peers": 1.39,
-    "peer_readings": 38
+    "vs_peers": 1.45,
+    "peer_readings": 39
    }
   },
   "regime": {
@@ -1853,6 +1673,13 @@
    "t": "2026-12-18T16:53:04+00:00"
   },
   "filings_material": [
+   {
+    "ticker": "PZZA",
+    "name": "Papa John's International Inc",
+    "date": "2026-12-18",
+    "link": "https://www.sec.gov/Archives/edgar/data/901491/000162828026080453/0001628280-26-080453-index.htm",
+    "form": "8-K"
+   },
    {
     "ticker": "DMC",
     "name": "Del Monte Corp",
@@ -1915,16 +1742,16 @@
     "date": "2026-12-18",
     "link": "https://www.sec.gov/Archives/edgar/data/2104052/000210405226000151/0002104052-26-000151-index.htm",
     "form": "8-K"
-   },
-   {
-    "ticker": "FISN",
-    "name": "Deep Fission, Inc",
-    "date": "2026-12-18",
-    "link": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926138876/0001104659-26-138876-index.htm",
-    "form": "8-K"
    }
   ],
   "filings_activist": [
+   {
+    "ticker": "BFLY",
+    "name": "Butterfly Network Inc",
+    "date": "2026-12-19",
+    "link": "https://www.sec.gov/Archives/edgar/data/1804176/000110465926139241/0001104659-26-139241-index.htm",
+    "form": "SCHEDULE 13D/A"
+   },
    {
     "ticker": "MNRO",
     "name": "Monro Inc",
@@ -1968,35 +1795,56 @@
     "form": "SCHEDULE 13G"
    },
    {
-    "ticker": "RSVR",
-    "name": "Reservoir Media Inc",
-    "date": "2026-12-17",
-    "link": "https://www.sec.gov/Archives/edgar/data/1824403/000092189526003351/0000921895-26-003351-index.htm",
+    "ticker": "EMO",
+    "name": "Clearbridge Energy Midstream Opportunity Fund Inc",
+    "date": "2026-12-18",
+    "link": "https://www.sec.gov/Archives/edgar/data/1517518/000031498426000053/0000314984-26-000053-index.htm",
+    "form": "SCHEDULE 13G"
+   },
+   {
+    "ticker": "JILL",
+    "name": "JJill Inc",
+    "date": "2026-12-18",
+    "link": "https://www.sec.gov/Archives/edgar/data/1687932/000095014226003337/0000950142-26-003337-index.htm",
     "form": "SCHEDULE 13D/A"
    },
    {
-    "ticker": "PACK",
-    "name": "Ranpak Holdings Corp",
-    "date": "2026-12-17",
-    "link": "https://www.sec.gov/Archives/edgar/data/1712463/000199937126027856/0001999371-26-027856-index.htm",
-    "form": "SCHEDULE 13D/A"
-   },
-   {
-    "ticker": "BOC",
-    "name": "Boston Omaha Corp",
-    "date": "2026-12-17",
-    "link": "https://www.sec.gov/Archives/edgar/data/1494582/000139834426021909/0001398344-26-021909-index.htm",
-    "form": "SCHEDULE 13D/A"
-   },
-   {
-    "ticker": "ABEO",
-    "name": "Abeona Therapeutics Inc",
-    "date": "2026-12-17",
-    "link": "https://www.sec.gov/Archives/edgar/data/318306/000207367926000184/0002073679-26-000184-index.htm",
+    "ticker": "FSCO",
+    "name": "FS Credit Opportunities Corp",
+    "date": "2026-12-18",
+    "link": "https://www.sec.gov/Archives/edgar/data/1568194/000031498426000051/0000314984-26-000051-index.htm",
     "form": "SCHEDULE 13G/A"
    }
   ],
   "filings_offering": [
+   {
+    "ticker": "PWRL",
+    "name": "PowerLaw10 LLC",
+    "date": "2026-12-18",
+    "link": "https://www.sec.gov/Archives/edgar/data/2052053/000121390026130996/0001213900-26-130996-index.htm",
+    "form": "424B3"
+   },
+   {
+    "ticker": "PRLD",
+    "name": "Prelude Therapeutics Inc",
+    "date": "2026-12-18",
+    "link": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526503332/0001193125-26-503332-index.htm",
+    "form": "424B5"
+   },
+   {
+    "ticker": "KDK",
+    "name": "Kodiak AI Inc",
+    "date": "2026-12-18",
+    "link": "https://www.sec.gov/Archives/edgar/data/1853138/000162828026080466/0001628280-26-080466-index.htm",
+    "form": "424B3"
+   },
+   {
+    "ticker": "BKSY",
+    "name": "Blacksky Technology Inc",
+    "date": "2026-12-18",
+    "link": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000179/0001753539-26-000179-index.htm",
+    "form": "424B7"
+   },
    {
     "ticker": "LAES",
     "name": "Sealsq Corp",
@@ -2010,13 +1858,6 @@
     "date": "2026-12-17",
     "link": "https://www.sec.gov/Archives/edgar/data/1567900/000118518526006118/0001185185-26-006118-index.htm",
     "form": "424B7"
-   },
-   {
-    "ticker": "PRLD",
-    "name": "Prelude Therapeutics Inc",
-    "date": "2026-12-17",
-    "link": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526501432/0001193125-26-501432-index.htm",
-    "form": "424B5"
    },
    {
     "ticker": "HLTC",
@@ -2045,31 +1886,17 @@
     "date": "2026-12-15",
     "link": "https://www.sec.gov/Archives/edgar/data/1702750/000119312526497708/0001193125-26-497708-index.htm",
     "form": "424B3"
-   },
-   {
-    "ticker": "PWRL",
-    "name": "PowerLaw10 LLC",
-    "date": "2026-12-15",
-    "link": "https://www.sec.gov/Archives/edgar/data/2052053/000121390026129810/0001213900-26-129810-index.htm",
-    "form": "424B3"
-   },
-   {
-    "ticker": "WHK",
-    "name": "Whitehawk Minerals Corp",
-    "date": "2026-12-11",
-    "link": "https://www.sec.gov/Archives/edgar/data/1921603/000119312526494648/0001193125-26-494648-index.htm",
-    "form": "424B3"
    }
   ],
   "budget_mode": "full",
   "news": [
    {
-    "title": "Liberty Capital Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Liberty Capital (GLIBK)",
-    "link": "https://www.prnewswire.com/news-releases/liberty-capital-investigation-notice-suewallst-notifies-investors-of-pending-investigation-into-liberty-capital-glibk-302971936.html",
+    "title": "Progress Software Investigation Notice: Levi & Korsinsky Notifies Investors of Pending Investigation Into Progress Software (PRGS)",
+    "link": "https://www.prnewswire.com/news-releases/progress-software-investigation-notice-levi--korsinsky-notifies-investors-of-pending-investigation-into-progress-software-prgs-302971997.html",
     "source": "PR Newswire",
-    "published": "2026-12-18T20:39:00+00:00",
-    "summary": "Six weeks after Liberty Capital's CEO said GCI remained confident in its position against Starlink, a short report linking Starlink to pressure on GCI's subsidized Alaska business sent GLIBK sharply lower. GLIBK shareholders who…",
-    "ticker": "GLIBK"
+    "published": "2026-12-18T22:11:00+00:00",
+    "summary": "Analysts expected $300.4 million in fiscal Q4 revenue from Progress Software. The Company's preliminary figure of about $288 million sent PRGS shares down roughly 11%, and an investigation is now examining potential claims on…",
+    "ticker": "PRGS"
    }
   ]
  },
@@ -6144,18 +5971,18 @@
     "ret_common": 0.03,
     "excess_common": 2.73,
     "common_from": "2026-10-01",
-    "common_days": 79,
+    "common_days": 80,
     "value": 101075.27,
     "ret": 1.08,
     "bench_ret": -2.82,
     "excess": 4.01,
-    "friction_yr": 5.0,
+    "friction_yr": 4.9,
     "max_drawdown": -11.13,
     "positions": 25,
     "cash": 1673.98,
     "costs_paid": 1080.83,
     "stops_hit": 0,
-    "days": 79,
+    "days": 80,
     "started": "2026-10-01",
     "curve": [
      101.04,
@@ -6236,6 +6063,7 @@
      97.269,
      97.025,
      99.638,
+     101.075,
      101.075
     ],
     "curve_dates": [
@@ -6317,7 +6145,8 @@
      "2026-12-15",
      "2026-12-16",
      "2026-12-17",
-     "2026-12-18"
+     "2026-12-18",
+     "2026-12-19"
     ]
    },
    {
@@ -6327,7 +6156,7 @@
     "ret_common": 0.2,
     "excess_common": 2.9,
     "common_from": "2026-10-01",
-    "common_days": 79,
+    "common_days": 80,
     "value": 101443.4,
     "ret": 1.44,
     "bench_ret": -2.82,
@@ -6338,7 +6167,7 @@
     "cash": 2242.7,
     "costs_paid": 1066.16,
     "stops_hit": 0,
-    "days": 79,
+    "days": 80,
     "started": "2026-10-01",
     "curve": [
      101.238,
@@ -6419,6 +6248,7 @@
      97.333,
      97.164,
      99.886,
+     101.443,
      101.443
     ],
     "curve_dates": [
@@ -6500,7 +6330,8 @@
      "2026-12-15",
      "2026-12-16",
      "2026-12-17",
-     "2026-12-18"
+     "2026-12-18",
+     "2026-12-19"
     ]
    },
    {
@@ -6510,18 +6341,18 @@
     "ret_common": -9.86,
     "excess_common": -7.43,
     "common_from": "2026-10-01",
-    "common_days": 79,
+    "common_days": 80,
     "value": 91074.63,
     "ret": -8.93,
     "bench_ret": -2.82,
     "excess": -6.28,
-    "friction_yr": 13.6,
+    "friction_yr": 13.4,
     "max_drawdown": -15.9,
     "positions": 15,
     "cash": 11279.34,
     "costs_paid": 2933.25,
     "stops_hit": 29,
-    "days": 79,
+    "days": 80,
     "started": "2026-10-01",
     "curve": [
      101.04,
@@ -6602,6 +6433,7 @@
      88.498,
      87.7,
      89.409,
+     91.075,
      91.075
     ],
     "curve_dates": [
@@ -6683,7 +6515,8 @@
      "2026-12-15",
      "2026-12-16",
      "2026-12-17",
-     "2026-12-18"
+     "2026-12-18",
+     "2026-12-19"
     ]
    },
    {
@@ -6693,18 +6526,18 @@
     "ret_common": -3.81,
     "excess_common": -1.22,
     "common_from": "2026-10-01",
-    "common_days": 79,
+    "common_days": 80,
     "value": 96839.11,
     "ret": -3.16,
     "bench_ret": -2.82,
     "excess": -0.35,
-    "friction_yr": 5.6,
+    "friction_yr": 5.5,
     "max_drawdown": -10.63,
     "positions": 25,
     "cash": 30026.1,
     "costs_paid": 1203.06,
     "stops_hit": 0,
-    "days": 79,
+    "days": 80,
     "started": "2026-10-01",
     "curve": [
      100.676,
@@ -6785,6 +6618,7 @@
      94.199,
      93.83,
      95.838,
+     96.839,
      96.839
     ],
     "curve_dates": [
@@ -6866,7 +6700,8 @@
      "2026-12-15",
      "2026-12-16",
      "2026-12-17",
-     "2026-12-18"
+     "2026-12-18",
+     "2026-12-19"
     ]
    },
    {
@@ -6876,18 +6711,18 @@
     "ret_common": -10.04,
     "excess_common": -7.61,
     "common_from": "2026-10-01",
-    "common_days": 79,
+    "common_days": 80,
     "value": 90686.58,
     "ret": -9.31,
     "bench_ret": -2.82,
     "excess": -6.68,
-    "friction_yr": 12.0,
+    "friction_yr": 11.8,
     "max_drawdown": -14.8,
     "positions": 15,
     "cash": 32210.24,
     "costs_paid": 2588.71,
     "stops_hit": 29,
-    "days": 79,
+    "days": 80,
     "started": "2026-10-01",
     "curve": [
      100.805,
@@ -6968,6 +6803,7 @@
      88.606,
      87.975,
      89.461,
+     90.687,
      90.687
     ],
     "curve_dates": [
@@ -7049,7 +6885,8 @@
      "2026-12-15",
      "2026-12-16",
      "2026-12-17",
-     "2026-12-18"
+     "2026-12-18",
+     "2026-12-19"
     ]
    },
    {
@@ -7059,18 +6896,18 @@
     "ret_common": -1.27,
     "excess_common": 1.39,
     "common_from": "2026-10-01",
-    "common_days": 79,
+    "common_days": 80,
     "value": 99752.09,
     "ret": -0.25,
     "bench_ret": -2.82,
     "excess": 2.65,
-    "friction_yr": 3.6,
+    "friction_yr": 3.5,
     "max_drawdown": -11.67,
     "positions": 25,
     "cash": 1927.95,
     "costs_paid": 771.46,
     "stops_hit": 0,
-    "days": 79,
+    "days": 80,
     "started": "2026-10-01",
     "curve": [
      101.04,
@@ -7151,6 +6988,7 @@
      96.008,
      95.819,
      98.358,
+     99.752,
      99.752
     ],
     "curve_dates": [
@@ -7232,7 +7070,8 @@
      "2026-12-15",
      "2026-12-16",
      "2026-12-17",
-     "2026-12-18"
+     "2026-12-18",
+     "2026-12-19"
     ]
    }
   ],
@@ -7315,6 +7154,7 @@
    93.853,
    93.883,
    96.425,
+   97.179,
    97.179
   ],
   "bench_dates": [
@@ -7396,11 +7236,12 @@
    "2026-12-15",
    "2026-12-16",
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-19"
   ],
   "span": [
    "2026-10-01",
-   "2026-12-18"
+   "2026-12-19"
   ],
   "retired": [
    {
@@ -7872,8 +7713,8 @@
  ],
  "stats": {
   "feeds_total": 20,
-  "feeds_failed": 3,
-  "items": 353,
+  "feeds_failed": 8,
+  "items": 346,
   "smallcap_calls": 552,
   "feed_errors": [
    [
@@ -7889,6 +7730,26 @@
    [
     "Yahoo",
     "rate-limited; using fallback sources"
+   ],
+   [
+    "FRED S&P 500",
+    "HTTP Error 403: Forbidden"
+   ],
+   [
+    "FRED Nasdaq",
+    "HTTP Error 403: Forbidden"
+   ],
+   [
+    "FRED Dow",
+    "HTTP Error 403: Forbidden"
+   ],
+   [
+    "FRED Dollar index",
+    "HTTP Error 403: Forbidden"
+   ],
+   [
+    "FRED WTI crude",
+    "HTTP Error 403: Forbidden"
    ]
   ]
  }
