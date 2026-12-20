@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-20T15:17:50.973451+00:00",
+ "generated_at": "2026-12-20T19:39:17.456647+00:00",
  "market": [
+  {
+   "label": "S&P 500",
+   "symbol": "SP500",
+   "kind": "index",
+   "value": 7196.6,
+   "prev": 6974.08,
+   "value_txt": "7,196.60",
+   "delta": 3.190671744516846,
+   "delta_txt": "+3.19%",
+   "spark": [
+    7416.59,
+    7340.53,
+    7323.63,
+    7175.83,
+    6910.39,
+    7237.17,
+    7201.09,
+    7182.78,
+    7297.49,
+    7344.73,
+    7404.2,
+    7401.26,
+    7405.98,
+    7297.07,
+    7222.54,
+    7257.08,
+    7258.07,
+    7046.57,
+    7066.17,
+    6984.58,
+    6893.46,
+    6974.08,
+    7196.6
+   ],
+   "asof": "Dec 17"
+  },
   {
    "label": "VIX",
    "symbol": "VIXCLS",
@@ -36,114 +72,6 @@
     20.38
    ],
    "asof": "Dec 17"
-  },
-  {
-   "label": "10-yr Treasury",
-   "symbol": "DGS10",
-   "kind": "yield",
-   "value": 49.900000000000006,
-   "prev": 49.0,
-   "value_txt": "4.99%",
-   "delta": 1.8367346938775626,
-   "delta_txt": "+9 bp",
-   "spark": [
-    51.2,
-    51.0,
-    50.7,
-    50.4,
-    49.2,
-    49.2,
-    49.1,
-    48.5,
-    49.400000000000006,
-    49.3,
-    50.599999999999994,
-    50.7,
-    50.8,
-    50.099999999999994,
-    50.099999999999994,
-    50.099999999999994,
-    49.2,
-    49.3,
-    48.8,
-    48.6,
-    48.4,
-    49.0,
-    49.900000000000006
-   ],
-   "asof": "Dec 17"
-  },
-  {
-   "label": "Dollar (broad)",
-   "symbol": "DTWEXBGS",
-   "kind": "level",
-   "value": 125.1602,
-   "prev": 125.2032,
-   "value_txt": "125.16",
-   "delta": -0.03434417011705145,
-   "delta_txt": "-0.03%",
-   "spark": [
-    121.6623,
-    122.1143,
-    122.5433,
-    122.6503,
-    122.8617,
-    122.6097,
-    123.1376,
-    123.5253,
-    123.5978,
-    124.0404,
-    123.9998,
-    124.1034,
-    123.9881,
-    124.3334,
-    124.3031,
-    124.4114,
-    124.6154,
-    124.5892,
-    124.5827,
-    124.7366,
-    124.5577,
-    125.2032,
-    125.1602
-   ],
-   "asof": "Dec 11"
-  },
-  {
-   "label": "WTI crude",
-   "symbol": "DCOILWTICO",
-   "kind": "dollar",
-   "value": 77.73,
-   "prev": 79.19,
-   "value_txt": "$77.73",
-   "delta": -1.8436671296880842,
-   "delta_txt": "-1.84%",
-   "spark": [
-    92.3,
-    91.96,
-    89.24,
-    89.53,
-    86.81,
-    86.78,
-    87.59,
-    81.42,
-    82.24,
-    84.02,
-    83.44,
-    82.77,
-    86.72,
-    87.39,
-    84.71,
-    85.15,
-    83.58,
-    84.21,
-    83.93,
-    83.75,
-    79.0,
-    79.19,
-    77.73
-   ],
-   "asof": "Dec 15"
   },
   {
    "label": "EUR/USD",
@@ -185,11 +113,11 @@
    "label": "Bitcoin",
    "symbol": "bitcoin",
    "kind": "crypto",
-   "value": 46186.488956726724,
+   "value": 46821.4677706472,
    "prev": 47042.90176835236,
-   "value_txt": "$46,186",
-   "delta": -1.8204931656698584,
-   "delta_txt": "-1.82%",
+   "value_txt": "$46,821",
+   "delta": -0.4707065027483733,
+   "delta_txt": "-0.47%",
    "spark": [
     59331.44831840097,
     59962.53877745269,
@@ -213,18 +141,18 @@
     44773.932433549475,
     45715.36258002627,
     47042.90176835236,
-    46186.488956726724
+    46821.4677706472
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ethereum",
    "kind": "crypto",
-   "value": 1525.7832961859935,
+   "value": 1551.6250222355513,
    "prev": 1563.24653043496,
-   "value_txt": "$1,526",
-   "delta": -2.396501992461974,
-   "delta_txt": "-2.40%",
+   "value_txt": "$1,552",
+   "delta": -0.7434213333053183,
+   "delta_txt": "-0.74%",
    "spark": [
     1646.134253796741,
     1654.8389922644114,
@@ -248,12 +176,19 @@
     1435.5028068522247,
     1514.8102564603178,
     1563.24653043496,
-    1525.7832961859935
+    1551.6250222355513
    ]
   }
  ],
- "tape_line": "the 10-year Treasury at 4.99% (+9 bp); WTI crude $77.73 (-1.84%); bitcoin $46,186 (-1.82%).",
+ "tape_line": "S&P 500 +3.19%; bitcoin $46,821 (-0.47%).",
  "top": [
+  {
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "source": "CNBC",
+   "published": "2026-12-20T19:06:43+00:00",
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
+  },
   {
    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
    "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
@@ -262,51 +197,44 @@
    "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps."
   },
   {
-   "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-   "link": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
+   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-20T19:00:00+00:00",
+   "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review."
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
    "source": "CNBC",
-   "published": "2026-12-20T13:04:02+00:00",
-   "summary": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers."
+   "published": "2026-12-20T18:19:02+00:00",
+   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding."
   },
   {
-   "title": "iShares iBonds Oct 2035 Term TIPS ETF declares quarterly distribution of $0.397957",
-   "link": "https://seekingalpha.com/news/4684866-ishares-ibonds-oct-2035-term-tips-etf-declares-quarterly-distribution-of-0397957?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "published": "2026-12-20T14:58:51+00:00",
-   "summary": ""
+   "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-20T17:39:54+00:00",
+   "summary": "Senate approves chip export control bills amid Nvidia scandal, sends to House CNBC Export controls are the new hottest issue in AI: What to watch this week Yahoo Finance Chips Export Controls Pass Senate, Head to House for Votes…"
   },
   {
-   "title": "iShares iBonds Oct 2034 Term TIPS ETF declares quarterly distribution of $0.3848",
-   "link": "https://seekingalpha.com/news/4684865-ishares-ibonds-oct-2034-term-tips-etf-declares-quarterly-distribution-of-03848?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "published": "2026-12-20T14:56:04+00:00",
-   "summary": ""
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-20T17:05:00+00:00",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
   },
   {
-   "title": "iShares iBonds Oct 2033 Term TIPS ETF declares quarterly distribution of $0.4088",
-   "link": "https://seekingalpha.com/news/4684864-ishares-ibonds-oct-2033-term-tips-etf-declares-quarterly-distribution-of-04088?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "published": "2026-12-20T14:54:46+00:00",
-   "summary": ""
-  },
-  {
-   "title": "iShares iBonds Oct 2032 Term TIPS ETF declares quarterly distribution of $0.3918",
-   "link": "https://seekingalpha.com/news/4684863-ishares-ibonds-oct-2032-term-tips-etf-declares-quarterly-distribution-of-03918?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "published": "2026-12-20T14:53:14+00:00",
-   "summary": ""
-  },
-  {
-   "title": "iShares iBonds Oct 2031 Term TIPS ETF declares quarterly distribution of $0.4177",
-   "link": "https://seekingalpha.com/news/4684862-ishares-ibonds-oct-2031-term-tips-etf-declares-quarterly-distribution-of-04177?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "published": "2026-12-20T14:50:31+00:00",
-   "summary": ""
+   "title": "Costco is slashing prices on these popular items thanks to a massive tariff windfall",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDdJdlJjazNudUlXWmtJY2tkVVRpUTFKVk92anNMemVlOUpjQmdBd050YWdoNWszS1JTV2R2OUpiTmtxTWJhTmtqZEFWdWFycGlWazdWLU9vOXRueFZrZTRFR0hoWWVoNFhQNng5d1FrTC13d0g5SV9SeEd2NUN3VzRDYmI0Y2I3N3JqdEpmbXhyWkhjbWRMandOSmdXR1lrSmNBTGZJT3BoTy1WM3hn?oc=5",
+   "source": "New York Post",
+   "published": "2026-12-20T15:55:00+00:00",
+   "summary": "Costco is slashing prices on these popular items thanks to a massive tariff windfall New York Post Costco cuts prices after major windfall TheStreet Costco Is Lowering Prices for 13 Popular Items: What’s on the Discount List…"
   }
  ],
  "smallcap": {
   "note": null,
-  "asof": "2026-12-20T15:17:46+00:00",
+  "asof": "2026-12-20T19:39:12+00:00",
   "coverage": {
    "universe": 9812,
    "profiled": 10461,
@@ -1410,11 +1338,11 @@
   ],
   "freshness": {
    "last_full_h": 0.0,
-   "quote_median_h": 6.6,
+   "quote_median_h": 4.5,
    "quote_count": 1864,
    "bench_h": 0.0,
-   "universe_h": 6.7,
-   "earnings_h": 6.5,
+   "universe_h": 11.0,
+   "earnings_h": 10.8,
    "bench_gate_h": 72
   },
   "reach": {
@@ -1451,14 +1379,14 @@
      "ind": "Professional Services"
     },
     {
-     "ticker": "RSKD",
-     "name": "Riskified Ltd",
+     "ticker": "DSP",
+     "name": "Viant Technology Inc",
      "score": 74.6,
      "ind": "Technology"
     },
     {
-     "ticker": "DSP",
-     "name": "Viant Technology Inc",
+     "ticker": "RSKD",
+     "name": "Riskified Ltd",
      "score": 74.6,
      "ind": "Technology"
     },
@@ -2013,7 +1941,7 @@
     "form": "424B3"
    }
   ],
-  "budget_mode": "catch-up",
+  "budget_mode": "full",
   "news": []
  },
  "portfolio": {
@@ -7843,17 +7771,21 @@
  ],
  "stats": {
   "feeds_total": 20,
-  "feeds_failed": 6,
-  "items": 230,
+  "feeds_failed": 9,
+  "items": 216,
   "smallcap_calls": 552,
   "feed_errors": [
    [
-    "Business Wire",
-    "HTTP Error 403: Forbidden"
+    "Federal Reserve",
+    "HTTP Error 404: Not Found"
    ],
    [
     "CoinDesk",
     "HTTP Error 429: Too Many Requests"
+   ],
+   [
+    "Business Wire",
+    "HTTP Error 403: Forbidden"
    ]
   ],
   "market_errors": [
@@ -7862,15 +7794,23 @@
     "rate-limited; using fallback sources"
    ],
    [
-    "FRED S&P 500",
-    "HTTP Error 403: Forbidden"
-   ],
-   [
     "FRED Nasdaq",
     "HTTP Error 403: Forbidden"
    ],
    [
     "FRED Dow",
+    "HTTP Error 403: Forbidden"
+   ],
+   [
+    "FRED 10-yr Treasury",
+    "HTTP Error 403: Forbidden"
+   ],
+   [
+    "FRED Dollar index",
+    "HTTP Error 403: Forbidden"
+   ],
+   [
+    "FRED WTI crude",
     "HTTP Error 403: Forbidden"
    ]
   ]
