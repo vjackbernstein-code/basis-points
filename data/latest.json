@@ -1,6 +1,150 @@
 {
- "generated_at": "2026-12-20T22:54:00.939746+00:00",
+ "generated_at": "2026-12-21T02:03:59.453217+00:00",
  "market": [
+  {
+   "label": "S&P 500",
+   "symbol": "SP500",
+   "kind": "index",
+   "value": 7196.6,
+   "prev": 6974.08,
+   "value_txt": "7,196.60",
+   "delta": 3.190671744516846,
+   "delta_txt": "+3.19%",
+   "spark": [
+    7416.59,
+    7340.53,
+    7323.63,
+    7175.83,
+    6910.39,
+    7237.17,
+    7201.09,
+    7182.78,
+    7297.49,
+    7344.73,
+    7404.2,
+    7401.26,
+    7405.98,
+    7297.07,
+    7222.54,
+    7257.08,
+    7258.07,
+    7046.57,
+    7066.17,
+    6984.58,
+    6893.46,
+    6974.08,
+    7196.6
+   ],
+   "asof": "Dec 17"
+  },
+  {
+   "label": "Dow",
+   "symbol": "DJIA",
+   "kind": "index",
+   "value": 49574.63,
+   "prev": 48973.79,
+   "value_txt": "49,574.63",
+   "delta": 1.2268603267176106,
+   "delta_txt": "+1.23%",
+   "spark": [
+    50759.42,
+    50198.17,
+    49097.06,
+    48147.33,
+    49595.31,
+    50018.7,
+    50182.95,
+    50774.94,
+    50823.73,
+    50935.33,
+    51257.32,
+    51156.87,
+    50760.79,
+    50420.61,
+    50738.8,
+    50735.17,
+    49148.59,
+    48993.88,
+    48499.55,
+    47713.51,
+    47916.42,
+    48973.79,
+    49574.63
+   ],
+   "asof": "Dec 18"
+  },
+  {
+   "label": "VIX",
+   "symbol": "VIXCLS",
+   "kind": "level",
+   "value": 20.38,
+   "prev": 23.77,
+   "value_txt": "20.38",
+   "delta": -14.261674379469921,
+   "delta_txt": "-14.26%",
+   "spark": [
+    25.46,
+    24.56,
+    28.44,
+    35.89,
+    26.62,
+    26.36,
+    28.29,
+    26.8,
+    23.76,
+    21.85,
+    19.08,
+    18.21,
+    18.46,
+    21.67,
+    23.26,
+    21.83,
+    20.73,
+    26.23,
+    23.25,
+    24.61,
+    25.4,
+    23.77,
+    20.38
+   ],
+   "asof": "Dec 17"
+  },
+  {
+   "label": "10-yr Treasury",
+   "symbol": "DGS10",
+   "kind": "yield",
+   "value": 49.900000000000006,
+   "prev": 49.0,
+   "value_txt": "4.99%",
+   "delta": 1.8367346938775626,
+   "delta_txt": "+9 bp",
+   "spark": [
+    51.2,
+    51.0,
+    50.7,
+    50.4,
+    49.2,
+    49.2,
+    49.1,
+    48.5,
+    49.400000000000006,
+    49.3,
+    50.599999999999994,
+    50.7,
+    50.8,
+    50.099999999999994,
+    50.099999999999994,
+    50.099999999999994,
+    49.2,
+    49.3,
+    48.8,
+    48.6,
+    48.4,
+    49.0,
+    49.900000000000006
+   ],
+   "asof": "Dec 17"
+  },
   {
    "label": "EUR/USD",
    "symbol": "EURUSD",
@@ -41,13 +185,12 @@
    "label": "Bitcoin",
    "symbol": "bitcoin",
    "kind": "crypto",
-   "value": 46093.69903139128,
-   "prev": 47042.90176835236,
-   "value_txt": "$46,094",
-   "delta": -2.0177384924831467,
-   "delta_txt": "-2.02%",
+   "value": 46006.04715331725,
+   "prev": 46416.4399577675,
+   "value_txt": "$46,006",
+   "delta": -0.8841539868711316,
+   "delta_txt": "-0.88%",
    "spark": [
-    59331.44831840097,
     59962.53877745269,
     59551.72759038619,
     59632.82396087672,
@@ -69,20 +212,20 @@
     44773.932433549475,
     45715.36258002627,
     47042.90176835236,
-    46093.69903139128
+    46416.4399577675,
+    46006.04715331725
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ethereum",
    "kind": "crypto",
-   "value": 1524.9145532897219,
-   "prev": 1563.24653043496,
-   "value_txt": "$1,525",
-   "delta": -2.4520749861874074,
-   "delta_txt": "-2.45%",
+   "value": 1516.6760405533132,
+   "prev": 1540.710534622579,
+   "value_txt": "$1,517",
+   "delta": -1.5599616884006944,
+   "delta_txt": "-1.56%",
    "spark": [
-    1646.134253796741,
     1654.8389922644114,
     1663.6669361372897,
     1661.8703326442437,
@@ -104,12 +247,27 @@
     1435.5028068522247,
     1514.8102564603178,
     1563.24653043496,
-    1524.9145532897219
+    1540.710534622579,
+    1516.6760405533132
    ]
   }
  ],
- "tape_line": "bitcoin $46,094 (-2.02%).",
+ "tape_line": "S&P 500 +3.19%, Dow +1.23%; the 10-year Treasury at 4.99% (+9 bp); bitcoin $46,006 (-0.88%).",
  "top": [
+  {
+   "title": "Asian Currencies Consolidate, But May Be Weighed by Fed Rate-Hike Expectations",
+   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "published": "2026-12-21T01:02:00+00:00",
+   "summary": "Asian currencies consolidated against the dollar in early trade, but may be weighed by expectations of further Fed rate increases that typically enhance the allure of U.S. fixed-income assets."
+  },
+  {
+   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "source": "CNBC",
+   "published": "2026-12-21T01:35:58+00:00",
+   "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding."
+  },
   {
    "title": "Opinion | A Federal Reserve for Main Street",
    "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
@@ -132,44 +290,30 @@
    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
   },
   {
-   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-   "source": "CNBC",
-   "published": "2026-12-20T12:45:45+00:00",
-   "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps."
+   "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
+   "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "published": "2026-12-21T01:40:00+00:00",
+   "summary": "Asian equities advanced early Monday amid improved investor sentiment toward artificial intelligence."
   },
   {
-   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "source": "NYT Business",
-   "published": "2026-12-20T20:59:44+00:00",
-   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil."
-  },
-  {
-   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-   "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-20T19:00:00+00:00",
-   "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review."
-  },
-  {
-   "title": "RF Industries Q4 2026 Earnings Preview",
-   "link": "https://seekingalpha.com/news/4684359-rf-industries-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "published": "2026-12-20T22:35:00+00:00",
-   "summary": ""
+   "published": "2026-12-21T01:32:03+00:00",
+   "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model."
   }
  ],
  "smallcap": {
   "note": null,
-  "asof": "2026-12-20T22:53:55+00:00",
+  "asof": "2026-12-21T02:03:53+00:00",
   "coverage": {
    "universe": 9812,
    "profiled": 10461,
    "in_band": 1698,
    "measured": 1698,
-   "scored": 896,
-   "below_floor": 65
+   "scored": 904,
+   "below_floor": 63
   },
   "screen": [
    {
@@ -186,9 +330,9 @@
     "ev_rev": 1.2178,
     "px": 67.125,
     "dp": 1.0006,
-    "score": 84.9,
+    "score": 84.8,
     "sub": {
-     "g": 88,
+     "g": 87,
      "m": 95,
      "q": 60
     },
@@ -259,6 +403,49 @@
     }
    },
    {
+    "ticker": "SBET",
+    "name": "Sharplink Inc",
+    "ind": "Hotels, Restaurants & Leisur",
+    "group": "Consumer",
+    "mcap": 1809.4725315562841,
+    "rev_g": 1496.68,
+    "accel": 50.0,
+    "r13": 42.5087,
+    "momo": 0.46,
+    "from_high": -72.71604938271605,
+    "ev_rev": 34.2754,
+    "px": 4.42,
+    "dp": 3.7559,
+    "score": 83.9,
+    "sub": {
+     "g": 99,
+     "m": 81,
+     "q": 58
+    },
+    "flags": [],
+    "growth_doubt": true,
+    "unit_doubt": null,
+    "why": {
+     "vol": 74.91217,
+     "r26": 22.0896,
+     "accel_raw": 56.57999999999993,
+     "growth_cap": 150.0,
+     "accel_cap": 50.0,
+     "rg3": 56.72,
+     "rev_gq": 1553.26,
+     "dte": 0,
+     "gm_t": 97.02,
+     "om_t": -3401.55,
+     "om_a": -2615.99,
+     "cashps": 0.259,
+     "rps": 0.2393,
+     "adv": 7.66289,
+     "hi52": 16.2,
+     "shares": 210.26,
+     "exch": "NASDAQ NMS - GLOBAL MARKET"
+    }
+   },
+   {
     "ticker": "RDVT",
     "name": "Red Violet Inc",
     "ind": "Technology",
@@ -272,9 +459,9 @@
     "ev_rev": 11.8114,
     "px": 73.27,
     "dp": 4.3435,
-    "score": 83.8,
+    "score": 83.4,
     "sub": {
-     "g": 77,
+     "g": 76,
      "m": 97,
      "q": 70
     },
@@ -302,49 +489,6 @@
     }
    },
    {
-    "ticker": "SBET",
-    "name": "Sharplink Inc",
-    "ind": "Hotels, Restaurants & Leisur",
-    "group": "Consumer",
-    "mcap": 1809.4725315562841,
-    "rev_g": 1496.68,
-    "accel": 50.0,
-    "r13": 42.5087,
-    "momo": 0.46,
-    "from_high": -72.71604938271605,
-    "ev_rev": 34.2754,
-    "px": 4.42,
-    "dp": 3.7559,
-    "score": 83.5,
-    "sub": {
-     "g": 99,
-     "m": 80,
-     "q": 58
-    },
-    "flags": [],
-    "growth_doubt": true,
-    "unit_doubt": null,
-    "why": {
-     "vol": 74.91217,
-     "r26": 22.0896,
-     "accel_raw": 56.57999999999993,
-     "growth_cap": 150.0,
-     "accel_cap": 50.0,
-     "rg3": 56.72,
-     "rev_gq": 1553.26,
-     "dte": 0,
-     "gm_t": 97.02,
-     "om_t": -3401.55,
-     "om_a": -2615.99,
-     "cashps": 0.259,
-     "rps": 0.2393,
-     "adv": 7.66289,
-     "hi52": 16.2,
-     "shares": 210.26,
-     "exch": "NASDAQ NMS - GLOBAL MARKET"
-    }
-   },
-   {
     "ticker": "SEPN",
     "name": "Septerna Inc",
     "ind": "Pharmaceuticals",
@@ -358,10 +502,10 @@
     "ev_rev": 16.822,
     "px": 53.6,
     "dp": 1.8624,
-    "score": 80.2,
+    "score": 80.7,
     "sub": {
-     "g": 83,
-     "m": 83,
+     "g": 82,
+     "m": 84,
      "q": 70
     },
     "flags": [],
@@ -384,49 +528,6 @@
      "adv": 0.46174,
      "hi52": 51.1,
      "shares": 45.08,
-     "exch": "NASDAQ NMS - GLOBAL MARKET"
-    }
-   },
-   {
-    "ticker": "NECB",
-    "name": "Northeast Community Bancorp Inc",
-    "ind": "Banking",
-    "group": "Financials",
-    "mcap": 370.4446354399254,
-    "rev_g": 98.74981,
-    "accel": -17.48174999999999,
-    "r13": 8.8091,
-    "momo": 0.66,
-    "from_high": -11.635111876075733,
-    "ev_rev": null,
-    "px": 25.67,
-    "dp": -0.3107,
-    "score": 79.7,
-    "sub": {
-     "g": 69,
-     "m": 87,
-     "q": 86
-    },
-    "flags": [],
-    "growth_doubt": true,
-    "unit_doubt": null,
-    "why": {
-     "vol": 17.273495,
-     "r26": 15.3045,
-     "accel_raw": -17.48174999999999,
-     "growth_cap": 150.0,
-     "accel_cap": 50.0,
-     "rg3": 10.19055,
-     "rev_gq": 81.26806,
-     "dte": 0.0013,
-     "gm_t": null,
-     "om_t": 62.70103,
-     "om_a": 52.51686,
-     "cashps": 1.086,
-     "rps": 6.47036,
-     "adv": 0.06306,
-     "hi52": 29.05,
-     "shares": 13.77,
      "exch": "NASDAQ NMS - GLOBAL MARKET"
     }
    },
@@ -474,45 +575,47 @@
     }
    },
    {
-    "ticker": "CBLL",
-    "name": "Ceribell Inc",
-    "ind": "Health Care",
-    "group": "Health",
-    "mcap": 948.7066531282051,
-    "rev_g": 31.28,
-    "accel": -1.3900000000000006,
-    "r13": 25.44,
-    "momo": 0.89,
-    "from_high": -0.6581009088060141,
-    "ev_rev": 11,
-    "px": 31.7,
-    "dp": 1.0842,
-    "score": 78.7,
+    "ticker": "QNST",
+    "name": "QuinStreet Inc",
+    "ind": "Media",
+    "group": "Consumer",
+    "mcap": 1054.956817788901,
+    "rev_g": 29.46,
+    "accel": 16.299999999999997,
+    "r13": 21.3675,
+    "momo": 0.75,
+    "from_high": -5.918727915194344,
+    "ev_rev": 0.8065,
+    "px": 21.3,
+    "dp": 1.4286,
+    "score": 78.8,
     "sub": {
-     "g": 74,
-     "m": 94,
-     "q": 58
+     "g": 90,
+     "m": 90,
+     "q": 45
     },
-    "flags": [],
+    "flags": [
+     "new"
+    ],
     "growth_doubt": false,
     "unit_doubt": null,
     "why": {
-     "vol": 48.09882,
-     "r26": 68.6928,
-     "accel_raw": -1.3900000000000006,
+     "vol": 51.24002,
+     "r26": 64.4788,
+     "accel_raw": 16.299999999999997,
      "growth_cap": 150.0,
      "accel_cap": 50.0,
-     "rg3": 50.9,
-     "rev_gq": 29.89,
-     "dte": 0.1702,
-     "gm_t": 89.26,
-     "om_t": -69.79,
-     "om_a": -65.57,
-     "cashps": 3.0259,
-     "rps": 2.8238,
-     "adv": 0.54772,
-     "hi52": 31.91,
-     "shares": 37.94,
+     "rg3": 30.61,
+     "rev_gq": 45.76,
+     "dte": 0.2036,
+     "gm_t": 12.09,
+     "om_t": 3.79,
+     "om_a": 2.74,
+     "cashps": 2.4727,
+     "rps": 24.2058,
+     "adv": 1.23726,
+     "hi52": 22.64,
+     "shares": 57.45,
      "exch": "NASDAQ NMS - GLOBAL MARKET"
     }
    },
@@ -530,7 +633,7 @@
     "ev_rev": 0.5209,
     "px": 19.38,
     "dp": -2.0718,
-    "score": 78.2,
+    "score": 78.3,
     "sub": {
      "g": 68,
      "m": 95,
@@ -560,6 +663,49 @@
     }
    },
    {
+    "ticker": "CBLL",
+    "name": "Ceribell Inc",
+    "ind": "Health Care",
+    "group": "Health",
+    "mcap": 948.7066531282051,
+    "rev_g": 31.28,
+    "accel": -1.3900000000000006,
+    "r13": 25.44,
+    "momo": 0.89,
+    "from_high": -0.6581009088060141,
+    "ev_rev": 11,
+    "px": 31.7,
+    "dp": 1.0842,
+    "score": 78.2,
+    "sub": {
+     "g": 72,
+     "m": 94,
+     "q": 58
+    },
+    "flags": [],
+    "growth_doubt": false,
+    "unit_doubt": null,
+    "why": {
+     "vol": 48.09882,
+     "r26": 68.6928,
+     "accel_raw": -1.3900000000000006,
+     "growth_cap": 150.0,
+     "accel_cap": 50.0,
+     "rg3": 50.9,
+     "rev_gq": 29.89,
+     "dte": 0.1702,
+     "gm_t": 89.26,
+     "om_t": -69.79,
+     "om_a": -65.57,
+     "cashps": 3.0259,
+     "rps": 2.8238,
+     "adv": 0.54772,
+     "hi52": 31.91,
+     "shares": 37.94,
+     "exch": "NASDAQ NMS - GLOBAL MARKET"
+    }
+   },
+   {
     "ticker": "KMTS",
     "name": "Kestra Medical Technologies Ltd",
     "ind": "Health Care",
@@ -573,10 +719,10 @@
     "ev_rev": 16.0873,
     "px": 23.56,
     "dp": 0.7914,
-    "score": 77.7,
+    "score": 78.2,
     "sub": {
      "g": 82,
-     "m": 83,
+     "m": 84,
      "q": 58
     },
     "flags": [],
@@ -599,6 +745,49 @@
      "adv": 0.44526,
      "hi52": 30,
      "shares": 58.6,
+     "exch": "NASDAQ NMS - GLOBAL MARKET"
+    }
+   },
+   {
+    "ticker": "ETON",
+    "name": "Eton Pharmaceuticals Inc",
+    "ind": "Pharmaceuticals",
+    "group": "Health",
+    "mcap": 1670.6843183255428,
+    "rev_g": 81.49,
+    "accel": 17.10000000000001,
+    "r13": 37.3506,
+    "momo": 0.59,
+    "from_high": null,
+    "ev_rev": 13.991,
+    "px": 74.02,
+    "dp": 5.2168,
+    "score": 77.7,
+    "sub": {
+     "g": 88,
+     "m": 85,
+     "q": 43
+    },
+    "flags": [],
+    "growth_doubt": false,
+    "unit_doubt": null,
+    "why": {
+     "vol": 106.30952,
+     "r26": 100.607,
+     "accel_raw": 17.10000000000001,
+     "growth_cap": 150.0,
+     "accel_cap": 50.0,
+     "rg3": 55.53,
+     "rev_gq": 98.59,
+     "dte": 0.599,
+     "gm_t": 57.87,
+     "om_t": 15.44,
+     "om_a": -1.06,
+     "cashps": 0.9489,
+     "rps": 3.2206,
+     "adv": 0.6094,
+     "hi52": 66.37,
+     "shares": 27.39,
      "exch": "NASDAQ NMS - GLOBAL MARKET"
     }
    },
@@ -646,92 +835,6 @@
     }
    },
    {
-    "ticker": "AGIO",
-    "name": "Agios Pharmaceuticals Inc",
-    "ind": "Biotechnology",
-    "group": "Health",
-    "mcap": 1976.132338499849,
-    "rev_g": 140.58,
-    "accel": 50.0,
-    "r13": 2.5083,
-    "momo": 0.36,
-    "from_high": -34.69565217391305,
-    "ev_rev": 21.5651,
-    "px": 30.04,
-    "dp": 3.7651,
-    "score": 77.4,
-    "sub": {
-     "g": 92,
-     "m": 76,
-     "q": 52
-    },
-    "flags": [],
-    "growth_doubt": false,
-    "unit_doubt": null,
-    "why": {
-     "vol": 45.898083,
-     "r26": 37.3846,
-     "accel_raw": 118.66999999999999,
-     "growth_cap": 150.0,
-     "accel_cap": 50.0,
-     "rg3": 55.97,
-     "rev_gq": 259.25,
-     "dte": 0,
-     "gm_t": 91.99,
-     "om_t": -466.78,
-     "om_a": -873.87,
-     "cashps": 10.3612,
-     "rps": 1.653,
-     "adv": 1.18576,
-     "hi52": 46,
-     "shares": 59.47,
-     "exch": "NASDAQ NMS - GLOBAL MARKET"
-    }
-   },
-   {
-    "ticker": "ETON",
-    "name": "Eton Pharmaceuticals Inc",
-    "ind": "Pharmaceuticals",
-    "group": "Health",
-    "mcap": 1670.6843183255428,
-    "rev_g": 81.49,
-    "accel": 17.10000000000001,
-    "r13": 37.3506,
-    "momo": 0.59,
-    "from_high": null,
-    "ev_rev": 13.991,
-    "px": 74.02,
-    "dp": 5.2168,
-    "score": 77.2,
-    "sub": {
-     "g": 87,
-     "m": 85,
-     "q": 43
-    },
-    "flags": [],
-    "growth_doubt": false,
-    "unit_doubt": null,
-    "why": {
-     "vol": 106.30952,
-     "r26": 100.607,
-     "accel_raw": 17.10000000000001,
-     "growth_cap": 150.0,
-     "accel_cap": 50.0,
-     "rg3": 55.53,
-     "rev_gq": 98.59,
-     "dte": 0.599,
-     "gm_t": 57.87,
-     "om_t": 15.44,
-     "om_a": -1.06,
-     "cashps": 0.9489,
-     "rps": 3.2206,
-     "adv": 0.6094,
-     "hi52": 66.37,
-     "shares": 27.39,
-     "exch": "NASDAQ NMS - GLOBAL MARKET"
-    }
-   },
-   {
     "ticker": "NAT",
     "name": "Nordic American Tankers Ltd",
     "ind": "Energy",
@@ -745,9 +848,9 @@
     "ev_rev": 7.4491,
     "px": 6.8,
     "dp": 6.25,
-    "score": 76.9,
+    "score": 77.5,
     "sub": {
-     "g": 68,
+     "g": 69,
      "m": 90,
      "q": 70
     },
@@ -777,6 +880,51 @@
     }
    },
    {
+    "ticker": "FENC",
+    "name": "Fennec Pharmaceuticals Inc",
+    "ind": "Biotechnology",
+    "group": "Health",
+    "mcap": 434.48213806852596,
+    "rev_g": 33.76,
+    "accel": 38.88,
+    "r13": -0.8621,
+    "momo": 0.5,
+    "from_high": null,
+    "ev_rev": 5.3907,
+    "px": 17.92,
+    "dp": 1.1287,
+    "score": 77.0,
+    "sub": {
+     "g": 86,
+     "m": 83,
+     "q": 46
+    },
+    "flags": [
+     "new"
+    ],
+    "growth_doubt": false,
+    "unit_doubt": null,
+    "why": {
+     "vol": 58.808384,
+     "r26": 74.5363,
+     "accel_raw": 38.88,
+     "growth_cap": 150.0,
+     "accel_cap": 50.0,
+     "rg3": 207.19,
+     "rev_gq": 72.64,
+     "dte": 0,
+     "gm_t": 93.73,
+     "om_t": -5.31,
+     "om_a": -18.6,
+     "cashps": 1.1774,
+     "rps": 1.6256,
+     "adv": 0.13067,
+     "hi52": 13.25,
+     "shares": 34.74,
+     "exch": "NASDAQ NMS - GLOBAL MARKET"
+    }
+   },
+   {
     "ticker": "TK",
     "name": "Teekay Corp Ltd",
     "ind": "Energy",
@@ -790,9 +938,9 @@
     "ev_rev": 0.4353,
     "px": 13.37,
     "dp": 3.1636,
-    "score": 76.8,
+    "score": 76.7,
     "sub": {
-     "g": 58,
+     "g": 57,
      "m": 87,
      "q": 94
     },
@@ -820,49 +968,6 @@
     }
    },
    {
-    "ticker": "CLMB",
-    "name": "Climb Global Solutions Inc",
-    "ind": "Electrical Equipment",
-    "group": "Industrials",
-    "mcap": 544.3308396092974,
-    "rev_g": 23.05,
-    "accel": -13.680000000000001,
-    "r13": 28.9866,
-    "momo": 0.92,
-    "from_high": null,
-    "ev_rev": 0.7815,
-    "px": 46.89,
-    "dp": 1.1432,
-    "score": 76.6,
-    "sub": {
-     "g": 72,
-     "m": 94,
-     "q": 50
-    },
-    "flags": [],
-    "growth_doubt": false,
-    "unit_doubt": null,
-    "why": {
-     "vol": 38.805477,
-     "r26": 45.6319,
-     "accel_raw": -13.680000000000001,
-     "growth_cap": 150.0,
-     "accel_cap": 50.0,
-     "rg3": 28.95,
-     "rev_gq": 9.37,
-     "dte": 0,
-     "gm_t": 15.77,
-     "om_t": 3.9,
-     "om_a": 4.47,
-     "cashps": 3.0311,
-     "rps": 38.9033,
-     "adv": 0.12826,
-     "hi52": 34.135,
-     "shares": 18.66,
-     "exch": "NASDAQ NMS - GLOBAL MARKET"
-    }
-   },
-   {
     "ticker": "AII",
     "name": "American Integrity Insurance Group Inc",
     "ind": "Insurance",
@@ -878,7 +983,7 @@
     "dp": 4.1828,
     "score": 76.4,
     "sub": {
-     "g": 76,
+     "g": 75,
      "m": 95,
      "q": 54
     },
@@ -908,45 +1013,91 @@
     }
    },
    {
-    "ticker": "OSBC",
-    "name": "Old Second Bancorp Inc",
-    "ind": "Banking",
-    "group": "Financials",
-    "mcap": 1297.839444075059,
-    "rev_g": 59.28261,
-    "accel": -31.319229999999997,
-    "r13": 5.1042,
-    "momo": 0.54,
-    "from_high": -19.24774515448091,
-    "ev_rev": null,
-    "px": 21.04,
-    "dp": -0.473,
-    "score": 75.9,
+    "ticker": "CLMB",
+    "name": "Climb Global Solutions Inc",
+    "ind": "Electrical Equipment",
+    "group": "Industrials",
+    "mcap": 544.3308396092974,
+    "rev_g": 23.05,
+    "accel": -13.680000000000001,
+    "r13": 28.9866,
+    "momo": 0.92,
+    "from_high": null,
+    "ev_rev": 0.7815,
+    "px": 46.89,
+    "dp": 1.1432,
+    "score": 76.3,
     "sub": {
      "g": 71,
-     "m": 84,
-     "q": 71
+     "m": 94,
+     "q": 51
     },
     "flags": [],
     "growth_doubt": false,
     "unit_doubt": null,
     "why": {
-     "vol": 15.513929,
-     "r26": 13.4006,
-     "accel_raw": -31.319229999999997,
+     "vol": 38.805477,
+     "r26": 45.6319,
+     "accel_raw": -13.680000000000001,
      "growth_cap": 150.0,
      "accel_cap": 50.0,
-     "rg3": 23.26016,
-     "rev_gq": 27.96338,
-     "dte": 0.1037,
-     "gm_t": null,
-     "om_t": 45.41173,
-     "om_a": 36.72655,
-     "cashps": 1.2431,
-     "rps": 6.37677,
-     "adv": 0.57369,
-     "hi52": 26.055,
-     "shares": 50.94,
+     "rg3": 28.95,
+     "rev_gq": 9.37,
+     "dte": 0,
+     "gm_t": 15.77,
+     "om_t": 3.9,
+     "om_a": 4.47,
+     "cashps": 3.0311,
+     "rps": 38.9033,
+     "adv": 0.12826,
+     "hi52": 34.135,
+     "shares": 18.66,
+     "exch": "NASDAQ NMS - GLOBAL MARKET"
+    }
+   },
+   {
+    "ticker": "ABTC",
+    "name": "American Bitcoin Corp",
+    "ind": "Technology",
+    "group": "Technology",
+    "mcap": 581.8295912012849,
+    "rev_g": 2495.03,
+    "accel": 50.0,
+    "r13": 35.3982,
+    "momo": 0.02,
+    "from_high": -95.45267489711934,
+    "ev_rev": 2.1116,
+    "px": 4.42,
+    "dp": -2.4283,
+    "score": 76.0,
+    "sub": {
+     "g": 100,
+     "m": 62,
+     "q": 56
+    },
+    "flags": [
+     "new",
+     "ins+"
+    ],
+    "growth_doubt": true,
+    "unit_doubt": null,
+    "why": {
+     "vol": 108.03109,
+     "r26": -46.4286,
+     "accel_raw": 2271.7099999999996,
+     "growth_cap": 150.0,
+     "accel_cap": 50.0,
+     "rg3": 138.52,
+     "rev_gq": 4766.74,
+     "dte": 0,
+     "gm_t": 52.66,
+     "om_t": -106.64,
+     "om_a": -123.13,
+     "cashps": 0.26,
+     "rps": 3.8006,
+     "adv": 1.06824,
+     "hi52": 97.2,
+     "shares": 72.82,
      "exch": "NASDAQ NMS - GLOBAL MARKET"
     }
    },
@@ -964,10 +1115,10 @@
     "ev_rev": 6.0263,
     "px": 19.2,
     "dp": -0.0781,
-    "score": 75.8,
+    "score": 75.7,
     "sub": {
      "g": 73,
-     "m": 100,
+     "m": 99,
      "q": 33
     },
     "flags": [],
@@ -1009,8 +1160,8 @@
     "dp": 2.7344,
     "score": 75.2,
     "sub": {
-     "g": 71,
-     "m": 86,
+     "g": 70,
+     "m": 87,
      "q": 61
     },
     "flags": [],
@@ -1037,52 +1188,6 @@
     }
    },
    {
-    "ticker": "INOD",
-    "name": "Innodata Inc",
-    "ind": "Professional Services",
-    "group": "Industrials",
-    "mcap": 1869.3848616020998,
-    "rev_g": 39.02,
-    "accel": 18.779999999999994,
-    "r13": 6.2623,
-    "momo": 0.2,
-    "from_high": -73.4856960204571,
-    "ev_rev": 5.6807,
-    "px": 33.18,
-    "dp": 6.6538,
-    "score": 74.9,
-    "sub": {
-     "g": 92,
-     "m": 69,
-     "q": 53
-    },
-    "flags": [
-     "new",
-     "ins+"
-    ],
-    "growth_doubt": false,
-    "unit_doubt": null,
-    "why": {
-     "vol": 74.23483,
-     "r26": 28.6055,
-     "accel_raw": 18.779999999999994,
-     "growth_cap": 150.0,
-     "accel_cap": 50.0,
-     "rg3": 47.14,
-     "rev_gq": 57.8,
-     "dte": 0,
-     "gm_t": 42.39,
-     "om_t": 18.42,
-     "om_a": 16.46,
-     "cashps": 7.2833,
-     "rps": 9.1215,
-     "adv": 0.94291,
-     "hi52": 125.14,
-     "shares": 32.66,
-     "exch": "NASDAQ NMS - GLOBAL MARKET"
-    }
-   },
-   {
     "ticker": "DSP",
     "name": "Viant Technology Inc",
     "ind": "Technology",
@@ -1096,11 +1201,11 @@
     "ev_rev": 1.8669,
     "px": 10.29,
     "dp": 3.5211,
-    "score": 74.6,
+    "score": 74.7,
     "sub": {
-     "g": 87,
-     "m": 78,
-     "q": 42
+     "g": 86,
+     "m": 79,
+     "q": 43
     },
     "flags": [
      "new"
@@ -1128,6 +1233,52 @@
     }
    },
    {
+    "ticker": "FMAO",
+    "name": "Farmers & Merchants Bancorp Inc",
+    "ind": "Banking",
+    "group": "Financials",
+    "mcap": 485.7794009082126,
+    "rev_g": 39.27509,
+    "accel": 1.3950099999999992,
+    "r13": 18.0614,
+    "momo": 0.85,
+    "from_high": -15.644589806486774,
+    "ev_rev": null,
+    "px": 30.95,
+    "dp": 1.0447,
+    "score": 74.5,
+    "sub": {
+     "g": 69,
+     "m": 93,
+     "q": 49
+    },
+    "flags": [
+     "new",
+     "ins+"
+    ],
+    "growth_doubt": true,
+    "unit_doubt": null,
+    "why": {
+     "vol": 29.872276,
+     "r26": 36.1908,
+     "accel_raw": 1.3950099999999992,
+     "growth_cap": 150.0,
+     "accel_cap": 50.0,
+     "rg3": 13.98145,
+     "rev_gq": 40.6701,
+     "dte": 0.1293,
+     "gm_t": null,
+     "om_t": 30.29001,
+     "om_a": 39.55572,
+     "cashps": 11.10169,
+     "rps": 7.43537,
+     "adv": 0.05768,
+     "hi52": 36.69,
+     "shares": 13.77,
+     "exch": "NASDAQ NMS - GLOBAL MARKET"
+    }
+   },
+   {
     "ticker": "RSKD",
     "name": "Riskified Ltd",
     "ind": "Technology",
@@ -1141,9 +1292,9 @@
     "ev_rev": 3.1237,
     "px": 10.8,
     "dp": 4.2471,
-    "score": 74.6,
+    "score": 74.5,
     "sub": {
-     "g": 73,
+     "g": 72,
      "m": 97,
      "q": 45
     },
@@ -1173,103 +1324,100 @@
     }
    },
    {
-    "ticker": "FMAO",
-    "name": "Farmers & Merchants Bancorp Inc",
-    "ind": "Banking",
+    "ticker": "HIPO",
+    "name": "Hippo Holdings Inc",
+    "ind": "Insurance",
     "group": "Financials",
-    "mcap": 485.7794009082126,
-    "rev_g": 39.27509,
-    "accel": 1.3950099999999992,
-    "r13": 18.0614,
-    "momo": 0.85,
-    "from_high": -15.644589806486774,
-    "ev_rev": null,
-    "px": 30.95,
-    "dp": 1.0447,
-    "score": 74.5,
+    "mcap": 858.9743566661508,
+    "rev_g": 19.34,
+    "accel": 4.02,
+    "r13": 38.4726,
+    "momo": 1.1,
+    "from_high": -13.201320132013205,
+    "ev_rev": 1.6124,
+    "px": 34.19,
+    "dp": 1.938,
+    "score": 74.4,
     "sub": {
-     "g": 69,
-     "m": 93,
-     "q": 49
+     "g": 66,
+     "m": 97,
+     "q": 46
     },
     "flags": [
      "new"
     ],
-    "growth_doubt": true,
+    "growth_doubt": false,
     "unit_doubt": null,
     "why": {
-     "vol": 29.872276,
-     "r26": 36.1908,
-     "accel_raw": 1.3950099999999992,
+     "vol": 33.72123,
+     "r26": 35.0193,
+     "accel_raw": 4.02,
      "growth_cap": 150.0,
      "accel_cap": 50.0,
-     "rg3": 13.98145,
-     "rev_gq": 40.6701,
-     "dte": 0.1293,
+     "rg3": 57.6,
+     "rev_gq": 23.36,
+     "dte": 0.1029,
      "gm_t": null,
-     "om_t": 30.29001,
-     "om_a": 39.55572,
-     "cashps": 11.10169,
-     "rps": 7.43537,
-     "adv": 0.05768,
-     "hi52": 36.69,
-     "shares": 13.77,
-     "exch": "NASDAQ NMS - GLOBAL MARKET"
+     "om_t": 24.61,
+     "om_a": 13.72,
+     "cashps": 9.55971,
+     "rps": 19.1021,
+     "adv": 0.30479,
+     "hi52": 39.39,
+     "shares": 26.04,
+     "exch": "NEW YORK STOCK EXCHANGE, INC."
     }
    },
    {
-    "ticker": "ABTC",
-    "name": "American Bitcoin Corp",
-    "ind": "Technology",
-    "group": "Technology",
-    "mcap": 581.8295912012849,
-    "rev_g": 2495.03,
-    "accel": 50.0,
-    "r13": 35.3982,
-    "momo": 0.02,
-    "from_high": -95.45267489711934,
-    "ev_rev": 2.1116,
-    "px": 4.42,
-    "dp": -2.4283,
-    "score": 74.2,
+    "ticker": "IDT",
+    "name": "IDT Corp",
+    "ind": "Telecommunication",
+    "group": "Telecom",
+    "mcap": 1711.703509,
+    "rev_g": 6.28,
+    "accel": 1.4299999999999997,
+    "r13": 14.2216,
+    "momo": 0.79,
+    "from_high": -5.7710501419110605,
+    "ev_rev": 1.3428,
+    "px": 79.68,
+    "dp": 1.027,
+    "score": 74.0,
     "sub": {
-     "g": 100,
-     "m": 58,
-     "q": 56
+     "g": 61,
+     "m": 91,
+     "q": 65
     },
-    "flags": [
-     "new",
-     "ins+"
-    ],
-    "growth_doubt": true,
+    "flags": [],
+    "growth_doubt": false,
     "unit_doubt": null,
     "why": {
-     "vol": 108.03109,
-     "r26": -46.4286,
-     "accel_raw": 2271.7099999999996,
+     "vol": 35.66044,
+     "r26": 49.4882,
+     "accel_raw": 1.4299999999999997,
      "growth_cap": 150.0,
      "accel_cap": 50.0,
-     "rg3": 138.52,
-     "rev_gq": 4766.74,
+     "rg3": 1.57,
+     "rev_gq": 7.71,
      "dte": 0,
-     "gm_t": 52.66,
-     "om_t": -106.64,
-     "om_a": -123.13,
-     "cashps": 0.26,
-     "rps": 3.8006,
-     "adv": 1.06824,
-     "hi52": 97.2,
-     "shares": 72.82,
-     "exch": "NASDAQ NMS - GLOBAL MARKET"
+     "gm_t": 38.94,
+     "om_t": 9.63,
+     "om_a": 9.34,
+     "cashps": 10.7828,
+     "rps": 53.022,
+     "adv": 0.25377,
+     "hi52": 84.56,
+     "shares": 24.87,
+     "exch": "NEW YORK STOCK EXCHANGE, INC."
     }
    }
   ],
   "freshness": {
    "last_full_h": 0.0,
-   "quote_median_h": 3.4,
+   "quote_median_h": 6.5,
    "quote_count": 1864,
    "bench_h": 0.0,
-   "universe_h": 14.3,
+   "universe_h": 17.4,
    "earnings_h": 0.0,
    "bench_gate_h": 72
   },
@@ -1278,22 +1426,34 @@
     "have": 11,
     "target": 12,
     "possible": 11,
-    "next_due": "2026-12-20",
+    "next_due": "2026-12-21",
     "reachable": false,
     "slack": -1
    },
    "4w": {
-    "have": 2,
+    "have": 3,
     "target": 3,
-    "possible": 2,
-    "next_due": "2026-12-20",
-    "reachable": false,
-    "slack": -1
+    "possible": 3,
+    "next_due": "2026-12-24",
+    "reachable": true,
+    "slack": 0
    }
   },
   "changes": {
    "prev_day": "2026-12-18",
    "entered": [
+    {
+     "ticker": "QNST",
+     "name": "QuinStreet Inc",
+     "score": 78.8,
+     "ind": "Media"
+    },
+    {
+     "ticker": "FENC",
+     "name": "Fennec Pharmaceuticals Inc",
+     "score": 77.0,
+     "ind": "Biotechnology"
+    },
     {
      "ticker": "AII",
      "name": "American Integrity Insurance Group Inc",
@@ -1301,21 +1461,21 @@
      "ind": "Insurance"
     },
     {
-     "ticker": "INOD",
-     "name": "Innodata Inc",
-     "score": 74.9,
-     "ind": "Professional Services"
+     "ticker": "ABTC",
+     "name": "American Bitcoin Corp",
+     "score": 76.0,
+     "ind": "Technology"
     },
     {
      "ticker": "DSP",
      "name": "Viant Technology Inc",
-     "score": 74.6,
+     "score": 74.7,
      "ind": "Technology"
     },
     {
      "ticker": "RSKD",
      "name": "Riskified Ltd",
-     "score": 74.6,
+     "score": 74.5,
      "ind": "Technology"
     },
     {
@@ -1325,21 +1485,23 @@
      "ind": "Banking"
     },
     {
-     "ticker": "ABTC",
-     "name": "American Bitcoin Corp",
-     "score": 74.2,
-     "ind": "Technology"
+     "ticker": "HIPO",
+     "name": "Hippo Holdings Inc",
+     "score": 74.4,
+     "ind": "Insurance"
     }
    ],
    "left": [
+    "AGIO",
     "ARHS",
     "FBIZ",
-    "IDT",
     "LIND",
+    "NECB",
+    "OSBC",
     "TEN",
     "TXO"
    ],
-   "held": 19
+   "held": 17
   },
   "below_floor": [
    {
@@ -1392,11 +1554,11 @@
     "r13": 40.4805
    },
    {
-    "ticker": "IRD",
-    "name": "Opus Genetics Inc",
-    "rev_ttm": 8.521224,
-    "rev_g": -36.09,
-    "r13": 30.8219
+    "ticker": "PRME",
+    "name": "Prime Medicine Inc",
+    "rev_ttm": 4.15426,
+    "rev_g": -17.9,
+    "r13": 24.4068
    }
   ],
   "movers_up": [
@@ -1463,11 +1625,84 @@
     "dp": -22.0374
    }
   ],
-  "earnings": [],
+  "earnings": [
+   {
+    "date": "2026-12-21",
+    "ticker": "DPG",
+    "name": "Duff & Phelps Utility and Infrastructure Fund Inc",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-21",
+    "ticker": "EBF",
+    "name": "Ennis Inc",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-21",
+    "ticker": "HTD",
+    "name": "John Hancock Tax Advantaged Dividend Income Fund",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-21",
+    "ticker": "PDT",
+    "name": "John Hancock Premium Dividend Fund",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-22",
+    "ticker": "EFR",
+    "name": "Eaton Vance Senior Floating-Rate Trust",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-22",
+    "ticker": "EPAC",
+    "name": "Enerpac Tool Group Corp",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-23",
+    "ticker": "WS",
+    "name": "Worthington Steel Inc",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "AFB",
+    "name": "Alliancebernstein National Municipal Income Fund Inc",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "AVK",
+    "name": "Advent Convertible and Income Fund",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "CCD",
+    "name": "Calamos Dynamic Convertible and Income Fund",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "CHW",
+    "name": "Calamos Global Dynamic Income Fund",
+    "hour": ""
+   },
+   {
+    "date": "2026-12-28",
+    "ticker": "DJCO",
+    "name": "Daily Journal Corp",
+    "hour": ""
+   }
+  ],
   "evaluation": {
    "1w": {
-    "excess": 0.1,
-    "days": 51,
+    "excess": 0.11,
+    "days": 52,
     "indep": 11,
     "dropped": 0,
     "carried": 0,
@@ -1523,7 +1758,8 @@
      1.61,
      -0.63,
      -0.73,
-     -1.09
+     -1.09,
+     0.6
     ],
     "indep_values": [
      -0.42,
@@ -1538,13 +1774,13 @@
      2.05,
      -1.09
     ],
-    "vs_peers": 0.42,
-    "peer_readings": 51
+    "vs_peers": 0.46,
+    "peer_readings": 52
    },
    "4w": {
-    "excess": 0.2,
-    "days": 40,
-    "indep": 2,
+    "excess": 0.24,
+    "days": 41,
+    "indep": 3,
     "dropped": 0,
     "carried": 0,
     "gone": 0,
@@ -1588,14 +1824,16 @@
      3.03,
      -0.89,
      -0.38,
-     1.85
+     1.85,
+     1.72
     ],
     "indep_values": [
      3.61,
-     -0.05
+     -0.05,
+     1.72
     ],
-    "vs_peers": 1.56,
-    "peer_readings": 40
+    "vs_peers": 1.67,
+    "peer_readings": 41
    }
   },
   "regime": {
@@ -3581,9 +3819,9 @@
       "weight": 5.07,
       "ret": -2.86,
       "peak_px": 34.43,
-      "stop_pct": 19.1,
-      "stop_px": 27.86,
-      "room_pct": 7.8
+      "stop_pct": 27.1,
+      "stop_px": 25.1,
+      "room_pct": 19.7
      }
     ],
     "trades": [
@@ -4845,9 +5083,9 @@
       "weight": 3.25,
       "ret": -2.9,
       "peak_px": 34.43,
-      "stop_pct": 19.1,
-      "stop_px": 27.86,
-      "room_pct": 7.8
+      "stop_pct": 27.1,
+      "stop_px": 25.1,
+      "room_pct": 19.7
      },
      {
       "ticker": "NXDR",
@@ -5903,18 +6141,18 @@
     "ret_common": -0.0,
     "excess_common": 2.69,
     "common_from": "2026-10-01",
-    "common_days": 81,
+    "common_days": 82,
     "value": 101037.71,
     "ret": 1.04,
     "bench_ret": -2.82,
     "excess": 3.97,
-    "friction_yr": 4.9,
+    "friction_yr": 4.8,
     "max_drawdown": -11.13,
     "positions": 25,
     "cash": 1673.98,
     "costs_paid": 1080.83,
     "stops_hit": 0,
-    "days": 81,
+    "days": 82,
     "started": "2026-10-01",
     "curve": [
      101.04,
@@ -5996,6 +6234,7 @@
      97.025,
      99.638,
      101.075,
+     101.038,
      101.038,
      101.038
     ],
@@ -6080,7 +6319,8 @@
      "2026-12-17",
      "2026-12-18",
      "2026-12-19",
-     "2026-12-20"
+     "2026-12-20",
+     "2026-12-21"
     ]
    },
    {
@@ -6090,18 +6330,18 @@
     "ret_common": 0.19,
     "excess_common": 2.89,
     "common_from": "2026-10-01",
-    "common_days": 81,
+    "common_days": 82,
     "value": 101427.96,
     "ret": 1.43,
     "bench_ret": -2.82,
     "excess": 4.37,
-    "friction_yr": 4.8,
+    "friction_yr": 4.7,
     "max_drawdown": -11.01,
     "positions": 25,
     "cash": 2242.7,
     "costs_paid": 1066.16,
     "stops_hit": 0,
-    "days": 81,
+    "days": 82,
     "started": "2026-10-01",
     "curve": [
      101.238,
@@ -6183,6 +6423,7 @@
      97.164,
      99.886,
      101.443,
+     101.428,
      101.428,
      101.428
     ],
@@ -6267,7 +6508,8 @@
      "2026-12-17",
      "2026-12-18",
      "2026-12-19",
-     "2026-12-20"
+     "2026-12-20",
+     "2026-12-21"
     ]
    },
    {
@@ -6277,18 +6519,18 @@
     "ret_common": -9.92,
     "excess_common": -7.49,
     "common_from": "2026-10-01",
-    "common_days": 81,
+    "common_days": 82,
     "value": 91015.24,
     "ret": -8.98,
     "bench_ret": -2.82,
     "excess": -6.34,
-    "friction_yr": 13.2,
+    "friction_yr": 13.1,
     "max_drawdown": -15.9,
     "positions": 15,
     "cash": 11279.34,
     "costs_paid": 2933.25,
     "stops_hit": 29,
-    "days": 81,
+    "days": 82,
     "started": "2026-10-01",
     "curve": [
      101.04,
@@ -6370,6 +6612,7 @@
      87.7,
      89.409,
      91.075,
+     91.015,
      91.015,
      91.015
     ],
@@ -6454,7 +6697,8 @@
      "2026-12-17",
      "2026-12-18",
      "2026-12-19",
-     "2026-12-20"
+     "2026-12-20",
+     "2026-12-21"
     ]
    },
    {
@@ -6464,7 +6708,7 @@
     "ret_common": -3.83,
     "excess_common": -1.24,
     "common_from": "2026-10-01",
-    "common_days": 81,
+    "common_days": 82,
     "value": 96819.42,
     "ret": -3.18,
     "bench_ret": -2.82,
@@ -6475,7 +6719,7 @@
     "cash": 30026.1,
     "costs_paid": 1203.06,
     "stops_hit": 0,
-    "days": 81,
+    "days": 82,
     "started": "2026-10-01",
     "curve": [
      100.676,
@@ -6557,6 +6801,7 @@
      93.83,
      95.838,
      96.839,
+     96.819,
      96.819,
      96.819
     ],
@@ -6641,7 +6886,8 @@
      "2026-12-17",
      "2026-12-18",
      "2026-12-19",
-     "2026-12-20"
+     "2026-12-20",
+     "2026-12-21"
     ]
    },
    {
@@ -6651,18 +6897,18 @@
     "ret_common": -10.07,
     "excess_common": -7.64,
     "common_from": "2026-10-01",
-    "common_days": 81,
+    "common_days": 82,
     "value": 90656.05,
     "ret": -9.34,
     "bench_ret": -2.82,
     "excess": -6.71,
-    "friction_yr": 11.7,
+    "friction_yr": 11.5,
     "max_drawdown": -14.8,
     "positions": 15,
     "cash": 32210.24,
     "costs_paid": 2588.71,
     "stops_hit": 29,
-    "days": 81,
+    "days": 82,
     "started": "2026-10-01",
     "curve": [
      100.805,
@@ -6744,6 +6990,7 @@
      87.975,
      89.461,
      90.687,
+     90.656,
      90.656,
      90.656
     ],
@@ -6828,7 +7075,8 @@
      "2026-12-17",
      "2026-12-18",
      "2026-12-19",
-     "2026-12-20"
+     "2026-12-20",
+     "2026-12-21"
     ]
    },
    {
@@ -6838,18 +7086,18 @@
     "ret_common": -1.31,
     "excess_common": 1.36,
     "common_from": "2026-10-01",
-    "common_days": 81,
+    "common_days": 82,
     "value": 99720.52,
     "ret": -0.28,
     "bench_ret": -2.82,
     "excess": 2.62,
-    "friction_yr": 3.5,
+    "friction_yr": 3.4,
     "max_drawdown": -11.67,
     "positions": 25,
     "cash": 1927.95,
     "costs_paid": 771.46,
     "stops_hit": 0,
-    "days": 81,
+    "days": 82,
     "started": "2026-10-01",
     "curve": [
      101.04,
@@ -6931,6 +7179,7 @@
      95.819,
      98.358,
      99.752,
+     99.721,
      99.721,
      99.721
     ],
@@ -7015,7 +7264,8 @@
      "2026-12-17",
      "2026-12-18",
      "2026-12-19",
-     "2026-12-20"
+     "2026-12-20",
+     "2026-12-21"
     ]
    }
   ],
@@ -7098,6 +7348,7 @@
    93.853,
    93.883,
    96.425,
+   97.179,
    97.179,
    97.179,
    97.179
@@ -7183,11 +7434,12 @@
    "2026-12-17",
    "2026-12-18",
    "2026-12-19",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-21"
   ],
   "span": [
    "2026-10-01",
-   "2026-12-20"
+   "2026-12-21"
   ],
   "retired": [
    {
@@ -7659,9 +7911,9 @@
  ],
  "stats": {
   "feeds_total": 20,
-  "feeds_failed": 10,
-  "items": 187,
-  "smallcap_calls": 554,
+  "feeds_failed": 6,
+  "items": 186,
+  "smallcap_calls": 553,
   "feed_errors": [
    [
     "Business Wire",
@@ -7678,23 +7930,7 @@
     "rate-limited; using fallback sources"
    ],
    [
-    "FRED S&P 500",
-    "HTTP Error 403: Forbidden"
-   ],
-   [
     "FRED Nasdaq",
-    "HTTP Error 403: Forbidden"
-   ],
-   [
-    "FRED Dow",
-    "HTTP Error 403: Forbidden"
-   ],
-   [
-    "FRED VIX",
-    "HTTP Error 403: Forbidden"
-   ],
-   [
-    "FRED 10-yr Treasury",
     "HTTP Error 403: Forbidden"
    ],
    [
