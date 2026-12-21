@@ -1,113 +1,41 @@
 {
- "generated_at": "2026-12-21T02:03:59.453217+00:00",
+ "generated_at": "2026-12-21T08:44:31.645494+00:00",
  "market": [
   {
-   "label": "S&P 500",
-   "symbol": "SP500",
+   "label": "Nasdaq",
+   "symbol": "NASDAQCOM",
    "kind": "index",
-   "value": 7196.6,
-   "prev": 6974.08,
-   "value_txt": "7,196.60",
-   "delta": 3.190671744516846,
-   "delta_txt": "+3.19%",
+   "value": 24888.18,
+   "prev": 24420.18,
+   "value_txt": "24,888.18",
+   "delta": 1.9164477903111279,
+   "delta_txt": "+1.92%",
    "spark": [
-    7416.59,
-    7340.53,
-    7323.63,
-    7175.83,
-    6910.39,
-    7237.17,
-    7201.09,
-    7182.78,
-    7297.49,
-    7344.73,
-    7404.2,
-    7401.26,
-    7405.98,
-    7297.07,
-    7222.54,
-    7257.08,
-    7258.07,
-    7046.57,
-    7066.17,
-    6984.58,
-    6893.46,
-    6974.08,
-    7196.6
-   ],
-   "asof": "Dec 17"
-  },
-  {
-   "label": "Dow",
-   "symbol": "DJIA",
-   "kind": "index",
-   "value": 49574.63,
-   "prev": 48973.79,
-   "value_txt": "49,574.63",
-   "delta": 1.2268603267176106,
-   "delta_txt": "+1.23%",
-   "spark": [
-    50759.42,
-    50198.17,
-    49097.06,
-    48147.33,
-    49595.31,
-    50018.7,
-    50182.95,
-    50774.94,
-    50823.73,
-    50935.33,
-    51257.32,
-    51156.87,
-    50760.79,
-    50420.61,
-    50738.8,
-    50735.17,
-    49148.59,
-    48993.88,
-    48499.55,
-    47713.51,
-    47916.42,
-    48973.79,
-    49574.63
+    24328.38,
+    24429.88,
+    23879.2,
+    22617.73,
+    24089.56,
+    23733.54,
+    23585.8,
+    24129.5,
+    24479.21,
+    24800.05,
+    24689.01,
+    24773.02,
+    24186.78,
+    23826.04,
+    24026.1,
+    24063.38,
+    23334.34,
+    23587.96,
+    23308.75,
+    23106.43,
+    23448.5,
+    24420.18,
+    24888.18
    ],
    "asof": "Dec 18"
-  },
-  {
-   "label": "VIX",
-   "symbol": "VIXCLS",
-   "kind": "level",
-   "value": 20.38,
-   "prev": 23.77,
-   "value_txt": "20.38",
-   "delta": -14.261674379469921,
-   "delta_txt": "-14.26%",
-   "spark": [
-    25.46,
-    24.56,
-    28.44,
-    35.89,
-    26.62,
-    26.36,
-    28.29,
-    26.8,
-    23.76,
-    21.85,
-    19.08,
-    18.21,
-    18.46,
-    21.67,
-    23.26,
-    21.83,
-    20.73,
-    26.23,
-    23.25,
-    24.61,
-    25.4,
-    23.77,
-    20.38
-   ],
-   "asof": "Dec 17"
   },
   {
    "label": "10-yr Treasury",
@@ -144,6 +72,78 @@
     49.900000000000006
    ],
    "asof": "Dec 17"
+  },
+  {
+   "label": "Dollar (broad)",
+   "symbol": "DTWEXBGS",
+   "kind": "level",
+   "value": 125.1602,
+   "prev": 125.2032,
+   "value_txt": "125.16",
+   "delta": -0.03434417011705145,
+   "delta_txt": "-0.03%",
+   "spark": [
+    121.6623,
+    122.1143,
+    122.5433,
+    122.6503,
+    122.8617,
+    122.6097,
+    123.1376,
+    123.5253,
+    123.5978,
+    124.0404,
+    123.9998,
+    124.1034,
+    123.9881,
+    124.3334,
+    124.3031,
+    124.4114,
+    124.6154,
+    124.5892,
+    124.5827,
+    124.7366,
+    124.5577,
+    125.2032,
+    125.1602
+   ],
+   "asof": "Dec 11"
+  },
+  {
+   "label": "WTI crude",
+   "symbol": "DCOILWTICO",
+   "kind": "dollar",
+   "value": 77.73,
+   "prev": 79.19,
+   "value_txt": "$77.73",
+   "delta": -1.8436671296880842,
+   "delta_txt": "-1.84%",
+   "spark": [
+    92.3,
+    91.96,
+    89.24,
+    89.53,
+    86.81,
+    86.78,
+    87.59,
+    81.42,
+    82.24,
+    84.02,
+    83.44,
+    82.77,
+    86.72,
+    87.39,
+    84.71,
+    85.15,
+    83.58,
+    84.21,
+    83.93,
+    83.75,
+    79.0,
+    79.19,
+    77.73
+   ],
+   "asof": "Dec 15"
   },
   {
    "label": "EUR/USD",
@@ -185,11 +185,11 @@
    "label": "Bitcoin",
    "symbol": "bitcoin",
    "kind": "crypto",
-   "value": 46006.04715331725,
+   "value": 45536.55853074282,
    "prev": 46416.4399577675,
-   "value_txt": "$46,006",
-   "delta": -0.8841539868711316,
-   "delta_txt": "-0.88%",
+   "value_txt": "$45,537",
+   "delta": -1.8956245412729844,
+   "delta_txt": "-1.90%",
    "spark": [
     59962.53877745269,
     59551.72759038619,
@@ -213,18 +213,18 @@
     45715.36258002627,
     47042.90176835236,
     46416.4399577675,
-    46006.04715331725
+    45536.55853074282
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ethereum",
    "kind": "crypto",
-   "value": 1516.6760405533132,
+   "value": 1506.423251694741,
    "prev": 1540.710534622579,
-   "value_txt": "$1,517",
-   "delta": -1.5599616884006944,
-   "delta_txt": "-1.56%",
+   "value_txt": "$1,506",
+   "delta": -2.225420165393823,
+   "delta_txt": "-2.23%",
    "spark": [
     1654.8389922644114,
     1663.6669361372897,
@@ -248,65 +248,65 @@
     1514.8102564603178,
     1563.24653043496,
     1540.710534622579,
-    1516.6760405533132
+    1506.423251694741
    ]
   }
  ],
- "tape_line": "S&P 500 +3.19%, Dow +1.23%; the 10-year Treasury at 4.99% (+9 bp); bitcoin $46,006 (-0.88%).",
+ "tape_line": "Nasdaq +1.92%; the 10-year Treasury at 4.99% (+9 bp); WTI crude $77.73 (-1.84%); bitcoin $45,537 (-1.90%).",
  "top": [
   {
-   "title": "Asian Currencies Consolidate, But May Be Weighed by Fed Rate-Hike Expectations",
-   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+   "title": "Eurozone Bond Yields Little Changed",
+   "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
    "source": "WSJ Markets",
-   "published": "2026-12-21T01:02:00+00:00",
-   "summary": "Asian currencies consolidated against the dollar in early trade, but may be weighed by expectations of further Fed rate increases that typically enhance the allure of U.S. fixed-income assets."
+   "published": "2026-12-21T08:00:00+00:00",
+   "summary": "Eurozone government bond yields were little changed in opening trade, similarly to Treasury peers, with trade set to slow down into the holiday season."
   },
   {
    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
    "source": "CNBC",
-   "published": "2026-12-21T01:35:58+00:00",
+   "published": "2026-12-21T08:28:12+00:00",
    "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding."
   },
   {
-   "title": "Opinion | A Federal Reserve for Main Street",
-   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
-   "source": "WSJ Markets",
-   "published": "2026-12-20T21:44:00+00:00",
-   "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good."
+   "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+   "link": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=pls_whats_news_us_business_f",
+   "source": "WSJ Business",
+   "published": "2026-12-21T02:00:00+00:00",
+   "summary": "The Southeast Asia market was just so-so until Nvidia supercharged sales to customers with barely concealed ties to China."
   },
   {
-   "title": "Trump claims 3-point interest rate cut could generate $20T over a decade",
-   "link": "https://seekingalpha.com/news/4684880-trump-claims-3-point-interest-rate-cut-could-generate-20t-over-a-decade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "published": "2026-12-20T22:15:51+00:00",
-   "summary": ""
-  },
-  {
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "title": "Treasury yields hold steady as holiday-shortened week begins",
+   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
    "source": "CNBC",
-   "published": "2026-12-20T20:06:14+00:00",
-   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
+   "published": "2026-12-21T07:40:59+00:00",
+   "summary": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading."
   },
   {
-   "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
-   "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd?mod=rss_markets_main",
+   "title": "Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand",
+   "link": "https://www.wsj.com/tech/cognition-to-triple-asia-pacific-head-count-as-it-bets-on-ai-coding-demand-8b45763a?mod=pls_whats_news_us_business_f",
+   "source": "WSJ Business",
+   "published": "2026-12-21T07:40:00+00:00",
+   "summary": "The startup’s highest priority investment area is security alongside software engineering, Co-Founder Russell Kaplan said."
+  },
+  {
+   "title": "Kering to Take $1.28 Billion Hit From Valentino Stake Write-Down",
+   "link": "https://www.wsj.com/business/retail/kering-to-take-1-28-billion-hit-from-valentino-stake-write-down-0c3ad2d8?mod=pls_whats_news_us_business_f",
+   "source": "WSJ Business",
+   "published": "2026-12-21T07:23:00+00:00",
+   "summary": "The Gucci owner said it would take a hit from a write-down on the valuation of its stake in Italian fashion label Valentino."
+  },
+  {
+   "title": "Japan Chip-Related Stocks May Have Been Oversold",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592?mod=rss_markets_main",
    "source": "WSJ Markets",
-   "published": "2026-12-21T01:40:00+00:00",
-   "summary": "Asian equities advanced early Monday amid improved investor sentiment toward artificial intelligence."
-  },
-  {
-   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-21T01:32:03+00:00",
-   "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model."
+   "published": "2026-12-21T03:28:00+00:00",
+   "summary": "Japanese chip-related stocks were likely oversold, Rakuten Securities said."
   }
  ],
  "smallcap": {
   "note": null,
-  "asof": "2026-12-21T02:03:53+00:00",
+  "asof": "2026-12-21T08:44:26+00:00",
   "coverage": {
    "universe": 9812,
    "profiled": 10461,
@@ -1414,11 +1414,11 @@
   ],
   "freshness": {
    "last_full_h": 0.0,
-   "quote_median_h": 6.5,
+   "quote_median_h": 9.9,
    "quote_count": 1864,
    "bench_h": 0.0,
-   "universe_h": 17.4,
-   "earnings_h": 0.0,
+   "universe_h": 24.1,
+   "earnings_h": 6.7,
    "bench_gate_h": 72
   },
   "reach": {
@@ -1473,16 +1473,16 @@
      "ind": "Technology"
     },
     {
-     "ticker": "RSKD",
-     "name": "Riskified Ltd",
-     "score": 74.5,
-     "ind": "Technology"
-    },
-    {
      "ticker": "FMAO",
      "name": "Farmers & Merchants Bancorp Inc",
      "score": 74.5,
      "ind": "Banking"
+    },
+    {
+     "ticker": "RSKD",
+     "name": "Riskified Ltd",
+     "score": 74.5,
+     "ind": "Technology"
     },
     {
      "ticker": "HIPO",
@@ -2059,16 +2059,7 @@
    }
   ],
   "budget_mode": "full",
-  "news": [
-   {
-    "title": "Rosen Law Firm Encourages NVE Corporation Investors to Inquire About Securities Class Action Investigation - NVEC",
-    "link": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-nve-corporation-investors-to-inquire-about-securities-class-action-investigation---nvec-302972194.html",
-    "source": "PR Newswire",
-    "published": "2026-12-20T20:11:00+00:00",
-    "summary": "NEW YORK, Dec. 19, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of NVE Corporation (NASDAQ: NVEC) resulting from…",
-    "ticker": "NVEC"
-   }
-  ]
+  "news": []
  },
  "portfolio": {
   "detail": {
@@ -7912,8 +7903,8 @@
  "stats": {
   "feeds_total": 20,
   "feeds_failed": 6,
-  "items": 186,
-  "smallcap_calls": 553,
+  "items": 189,
+  "smallcap_calls": 552,
   "feed_errors": [
    [
     "Business Wire",
@@ -7930,15 +7921,15 @@
     "rate-limited; using fallback sources"
    ],
    [
-    "FRED Nasdaq",
+    "FRED S&P 500",
     "HTTP Error 403: Forbidden"
    ],
    [
-    "FRED Dollar index",
+    "FRED Dow",
     "HTTP Error 403: Forbidden"
    ],
    [
-    "FRED WTI crude",
+    "FRED VIX",
     "HTTP Error 403: Forbidden"
    ]
   ]
